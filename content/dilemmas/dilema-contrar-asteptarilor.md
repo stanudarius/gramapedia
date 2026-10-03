@@ -1,4 +1,5 @@
 ---
+seo_title: Contrar așteptărilor sau contrar cu așteptările?
 category: Sintaxă
 prompt: Alege construcția corectă cu «contrar».
 question_title: >-
@@ -20,4 +21,4 @@ related_ids:
   - dilema-conform-legii
   - dilema-datorita-pregatirii
 ---
-«Contrar» se construiește direct cu substantivul la dativ/genitiv, fără «cu».
+«Contrar» se construiește direct cu substantivul la dativ, fără «cu».

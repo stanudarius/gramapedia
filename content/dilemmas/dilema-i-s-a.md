@@ -1,4 +1,5 @@
 ---
+seo_title: I s-a explicat sau is-a explicat?
 category: Ortografie
 prompt: Alege forma corectă a grupului pronominal.
 question_title: >-

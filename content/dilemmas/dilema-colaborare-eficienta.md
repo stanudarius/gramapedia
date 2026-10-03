@@ -1,4 +1,5 @@
 ---
+seo_title: „Colaborare reciprocă” este un pleonasm?
 category: Lexicosemantică
 prompt: Alege formularea fără pleonasm.
 question_title: >-

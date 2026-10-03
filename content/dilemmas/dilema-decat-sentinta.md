@@ -1,4 +1,5 @@
 ---
+seo_title: „Mai blândă decât se aștepta” sau „ca se aștepta”?
 category: Lexicosemantică
 prompt: Alege construcția corectă a comparației.
 question_title: >-

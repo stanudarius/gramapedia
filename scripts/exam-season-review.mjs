@@ -1,10 +1,8 @@
-import fs from 'node:fs';
 import path from 'node:path';
+import { parseArgs } from 'node:util';
 import matter from 'gray-matter';
-
-const dilemmasDir = path.join(process.cwd(), 'content', 'dilemmas');
-const reportsDir = path.join(process.cwd(), 'reports');
-const reportFile = path.join(reportsDir, 'exam-season-review.md');
+import { liveDir, readCards } from './dilemma-data.mjs';
+import { isIsoDate, localDate, reportsDir, runCli, writeAtomic, writeIfChanged } from './cli-utils.mjs';
 
 // High-frequency syllabus topics for Evaluarea Națională (clasa a VIII-a) & Bacalaureat (clasa a XII-a)
 const EXAM_TOPIC_RULES = [
@@ -34,7 +32,7 @@ const EXAM_TOPIC_RULES = [
   },
   {
     topic: "Ortografia formelor verbale (desinențe «-i», «-ii», «-iii», «așază», «voiam», «creează»)",
-    slugs: ["sa-fii", "creeaza", "artificiu"],
+    slugs: ["sa-fii", "creeaza", "apropii-sau-apropi"],
     exams: ["Evaluarea Națională", "Bacalaureat"],
     priority: "CRITICĂ"
   },
@@ -46,7 +44,7 @@ const EXAM_TOPIC_RULES = [
   },
   {
     topic: "Pleonasmul",
-    slugs: ["pleonasm-coborat", "dilema-coborat-jos", "dilema-repetat-din-nou", "dilema-monopol-exclusiv", "dilema-iesit-afara", "dilema-colaborare-eficienta"],
+    slugs: ["pleonasm-coborat", "dilema-repetat-din-nou", "dilema-monopol-exclusiv", "dilema-iesit-afara", "dilema-colaborare-eficienta"],
     exams: ["Evaluarea Națională", "Bacalaureat"],
     priority: "ÎNALTĂ"
   },
@@ -70,116 +68,47 @@ const EXAM_TOPIC_RULES = [
   }
 ];
 
-function getExamSeasonStatus() {
-  const now = new Date();
-  const year = now.getFullYear();
-  // Exam window starts around June 15 each year
-  let examStart = new Date(year, 5, 15); // June 15 (0-indexed month 5)
-  if (now > new Date(year, 6, 15)) {
-    examStart = new Date(year + 1, 5, 15);
-  }
-  const diffDays = Math.ceil((examStart.getTime() - now.getTime()) / (1000 * 60 * 60 * 24));
-
-  let alertLevel = "OFF-SEASON";
-  if (diffDays <= 30 && diffDays >= 0) {
-    alertLevel = "URGENTĂ (Sezon activ de examene)";
-  } else if (diffDays <= 75 && diffDays > 30) {
-    alertLevel = "AVERTIZARE (Fereastră pre-examen: se recomandă auditul cardurilor)";
-  }
-
-  return { examDate: examStart.toISOString().split('T')[0], diffDays, alertLevel };
-}
-
 export function runExamSeasonReview() {
-  if (!fs.existsSync(reportsDir)) fs.mkdirSync(reportsDir, { recursive: true });
-
-  const files = fs.readdirSync(dilemmasDir).filter(f => f.endsWith('.md'));
-  const allCards = files.map(file => {
-    const raw = fs.readFileSync(path.join(dilemmasDir, file), 'utf8');
-    const { data, content } = matter(raw);
-    const id = file.replace(/\.md$/, '');
-    return { id, file, data, content };
-  });
-
-  const { examDate, diffDays, alertLevel } = getExamSeasonStatus();
-
-  let totalExamCards = 0;
-  const topicBreakdown = [];
-
+  const { values } = parseArgs({ options: {
+    help: { type: 'boolean' }, 'exam-date': { type: 'string' }, 'tag-cards': { type: 'boolean' },
+  } });
+  if (values.help) return console.log('npm run exam:review -- [--exam-date YYYY-MM-DD] [--tag-cards]');
+  const examDate = values['exam-date'];
+  if (examDate !== undefined && !isIsoDate(examDate)) throw new Error('Data examenului trebuie să aibă formatul YYYY-MM-DD.');
+  const today = localDate('Europe/Bucharest');
+  const cards = readCards(liveDir);
+  const cardById = new Map(cards.map(card => [card.id, card]));
+  const tagsById = new Map();
+  const examTags = { 'Evaluarea Națională': 'evaluare-nationala', Bacalaureat: 'bacalaureat' };
+  const lines = ['# Acoperirea temelor de examen', '', `Data auditului: ${today}`, ''];
+  if (examDate) {
+    const days = (Date.parse(examDate) - Date.parse(today)) / 86400000;
+    lines.push(`Data furnizată: ${examDate}. ${days >= 0 ? `Zile rămase: ${days}.` : `Zile de la examen: ${-days}.`}`, '');
+  }
   for (const group of EXAM_TOPIC_RULES) {
-    const cardsInGroup = allCards.filter(c => group.slugs.includes(c.id));
-    totalExamCards += cardsInGroup.length;
-    topicBreakdown.push({
-      ...group,
-      matchedCards: cardsInGroup
-    });
-  }
-
-  const report = `# Raport de Pregătire pentru Sezonul de Examene (Evaluarea Națională & Bacalaureat)
-Data auditului: ${new Date().toISOString().split('T')[0]}
-
-## 1. Calendar și Status Sezon Examene
-- **Următoarea sesiune națională estimată**: ${examDate}
-- **Zile rămase**: ${diffDays} zile
-- **Status alertă**: **${alertLevel}**
-
-> **Notă metodică**: În lunile aprilie–iunie, traficul de căutare pe capcane gramaticale crește de 3–5x datorită elevilor care se pregătesc pentru Evaluarea Națională (clasa a VIII-a) și Bacalaureat (clasa a XII-a). Toate cardurile din aceste categorii trebuie verificate riguros.
-
----
-
-## 2. Sumar Acoperire Subiecte de Examen
-- **Total dileme identificate ca subiecte de examen**: ${totalExamCards} din ${files.length} dileme live (${Math.round((totalExamCards / files.length) * 100)}%)
-- **Topice prioritare auditate**: ${EXAM_TOPIC_RULES.length} capitole din programa MEN
-
-## 3. Detaliu Carduri pe Topice de Examen
-
-${topicBreakdown.map((t, idx) => `
-### ${idx + 1}. [Prioritate ${t.priority}] ${t.topic}
-- **Examene vizate**: ${t.exams.join(', ')}
-- **Carduri live (${t.matchedCards.length})**:
-${t.matchedCards.map(c => `  - **${c.id}**: «${c.data.correct}» vs «${c.data.wrong}» — _${c.data.question_title || c.data.prompt}_`).join('\n')}
-`).join('')}
-
----
-
-## 4. Recomandări de Acțiune pentru Profesori și Autori
-1. **Verificare normă DOOM3**: Confirmați că explicațiile reflectă strict prevederile Dicționarului Ortografic, Ortoepic și Morfologic al Limbii Române (ediția a III-a).
-2. **Exemple clare de context**: Asigurați-vă că fiecare card de examen oferă cel puțin 2 exemple tipice pentru subiectele de la Evaluarea Națională.
-3. **Drafturi noi**: Pentru perechi frecvente de examen încă neacoperite (ex: «așază/așează», «voiam/vroiam», «mi-ar plăcea»), rulați \`npm run data:gap -- --draft-missing\` și aprobați-le cu \`npm run dilemma:approve\`.
-`;
-
-  fs.writeFileSync(reportFile, report, 'utf8');
-  console.log(`Raport salvat în: ${path.relative(process.cwd(), reportFile)}`);
-  console.log(`Total carduri de examen auditate: ${totalExamCards}`);
-  console.log(`Status sezon: ${alertLevel} (${diffDays} zile rămase)`);
-
-  if (process.argv.includes('--tag-cards')) {
-    let taggedCount = 0;
-    for (const group of EXAM_TOPIC_RULES) {
-      for (const card of group.matchedCards) {
-        const filePath = path.join(dilemmasDir, card.file);
-        const tags = Array.isArray(card.data.tags) ? [...card.data.tags] : [];
-        let modified = false;
-
-        const defaultTags = ["evaluare-nationala", "bacalaureat"];
-        for (const t of defaultTags) {
-          if (!tags.includes(t)) {
-            tags.push(t);
-            modified = true;
-          }
-        }
-
-        if (modified) {
-          const updatedFrontmatter = { ...card.data, tags };
-          fs.writeFileSync(filePath, matter.stringify(card.content, updatedFrontmatter), 'utf8');
-          taggedCount++;
-        }
-      }
+    const matches = group.slugs.flatMap(id => cardById.has(id) ? [cardById.get(id)] : []);
+    lines.push(`## ${group.topic}`, '', `Prioritate: ${group.priority}. Examene: ${group.exams.join(', ')}.`, '');
+    if (!matches.length) lines.push('Nicio dilemă asociată.');
+    for (const card of matches) {
+      lines.push(`- ${card.id}: ${card.data.question_title || card.data.prompt}`);
+      const tags = tagsById.get(card.id) ?? new Set(Array.isArray(card.data.tags) ? card.data.tags : []);
+      group.exams.forEach(exam => tags.add(examTags[exam]));
+      tagsById.set(card.id, tags);
     }
-    console.log(`[TAGGING]: ${taggedCount} carduri au fost actualizate cu tag-urile de examen.`);
+    lines.push('');
+  }
+  const reportFile = path.join(reportsDir, 'exam-season-review.md');
+  writeAtomic(reportFile, lines.join('\n'));
+  console.log(`Raport: ${path.relative(process.cwd(), reportFile)} · ${tagsById.size} din ${cards.length} dileme.`);
+  if (values['tag-cards']) {
+    let updated = 0;
+    for (const [id, tags] of tagsById) {
+      const { data, content, filePath } = cardById.get(id);
+      const nextTags = [...tags];
+      if (JSON.stringify(data.tags) !== JSON.stringify(nextTags) && writeIfChanged(filePath, matter.stringify(content, { ...data, tags: nextTags }))) updated++;
+    }
+    console.log(`Dileme etichetate: ${updated}.`);
   }
 }
 
-if (process.argv[1] && process.argv[1].endsWith('exam-season-review.mjs')) {
-  runExamSeasonReview();
-}
+runCli(import.meta.url, runExamSeasonReview);

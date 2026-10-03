@@ -1,4 +1,5 @@
 ---
+seo_title: Este necesar „afară” în „a ieșit din sală”?
 category: Lexicosemantică
 prompt: Alege formularea fără pleonasm.
 question_title: >-

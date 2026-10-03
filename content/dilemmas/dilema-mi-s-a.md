@@ -1,4 +1,5 @@
 ---
+seo_title: Mi s-a părut sau mis-a părut?
 category: Ortografie
 prompt: Alege forma corectă a grupului pronominal.
 question_title: >-

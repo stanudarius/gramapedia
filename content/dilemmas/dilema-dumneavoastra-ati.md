@@ -1,4 +1,5 @@
 ---
+seo_title: Dumneavoastră ați semnat sau a semnat?
 category: Morfologie
 prompt: Alege forma corectă a acordului cu «dumneavoastră».
 question_title: >-

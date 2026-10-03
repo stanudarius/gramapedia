@@ -1,4 +1,5 @@
 ---
+seo_title: Firma a cărei activitate a fost suspendată
 category: Morfologie
 prompt: Alege forma corectă pentru «al cărui / a cărui».
 question_title: >-

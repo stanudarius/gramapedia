@@ -1,4 +1,5 @@
 ---
+seo_title: Pericol iminent sau eminent?
 category: Lexicosemantică
 prompt: Alege paronimul potrivit pentru un pericol care urmează să se producă.
 question_title: >-

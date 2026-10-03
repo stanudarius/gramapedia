@@ -15,9 +15,8 @@ type ContentBlock =
 const cleanInline = (value: string) => {
   const cleaned = value
     .replace(/^=+\s*/, "")
-    .replace(/(?:^|\s*)>\s*(?:\[!(?:NOTE|TIP|WARNING|IMPORTANT|CAUTION)\])?\s*(?:>\s*)?/gi, " ")
     .replace(/➢/g, "—")
-    .replace(/^(?:o|✓|▪|➢|·|•)\s*/u, "")
+    .replace(/^(?:✓|▪|➢|·|•)\s*/u, "")
     .replace(/\$*\\?(?:r?ightarrow)\$*/gi, "→")
     .replace(/\$*\\?(?:l?eftarrow)\$*/gi, "←")
     .replace(/[ \t]+/g, " ")
@@ -240,47 +239,52 @@ const renderInline = (text: string): ReactNode => {
   );
 };
 
-export function KnowledgeContent({ content }: KnowledgeContentProps) {
+export function KnowledgeProse({ content }: KnowledgeContentProps) {
   const blocks = parseBlocks(content);
 
   return (
-    <div className="knowledge-content">
-      <div className="knowledge-prose">
-        {blocks.map((block, index): ReactNode => {
-          if (block.type === "heading") {
-            return block.level === 4 ? <h4 key={index}>{renderInline(block.text)}</h4> : <h3 key={index}>{renderInline(block.text)}</h3>;
-          }
-          if (block.type === "alert") {
-            return (
-              <div className={`knowledge-alert knowledge-alert--${block.kind}`} key={index}>
-                <div className="knowledge-alert__icon">
-                  {block.kind === "warning" ? <AlertTriangle size={18} /> : <Info size={18} />}
-                </div>
-                <div className="knowledge-alert__content">
-                  {renderInline(block.text)}
-                </div>
+    <div className="knowledge-prose">
+      {blocks.map((block, index): ReactNode => {
+        if (block.type === "heading") {
+          return block.level === 4 ? <h4 key={index}>{renderInline(block.text)}</h4> : <h3 key={index}>{renderInline(block.text)}</h3>;
+        }
+        if (block.type === "alert") {
+          return (
+            <div className={`knowledge-alert knowledge-alert--${block.kind}`} key={index}>
+              <div className="knowledge-alert__icon">
+                {block.kind === "warning" ? <AlertTriangle size={18} /> : <Info size={18} />}
               </div>
-            );
-          }
-          if (block.type === "list") {
-            const List = block.ordered ? "ol" : "ul";
-            return <List key={index}>{block.items.map((item, itemIndex) => <li key={`${index}-${itemIndex}`}>{renderInline(item)}</li>)}</List>;
-          }
-          if (block.type === "table") {
-            const [header, ...rows] = block.rows;
-            return (
-              <div className="knowledge-table-wrap" key={index}>
-                <table>
-                  <thead><tr>{header?.map((cell, cellIndex) => <th key={`${index}-header-${cellIndex}`}>{renderInline(cell)}</th>)}</tr></thead>
-                  <tbody>{rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={`${rowIndex}-${cellIndex}`}>{renderInline(cell)}</td>)}</tr>)}</tbody>
-                </table>
+              <div className="knowledge-alert__content">
+                {renderInline(block.text)}
               </div>
-            );
-          }
-          return <p key={index}>{renderInline(block.text)}</p>;
-        })}
-      </div>
+            </div>
+          );
+        }
+        if (block.type === "list") {
+          const List = block.ordered ? "ol" : "ul";
+          return <List key={index}>{block.items.map((item, itemIndex) => <li key={`${index}-${itemIndex}`}>{renderInline(item)}</li>)}</List>;
+        }
+        if (block.type === "table") {
+          const [header, ...rows] = block.rows;
+          return (
+            <div className="knowledge-table-wrap" key={index}>
+              <table>
+                <thead><tr>{header?.map((cell, cellIndex) => <th key={`${index}-header-${cellIndex}`}>{renderInline(cell)}</th>)}</tr></thead>
+                <tbody>{rows.map((row, rowIndex) => <tr key={rowIndex}>{row.map((cell, cellIndex) => <td key={`${rowIndex}-${cellIndex}`}>{renderInline(cell)}</td>)}</tr>)}</tbody>
+              </table>
+            </div>
+          );
+        }
+        return <p key={index}>{renderInline(block.text)}</p>;
+      })}
     </div>
   );
 }
 
+export function KnowledgeContent({ content }: KnowledgeContentProps) {
+  return (
+    <div className="knowledge-content">
+      <KnowledgeProse content={content} />
+    </div>
+  );
+}

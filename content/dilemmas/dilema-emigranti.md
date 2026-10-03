@@ -1,4 +1,5 @@
 ---
+seo_title: Emigranți sau imigranți când oamenii pleacă din țară?
 category: Lexicosemantică
 prompt: Alege termenul potrivit pentru românii care au părăsit țara.
 question_title: >-

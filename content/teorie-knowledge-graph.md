@@ -288,7 +288,7 @@ Două vocale alăturate se despart întotdeauna: *a-er*, *po-et*, *li-ce-e*, *va
 
 1. **Diferențiază timpul verbal:**
    - *el adúnă* (prezent) vs. *el adunắ* (perfect simplu);
-   - *el ádmiră* (prezent) vs. *el admirắ* (perfect simplu);
+   - *el admíră* (prezent) vs. *el admirắ* (perfect simplu);
    - *el áflă* (prezent) vs. *el aflắ* (perfect simplu).
 2. **Diferențiază persoana și timpul:**
    - *tu aúzi* (prezent pers. a II-a) vs. *el auzí* (perfect simplu pers. a III-a);
@@ -471,36 +471,6 @@ Utilizarea sinonimelor neologice îmbogățește exprimarea și asigură precizi
 Deși denumesc aceeași noțiune de bază, sinonimele neologice nu se pot substitui oricând cu termenul popular fără a modifica registrul stilistic:
 - Termenul tradițional (*taină*) are valențe poetice și afective, în timp ce neologismul (*secret*) are caracter neutru sau administrativ.
 - Folosirea excesivă sau forțată a neologismelor duce la prețiozitate și stil artificial.
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S3`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Sinonimele neologice sunt cuvinte împrumutate recent din limbi moderne (franceză, engleză, latină savantă) care dublează termeni autohtoni sau mai vechi din limbă, oferind nuanțe stilistice mai elevate, precise sau specializate.
-
----
-
-### A. PERECHI DE SINONIME AUTOHTON – NEOLOGIC
-
-- *adânc* → *profund*;
-- *hotar* → *frontieră* / *limită*;
-- *fățărie* → *ipocrizie*;
-- *bănuială* → *suspiciune*;
-- *a cere* → *a solicita*;
-- *a dovedi* → *a demonstra*;
-- *îngăduință* → *toleranță*;
-- *singurătate* → *solitudine*;
-- *statornic* → *constant*;
-- *taină* → *mister*;
-- *urmaș* → *descendent*;
-- *vestit* → *celebru* / *notoriu*;
-- *leac* → *medicament* / *remediu*;
-- *pricină* → *cauză* / *motiv*.
 
 #### `LES-S3-05` — Antonime
 
@@ -967,7 +937,7 @@ Format din prepoziție (*de*, *la*, *pentru*, *după*) + participiul verbului (*
 În calitate de predicat, verbul își subordonează:
 1. **Subiectul:** În cazul Nominativ (*Elevul citește*).
 2. **Complementul direct:** Fără prepoziție sau cu prepoziția *pe* (*Citesc o carte*; *Îl văd pe colegul meu*).
-3. **Complementul indirect:** În cazul Dativ (*Îi ofer premiul colegului*) sau prepozițional (*Mă bazez pe tine*).
+3. **Complementul indirect:** În cazul Dativ (*Îi ofer premiul colegului*). Grupul *pe tine* din *Mă bazez pe tine* este complement prepozițional, distinct în terminologia actuală.
 4. **Complementul prepozițional:** Cerut obligatoriu de regimul prepozițional al verbului (*Se gândește la vacanță*).
 5. **Complementul de agent:** În construcții pasive (*Lucrarea este scrisă de către elev*).
 6. **Circumstanțialele:** De loc, de timp, de mod, de cauză, de scop (*Vine mâine acasă cu trenul*).
@@ -996,7 +966,7 @@ La moduri nepersonale, verbul poate determina:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Diateza exprimă raportul dintre acțiunea verbului, subiectul gramatical și autorul real al acțiunii (agentul). În limba română distingem diateza activă, pasivă și reflexivă.
+- **Definiție:** Diateza exprimă raportul dintre acțiunea verbului, subiectul gramatical și autorul real al acțiunii (agentul). În descrierea tradițională se disting diateza activă, pasivă și reflexivă. Gramatica școlară actuală tratează construcțiile active, pasive și reflexive; simpla prezență a unui pronume reflexiv nu definește o diateză separată.
 
 ---
 
@@ -1389,8 +1359,9 @@ Articolul genitival **se acordă obligatoriu în gen și număr cu obiectul pose
      - *Băiatul și fata sunt **atenți**.*
    - Substantive feminine + neutre (lucruri): adjectivul ia forma de **feminin/neutru plural**:
      - *Băncile (fem.) și scaunele (neutru) sunt **noi**.*
-   - Substantive masculine + neutre (lucruri/ființe):
-     - *Dulapul (neutru) și mărul (masc.) sunt **vopsite**.*
+   - Două substantive neutre, la singular, cer acordul adjectivului la plural:
+     - *Dulapul și scaunul sunt **vopsite**.*
+   - Pentru substantive de genuri diferite care denumesc lucruri, acordul poate depinde de număr și de ordinea termenilor; nu se aplică automat regula pentru persoane.
 2. **Adjective invariabile (fără flexiune):**
    - Nu își schimbă forma niciodată, indiferent de genul, numărul sau cazul substantivului:
      - *bluză **gri**, pantaloni **gri**, pantofi **gri**;*
@@ -1408,13 +1379,6 @@ Articolul genitival **se acordă obligatoriu în gen și număr cu obiectul pose
 - **Adjectiv provenit din participiu (adjectiv participial):**
   - *Cartea este **citită** de elev.* (diateză pasivă: *este citită* = predicat verbal).
   - *Cartea **citită** zace pe masă.* (adjectiv participial cu funcție de atribut adjectival).
-
-
-
-- **tip:** material suplimentar
-- **parent:** `SES-S9-ADJ`
-- **status:** `supplementary`
-- **source:** [[MOR-004]]
 
 #### `SUP-S9-ADJ-02` — Adjectivul – Exerciții
 
@@ -1450,13 +1414,6 @@ Sunt greșite formulările precum *„cel mai optim”*, *„mai complet”*, *�
 - Însușiri absolute: *mort, viu, rotund, pătrat, triunghiular, complet, întreg, unic, egal*;
 - Forme latinești de comparativ sau superlativ: *superior, inferior, anterior, posterior, interior, exterior, optim, maxim, minim, suprem, extrem*;
 - Termeni tehnici și științifici: *acvatic, terestru, electric, feroviar, oxigenat*.
-
-
-
-- **tip:** material suplimentar
-- **parent:** `SES-S9-ADJ`
-- **status:** `supplementary`
-- **source:** [[MOR-004]]
 
 ### `SES-S10` — S10 — Numeralul
 
@@ -1849,7 +1806,7 @@ Funcția sintactică a pronumelui interogativ este identică cu a cuvântului ca
 - *— **Cine** a sosit? — **Elevul** a sosit.* (*elevul* = subiect → *cine* = **subiect**).
 - *— **Pe cine** admiri? — Pe **profesor** îl admir.* (*pe profesor* = complement direct → *pe cine* = **complement direct**).
 - *— **Cui** i-ai mulțumit? — **Prietenului** i-am mulțumit.* (*prietenului* = complement indirect → *cui* = **complement indirect**).
-- *— **A cui** este mașina? — A **vecinului**.* (*a vecinului* = atribut genitival → *a cui* = **atribut pronominal genitival**).
+- *— **A cui** este mașina? — A **vecinului**.* (*Mașina este a vecinului*: *a vecinului* = nume predicativ → *a cui* = **nume predicativ**).
 
 #### `LES-S12-04` — Pronumele și adjectivul pronominal relativ
 
@@ -2017,11 +1974,11 @@ Adverbele de mod au aceleași grade de comparație ca adjectivele:
 #### 1. Conjuncții coordonatoare (leagă unități de pe același plan sintactic):
 - **Copulative:** leagă elemente asociative (*și, nici, precum și*);
 - **Adversative:** exprimă opoziția (*dar, iar, însă, ci*):
-  - **Regulă strictă de punctuație:** Înaintea conjuncțiilor adversative *dar, iar, însă, ci* **se pune întotdeauna virgulă** (*A învățat, dar nu a înțeles.*);
+  - **Punctuație:** La granița dintre termenii coordonați prin *dar, iar, însă, ci* se pune virgulă. *Însă* aflat în interiorul propoziției nu se izolează automat: *El însă nu a venit*. (*A învățat, dar nu a înțeles.*);
 - **Disjunctive:** exprimă alegerea sau excluderea (*sau, ori, fie*):
   - Dacă sunt repetate (*sau... sau*, *fie... fie*), se despart prin virgulă;
 - **Conclusive:** exprimă urmarea sau concluzia firească (*deci, așadar, prin urmare*):
-  - Se despart întotdeauna prin virgule în enunț.
+  - Punctuația depinde de poziție și de integrarea în enunț: *A învățat, deci știe*, dar *Trebuie deci să plecăm*. Nu orice apariție a lui *deci* se izolează prin virgule.
 
 #### 2. Conjuncții subordonatoare (leagă o propoziție subordonată de regenta ei):
 - **Nespecializate (pot introduce mai multe tipuri de subordonate):**
@@ -2144,13 +2101,6 @@ Deși multe interjecții sunt echivalente cu o propoziție neanalizabilă (enun�
    - *Voi **fi** terminat tema.* (auxiliar pentru viitor anterior).
    - *Casa a **fost** construită.* (auxiliar pentru diateza pasivă).
 
-
-
-- **tip:** material suplimentar
-- **parent:** `SES-S15-PRED`
-- **status:** `supplementary`
-- **source:** [[MOR-006]], [[SIN-001]]
-
 #### `LES-S15-PRED-01` — Predicativa
 
 - **tip:** lecție
@@ -2219,49 +2169,6 @@ Cea mai frecventă greșeală este confuzia dintre Predicativă (PR) și Subiect
   - ***Eu (subiect inclus)** sunt / cine trebuie./ (PR)*
 - **Dacă verbul *a fi* din regentă NU ARE SUBIECT** (este impersonal), subordonata este **SUBIECTIVĂ**:
   - *E bine / că ai venit./ (SB)* (*e bine* = expresie impersonală; *că ai venit* este subiectul logic).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S15-PRED`
-- **status:** `planned`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Predicativa (PD) este propoziția subordonată care îndeplinește în frază funcția de **nume predicativ** al verbului copulativ din regentă.
-
----
-
-### A. STRUCTURA PREDICATIVEI
-
-**Predicatul nominal** este alcătuit din:
-1. Verb copulativ în regentă (*a fi*, *a deveni*, *a rămâne*, *a părea*, *a ajunge*, *a se face*, *a însemna*, *a se numi*);
-2. Propoziția predicativă ține locul numelui predicativ.
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Conjuncții subordonatoare: *că*, *să*, *ca... să*, *dacă*.
-- Pronume/adjective relative: *cine*, *ce*, *care*, *câți*, *câte*.
-- Adverbe relative: *unde*, *când*, *cum*, *cât*.
-
----
-
-### C. EXEMPLE
-
-1. *Visul meu / este să ajung doctor./* (PD introdusă prin *să*)
-2. *Impresia mea / este că a greșit./* (PD introdusă prin *că*)
-3. *Prietenul meu / este cine mă ajută la nevoie./* (PD introdusă prin *cine*)
-4. *Problema / este unde vom dormi./* (PD introdusă prin *unde*)
-
----
-
-### D. TOPICĂ ȘI PUNCTUAȚIE
-
-- De regulă **nu se desparte prin virgulă** de regentă când este postpusă;
-- Când este antepusă și reluată printr-un demonstrativ, se desparte: *Ceea ce mi-ai spus / aceea este adevărul.*
 
 ### `SES-S15-SUB` — S15 — Subiectul. Acordul predicatului cu subiectul
 
@@ -2361,16 +2268,16 @@ Predicatul se acordă cu subiectul în număr și persoană:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Propoziția subiectivă (SB) este propoziția subordonată care îndeplinește la nivel de frază rolul de **subiect** al predicatului dintr-o propoziție regentă lipsită de subiect exprimat sau subînțeles. Răspunde la întrebările: *cine?*, *ce?* (adresate predicatului impersonal din regentă).
+- **Definiție:** Propoziția subiectivă (SB) este propoziția subordonată care îndeplinește la nivel de frază rolul de **subiect** al predicatului dintr-o propoziție regentă lipsită de subiect exprimat sau subînțeles. Răspunde la întrebările: *cine?*, *ce?* (adresate predicatului din regentă).
 
 ---
 
-### A. INVENTARUL COMPLET AL TERMENILOR REGENTI IMPERSONALI
+### A. TERMENI REGENȚI
 
-Propoziția regentă a unei subiective conține întotdeauna un **predicat impersonal**:
-1. **Verbe impersonale prin natura lor (fenomene ale naturii folosite figurat):**
-   - *Plouă / cu ce nu te aștepți./*
-   - *Se înserează / înainte să ajungem./*
+Subiectiva poate ocupa poziția de subiect a unui verb personal sau a unei construcții impersonale:
+1. **Verbe personale:**
+   - *Cine învață / reușește./* (*cine învață* este subiectul lui *reușește*).
+   - Nu orice subordonată de lângă un verb impersonal este subiectivă: în *Se înserează înainte să ajungem*, subordonata este temporală.
 2. **Verbe personale devenite impersonale prin contextualizare:**
    - *trebuie, urmează, rămâne, se cuvine, se cade, pasă, ajunge*:
    - *Trebuie / să învățăm zilnic./*
@@ -2430,41 +2337,6 @@ Propoziția regentă a unei subiective conține întotdeauna un **predicat imper
 
 Pe lângă verbe impersonale care conțin pronume reflexiv sau forme clitice de Dativ/Acuzativ (*îmi place, mă doare, îmi convine, îmi pasă*), subordonata este **SUBIECTIVĂ**, nu completivă:
 - ***Îmi** place / să citesc romane./* → *ce îmi place?* subiectul logic și gramatical al plăcerii este *să citesc* (SB); pronumele *îmi* este complement indirect în regentă!
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S15-SUB`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția subiectivă (SB) este propoziția subordonată care îndeplinește la nivel de frază funcția de **subiect** al verbului din propoziția regentă. Răspunde la întrebările *cine?*, *ce?* adresate predicatului regent.
-
----
-
-### A. TERMENI REGENTI AI SUBIECTIVEI
-
-Regenta conține întotdeauna un predicat sau termen impersonal:
-1. **Verbe impersonale:** *trebuie, place, pasă, pare, reiese*.
-   - *Trebuie / să înveți zilnic./*
-2. **Expresii verbale impersonale (*a fi* + adverb/adjectiv):** *e bine, e rău, e ușor, e greu, e sigur, e adevărat, e posibil*.
-   - *E bine / să fii pregătit./*
-   - *E sigur / că va reuși./*
-3. **Verbe cu pronume reflexiv pasiv / impersonal:** *se știe, se zice, se cuvine, se cade*.
-   - *Se știe / cine a câștigat./*
-4. **Adverbe sau locuțiuni adverbiale predicative:** *desigur, firește, probabil, desigur, fără îndoială*.
-   - *Firește / că te voi sprijini./*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Conjuncții subordonatoare: *că, să, dacă, ca... să*;
-- Pronume și adjective pronominale relative: *cine, ce, care, ceea ce*;
-- Pronume nehotărâte: *oricine, oricare, orice*;
-- Adverbe relative: *unde, când, cum, cât*.
 
 ### `SES-S16` — S16 — Enunțul, propoziția, fraza
 
@@ -2687,43 +2559,6 @@ Articolul posesiv-genitival (*al, a, ai, ale*) din structura *al cărui / a căr
 - *Scriitorul (masc. sg. - posesor) / a cărui carte (fem. sg. - obiect posedat) a apărut.../*
 - *Scriitoarea (fem. sg. - posesor) / ai cărei fani (masc. pl. - obiect posedat) aplaudau.../*
 
-
-
-- **tip:** lecție
-- **parent:** `SES-S17`
-- **status:** `planned`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Atributiva (AT) este propoziția subordonată care îndeplinește în frază funcția de **atribut** față de un substantiv (sau substitut) din regentă.
-
----
-
-### A. ELEMENTE DE RELAȚIE
-
-- **Pronume relative:** *care*, *cine*, *ce*, *câți*, *câte*, *ceea ce*.
-- **Adjective pronominale relative:** *care*, *câți*, *câte*.
-- **Adverbe relative:** *unde*, *când*, *cum*, *cât*, *de unde*, *până unde*.
-- **Conjuncții subordonatoare:** *că*, *să*, *dacă*.
-
----
-
-### B. EXEMPLE
-
-1. *Cartea / care mi-a plăcut / era pe masă./* (AT introdusă prin *care*, pronume relativ, subiect în AT)
-2. *Dorința / să reușesc / este puternică./* (AT introdusă prin *să*)
-3. *Știrea / că a câștigat / m-a bucurat./* (AT introdusă prin *că*)
-4. *Orașul / unde m-am născut / este frumos./* (AT introdusă prin *unde*)
-5. *Ziua / când m-am născut / este în august./* (AT introdusă prin *când*)
-
----
-
-### C. TOPICĂ ȘI PUNCTUAȚIE
-
-- Atributiva stă **de regulă imediat după** substantivul regent și **nu se desparte prin virgulă**.
-- **Excepție:** Atributiva parantetic-explicativă, care adaugă o informație suplimentară (și nu restrictivă), se desparte prin virgule sau linioare: *Mihai, / care era cel mai bun, / a câștigat./*
-
 #### `LES-S17-03` — Apoziția. Norme de punctuație
 
 - **tip:** lecție
@@ -2895,43 +2730,6 @@ Când este introdusă prin pronume relative cu prepoziția *pe*, completiva dire
   - *Se știe / că a reușit./* → **SB** (*se știe* este verb reflexiv impersonal).
   - *Știu / că a reușit./* → **CD** (*știu* este verb personal tranzitiv: *eu știu ce?*).
 
-
-
-- **tip:** lecție
-- **parent:** `SES-S18-CD`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția completivă directă (CD) este subordonata care îndeplinește la nivel de frază rolul de **complement direct** al verbului tranzitiv din regentă. Răspunde la întrebările *pe cine?*, *ce?*.
-
----
-
-### A. TERMENI REGENTI
-
-1. **Verb tranzitiv la mod personal:** *Știu / ce ai făcut./*
-2. **Verb tranzitiv la mod nepersonal (infinitiv, gerunziu, supin):**
-   - *Dorind / să afle adevărul,/ a pus întrebări.*
-   - *Avea de demonstrat / că are dreptate./*
-3. **Locuțiune verbală tranzitivă:**
-   - *A adus la cunoștință / că meciul s-a amânat./*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Conjuncții: *că, să, ca... să, dacă, de*;
-- Pronume relative: *cine, ce, care, cât, ceea ce*;
-- Adverbe relative: *unde, când, cum, cât* (*Nu știu / unde a plecat./*).
-
----
-
-### C. TOPICĂ ȘI PUNCTUAȚIE
-
-- De regulă stă după regentă și **nu se desparte prin virgulă** (*Am auzit că ai reușit*).
-- Dacă este antepusă, se desparte prin virgulă dacă se dorește sublinierea ei (*Ce-ai spus,/ n-am înțeles.*).
-
 ### `SES-S18-CI` — S18 — Complementul indirect
 
 - **tip:** sesiune
@@ -3013,10 +2811,10 @@ Dativul reflexiv *îmi*, *îți*, *își* pe lângă un substantiv este **atribu
 
 ### B. ELEMENTE INTRODUCTIVE DE RELAȚIE
 
-- **Pronume relative la cazul Dativ:** *cui, căruia, căreia, cărora, celor ce*;
+- **Pronume relative la cazul Dativ:** în special *cui*;
   - *I-am povestit întâmplarea / cui a vrut să asculte./*
-  - *Am trimis scrisori / cărora s-au înscris la curs./*
-- **Pronume nehotărâte la cazul Dativ:** *oricui, fiecăruia*;
+  - *Am trimis o scrisoare / cui s-a înscris la curs./*
+- **Pronume nehotărâte cu valoare relativă, la Dativ:** *oricui*;
   - *Îi acord atenție / oricui îmi solicită sprijinul./*
 - **Adjective pronominale relative/nehotărâte în Dativ:**
   - *I-am dat cartea / cărui elev a cerut-o./*
@@ -3030,7 +2828,7 @@ Dativul reflexiv *îmi*, *îți*, *își* pe lângă un substantiv este **atribu
   - *Îi acordăm respect învingătorului. (CI)* → *Îi acordăm respect / cui a câștigat competiția./ (CI)*
   - *Răspunde numai colegului. (CI)* → *Răspunde numai / cui îl întreabă./ (CI)*
 - **Contragere (Propoziție Completivă Indirectă → Complement Indirect):**
-  - *Cine muncește / i se cuvine răsplata./ (CI)* → *Muncitorului i se cuvine răsplata. (CI)*
+  - *Cui a câștigat / i-am oferit premiul./ (CI)* → *I-am oferit premiul câștigătorului. (CI)*
   - *Am urat succes / cui pleca la drum./ (CI)* → *Am urat succes călătorului. (CI)*
 
 ---
@@ -3048,7 +2846,7 @@ La fel ca la complementul indirect în Dativ din propoziție, completiva indirec
 ### E. TOPICĂ ȘI PUNCTUAȚIE
 
 - **Postpusă regentei:** De regulă, nu se desparte prin virgulă dacă este neizolată (*Dăruiește cartea cui dorește să citească*). Dacă este anticipată insistent sau adăugată ca o lămurire suplimentară, poate fi izolată prin virgulă.
-- **Antepusă regentei:** Se desparte **obligatoriu prin virgulă** dacă este reluată în regentă prin pronume clitic (*Cui mă roagă,/ îi răspund cu plăcere.*).
+- **Antepusă regentei:** Poate fi detașată prin virgulă când este pusă în relief (*Cui mă roagă, îi răspund cu plăcere*). Dublarea printr-un clitic nu impune singură virgula.
 
 ---
 
@@ -3060,40 +2858,6 @@ La fel ca la complementul indirect în Dativ din propoziție, completiva indirec
 2. **Completiva indirectă vs. Propoziția subiectivă:**
    - *Cui învață / **îi** place cartea./* → *îi place* este un verb personal cu subiectul *cartea*; subordonata 1 răspunde la *cui?* și este **completivă indirectă**.
    - *Cine învață / are de toate./* → subordonata 1 răspunde la *cine are?* și este **propoziție subiectivă**.
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S18-CI`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția completivă indirectă (CI) este subordonata care îndeplinește la nivel de frază rolul de **complement indirect în Dativ** al verbului din regentă. Răspunde la întrebarea *cui?*.
-
----
-
-### A. TERMENI REGENTI
-
-1. **Verb care cere Dativul:** *I-am oferit sprijin / cui a solicitat./*
-2. **Adjectiv care cere Dativul:** *El este recunoscător / cui l-a ajutat./*
-3. **Adverb sau interjecție:** *Bravo / cui a răspuns corect!*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Pronume relative la cazul Dativ: *cui, căruia, căreia, cărora, celor ce*;
-- Pronume nehotărâte: *oricui*.
-
----
-
-### C. DUBLA EXPRIMARE
-
-La fel ca la complementul indirect în Dativ, completiva indirectă este frecvent anticipată sau reluată în regentă printr-o formă clitică de Dativ:
-- *Cui muncește,/ **îi** dăm răsplată.* (reluare prin *îi*).
-- ***I**-am trimis cartea / cui m-a rugat./* (anticipare prin *i-*).
 
 ### `SES-S19` — S19 — Complementul prepozițional
 
@@ -3110,7 +2874,7 @@ La fel ca la complementul indirect în Dativ, completiva indirectă este frecven
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Complementul prepozițional (CP) este complementul indirect exprimat **obligatoriu cu o prepoziție sau locuțiune prepozițională** specifică verbului regent. Prepoziția este impusă de verb și nu poate fi schimbată.
+- **Definiție:** Complementul prepozițional (CP) este un complement introdus printr-o prepoziție sau locuțiune prepozițională cerută de termenul regent. În gramatica școlară actuală este distinct de complementul indirect în dativ; în terminologia tradițională era inclus la complementul indirect. Schimbarea prepoziției poate modifica sensul sau poate produce o construcție incorectă.
 
 ---
 
@@ -3154,7 +2918,7 @@ Complementul prepozițional NU trebuie confundat cu **circumstanțialul de loc**
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Propoziția completivă prepozițională (CP) îndeplinește la nivel de frază rolul unui **complement prepozițional**, constituind obiectul obligatoriu cerut cu prepoziție de un verb, adjectiv sau adverb din regentă. Răspunde la întrebări prepoziționale: *la ce?*, *la cine?*, *despre ce?*, *despre cine?*, *pentru ce?*, *de cine/ce?*, *cu cine/ce?*.
+- **Definiție:** Propoziția completivă prepozițională (CP) îndeplinește la nivel de frază rolul unui **complement prepozițional**, corespunzând unui grup prepozițional cerut de un verb, adjectiv sau adverb din regentă. Răspunde la întrebări prepoziționale: *la ce?*, *la cine?*, *despre ce?*, *despre cine?*, *pentru ce?*, *de cine/ce?*, *cu cine/ce?*.
 
 ---
 
@@ -3214,43 +2978,6 @@ Complementul prepozițional NU trebuie confundat cu **circumstanțialul de loc**
 2. **CP vs. Circumstanțiale de loc sau mod cu prepoziții similare:**
    - *Mă gândesc / la ce s-a întâmplat./* (CP: *la* e cerut de verbul *a se gândi*, nu e locație fizică).
    - *Am alergat / până la cealaltă clădire./* (CL: indică o limită în spațiul fizic).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S19`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția completivă prepozițională (CP) este subordonata care îndeplinește la nivel de frază funcția de **complement prepozițional** cerut lexical de verbul din regentă. Răspunde la întrebări prepoziționale: *la ce?*, *de ce?*, *despre ce?*, *cu cine?*, *pentru ce?*.
-
----
-
-### A. TERMENI REGENTI
-
-Verbe sau locuțiuni verbale care cer în mod obligatoriu o prepoziție:
-- *a se gândi la*, *a se bucura de*, *a se teme de*, *a se mira de*, *a discuta despre*, *a se baza pe*.
-- *Exemple:*
-  - *Mă gândesc / să plec în excursie./*
-  - *Se bucură / că a luat examenul./*
-  - *Se teme / să nu greșească./*
-  - *Mă bazez / pe ce mi-ai promis./*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Conjuncții: *că, să, ca... să, dacă*;
-- Pronume relative precedate de prepoziție: *la ce, de cine, despre care, pe cine*;
-- Adverbe relative: *la cum a procedat*.
-
----
-
-### C. DIFERENȚIERE SINTACTICĂ
-
-Nu se confundă cu circumstanțialele de loc sau mod. Prepoziția din regentă este strâns legată de verbul regent (*a se gândi la* = trăsătură a verbului, nu o locație fizică).
 
 ### `SES-S20-MOD` — S20 — Circumstanțialul de mod
 
@@ -3372,36 +3099,7 @@ Nu se confundă cu circumstanțialele de loc sau mod. Prepoziția din regentă e
    - *Cum nu a învățat,/ a luat notă mică./* → **Circumstanțială de cauză** (*cum* antepus = *fiindcă*).
    - *Văd / cum coboară trenul./* → **Completivă directă** (*ce văd?*).
    - *Ziua / cum a fost ieri / nu se mai repetă./* → **Atributivă** (*care zi?*).
-2. **Construcția cu *fără să*:** Este întotdeauna o modală negativă: *A ieșit / fără să ceară voie./* (CM).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S20-MOD`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția circumstanțială de mod (CM) arată modul în care se desfășoară acțiunea din regentă sau gradul/intensitatea unei însușiri. Răspunde la întrebările *cum?*, *în ce fel?*, *cât?*.
-
----
-
-### A. TIPURI DE CIRCUMSTANȚIALE DE MOD
-
-1. **Modale propriu-zise:** *A procedat / cum l-a învățat tatăl său./*
-2. **Modale comparative:**
-   - De egalitate: *A alergat / cum aleargă un atlet./*
-   - De superioritate/inferioritate: *A vorbit mai mult / decât trebuia./*
-   - Condiționale: *Se uită la mine / ca și cum nu m-ar cunoaște./*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Adverbe relative: *cum, precum, cât, precum și*;
-- Locuțiuni conjuncționale: *după cum, pe cât, ca și cum, ca și când, fără să*.
-  - *A plecat / fără să spună nimic./*
+2. **Construcția cu *fără să*:** Poate introduce o modală negativă, dar și alte valori, precum cea concesivă, în funcție de context: *A ieșit / fără să ceară voie./* (CM).
 
 ### `SES-S20-TMP` — S20 — Circumstanțialul de timp
 
@@ -3501,7 +3199,7 @@ Numele de anotimpuri, zilele săptămânii și părțile zilei sunt:
 
 ### D. TOPICĂ ȘI PUNCTUAȚIE
 
-- **Antepusă regentei:** Se desparte **obligatoriu prin virgulă** de regentă (*Când s-a luminat de ziuă,/ am pornit la drum.*).
+- **Antepusă regentei:** Se desparte de regulă prin virgulă de regentă (*Când s-a luminat de ziuă,/ am pornit la drum.*). O temporală strâns legată de regentă poate să nu fie izolată: *Când îl văd mă bucur*.
 - **Postpusă regentei:** Nu se desparte prin virgulă când este o determinare temporală strânsă (*Am ajuns acasă când s-a înserat.*). Dacă este izolată, adăugată explicativ sau introdusă prin *înainte să / după ce*, se poate despărți prin virgulă.
 - **Intercalată în regentă:** Se izolează între virgule: *Profesorul,/ când a intrat în clasă,/ a salutat călduros.*
 
@@ -3514,37 +3212,6 @@ Numele de anotimpuri, zilele săptămânii și părțile zilei sunt:
    - *Îmi amintesc ziua / când ne-am cunoscut./* → **AT** (termenul regent este substantivul *ziua*: *care zi?*).
 2. **CT vs. Completivă directă (CD):**
    - *Știu / când vei veni./* → **CD** (termenul regent este verbul tranzitiv *știu*: *ce știu?*).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S20-TMP`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția circumstanțială de timp (CT) indică momentul, durata sau frecvența acțiunii din regentă în raport cu desfășurarea altei acțiuni. Răspunde la întrebările *când?*, *de când?*, *până când?*, *cât timp?*.
-
----
-
-### A. RAPORTURI TEMPORALE
-
-1. **Simultaneitate:** Acțiunile se desfășoară în același timp:
-   - *În timp ce citea,/ asculta muzică./*
-   - *Când a sosit profesorul,/ elevii s-au ridicat./*
-2. **Anterioritate:** Acțiunea din subordonată are loc înainte de acțiunea din regentă:
-   - *După ce a terminat tema,/ a ieșit în curte./*
-3. **Posterioritate:** Acțiunea din subordonată are loc după cea din regentă:
-   - *A plecat / înainte de a se lumina de ziuă./*
-   - *Așteaptă / până când va sosi trenul./*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Adverbe relative de timp: *când, cât*;
-- Conjuncții și locuțiuni conjuncționale: *după ce, până ce, în timp ce, îndată ce, de îndată ce, pe măsură ce, ori de câte ori*.
 
 ### `SES-S20-LOC` — S20 — Circumstanțialul de loc
 
@@ -3648,7 +3315,7 @@ Anumite construcții populare/arhaice folosesc Dativul pentru loc:
 ### E. TOPICĂ ȘI PUNCTUAȚIE
 
 - **Postpusă regentei:** De regulă nu se desparte prin virgulă când determină nemijlocit verbul regent (*Am mers unde mi-a spus*). Se desparte dacă are rol explicativ sau este izolată.
-- **Antepusă regentei:** Se desparte **obligatoriu prin virgulă**, mai ales dacă este reluată în regentă prin adverb corelativ (*Unde nu e cap,/ vai de picioare.*).
+- **Antepusă regentei:** Se desparte de regulă prin virgulă, mai ales dacă este reluată în regentă prin adverb corelativ (*Unde nu e cap,/ vai de picioare.*).
 
 ---
 
@@ -3658,37 +3325,7 @@ Anumite construcții populare/arhaice folosesc Dativul pentru loc:
    - *Am ajuns / unde ne-am propus./* → **CL** (determină verbul *am ajuns*: *unde am ajuns?*).
    - *Am vizitat muzeul / unde s-a semnat tratatul./* → **AT** (determină substantivul *muzeul*: *care muzeu?*).
 2. **CL vs. Propoziție Subiectivă (SB):**
-   - *Unde a fost pădure / se înalță acum un cartier./* → Subordonata 1 este **subiectivă** pe lângă expresia impersonală sau verbul reflexiv pasiv (răspunde la *ce se înalță?*).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S20-LOC`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția circumstanțială de loc (CL) arată locul, punctul de plecare, direcția sau limita în spațiu a acțiunii din propoziția regentă. Răspunde la întrebările *unde?*, *de unde?*, *până unde?*, *încotro?*.
-
----
-
-### A. ELEMENTE DE RELAȚIE
-
-- Adverbe relative de loc: *unde, de unde, până unde, încotro*;
-- Adverbe nehotărâte: *oriunde, orincotro*;
-- Pronume relative cu prepoziții de loc: *spre cine, la care*.
-- *Exemple:*
-  - *Mă duc / unde mi-ai arătat./*
-  - *S-a întors / de unde a plecat./*
-  - *Merge / oriîncotro vede cu ochii./*
-
----
-
-### B. CORELATIVE ÎN REGENTĂ
-
-Adesea în propoziția regentă există un adverb corelativ: *acolo, de acolo, într-acolo*:
-- *Unde este voință,/ **acolo** este și reușită.*
+   - *Unde a fost pădure / se înalță acum un cartier./* → Subordonata 1 este **circumstanțială de loc** (arată unde se înalță cartierul). Subiectul regentei este *un cartier*. Nu se decide tipul subordonatei numai după conector.
 
 ### `SES-S21-CAU` — S21 — Circumstanțialul de cauză
 
@@ -3786,57 +3423,30 @@ Adjectivul în construcții de tip *De bună ce era, toți o iubeau* — adjecti
 - **Expansiune (Circumstanțial de cauză → Propoziție Circumstanțială de cauză):**
   - *A lipsit din cauza bolii. (CZ)* → *A lipsit / pentru că a fost bolnav./ (CZ)*
   - *Tremura de frig. (CZ)* → *Tremura / fiindcă era un ger cumplit./ (CZ)*
-  - *Fii atent la greșeli! din neatenție a pierdut. (CZ)* → *A pierdut / din pricină că a fost neatent./ (CZ)*
+  - *A pierdut din neatenție. (CZ)* → *A pierdut / din pricină că a fost neatent./ (CZ)*
 - **Contragere (Propoziție Circumstanțială de cauză → Circumstanțial de cauză):**
   - *S-a oprit / fiindcă era epuizat./ (CZ)* → *S-a oprit din cauza epuizării. (CZ)*
   - *Pentru că ploua torențial,/ au anulat meciul./ (CZ)* → *Din cauza ploii torențiale au anulat meciul. (CZ)*
 
 ---
 
-### E. TOPICĂ ȘI PUNCTUAȚIE (REGULĂ STRICTĂ)
+### E. TOPICĂ ȘI PUNCTUAȚIE
 
-- Propoziția circumstanțială de cauză introdusă prin conjuncțiile cauzale *deoarece, fiindcă, întrucât, căci, din cauză că* **se desparte obligatoriu prin virgulă** de propoziția regentă, indiferent de topica acesteia (antepusă sau postpusă):
+- Cauzala se desparte de regulă prin virgulă de regentă, mai ales când este antepusă sau explicativă. Când exprimă motivul esențial, strâns legat de regentă, poate să nu fie izolată: *Nu a venit pentru că era bolnav*. Exemple cu detașare:
   - *Nu a venit la antrenament,/ **fiindcă** a fost răcit.*
   - ***Deoarece** a nins abundent,/ drumul s-a blocat.*
-- **Particularitatea conjuncției *căci*:** Nu poate sta niciodată la începutul frazei; propoziția introdusă prin *căci* este întotdeauna postpusă și precedată de virgulă (*Învață cu tragere de inimă,/ căci își dorește victoria.*).
+- **Particularitatea conjuncției *căci*:** În interiorul frazei, propoziția introdusă prin *căci* este de regulă postpusă și precedată de virgulă. *Căci* poate apărea și la început de enunț, ca legătură explicativă cu enunțul anterior (*Învață cu tragere de inimă,/ căci își dorește victoria.*).
 
 ---
 
 ### F. CONFUSII FRECVENTE ȘI CAPCANE
 
 1. **Circumstanțiala de cauză (CZ) vs. Circumstanțiala de scop (CS):**
-   - **Cauza (privire spre trecut):** arată de ce s-a produs acțiunea (*Aleargă / fiindcă a întârziat./* = întârzierea a avut loc deja).
+   - **Cauza:** arată motivul acțiunii sau al unei afirmații, nu obligatoriu un fapt trecut (*Aleargă / fiindcă a întârziat./* = întârzierea a avut loc deja).
    - **Scopul (privire spre viitor):** arată ce urmărește acțiunea (*Aleargă / ca să prindă autobuzul./* = prinderea autobuzului este o țintă viitoare).
 2. ***Cum* cauzal vs. *Cum* modal:**
    - *Cum era frig,/ a pus haina.* (antepus = *fiindcă* → **CZ**).
    - *A procedat / cum a știut.* (postpus = modalitate → **CM**).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S21-CAU`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția circumstanțială de cauză (CZ) exprimă cauza, motivul sau originea acțiunii sau stării din propoziția regentă. Răspunde la întrebările *din ce cauză?*, *de ce?*, *pentru ce?*.
-
----
-
-### A. ELEMENTE DE RELAȚIE
-
-- Conjuncții cauzale specializate: *deoarece, fiindcă, întrucât, căci*;
-- Locuțiuni conjuncționale cauzale: *din cauză că, din pricină că, pentru că, de vreme ce, din moment ce, odată ce*;
-- Adverbe relative cu valoare cauzală: *cum* (antepus regentei: *Cum nu învățase,/ a luat notă mică./*), *unde* (*Unde era obosit,/ a adormit imediat./*).
-
----
-
-### B. TOPICĂ ȘI PUNCTUAȚIE
-
-- Propoziția cauzală introdusă prin *deoarece, fiindcă, întrucât, din cauză că* **se desparte obligatoriu prin virgulă** de regentă, indiferent dacă stă înainte sau după aceasta:
-  - *N-a venit,/ fiindcă a fost bolnav./*
-  - *Pentru că ploua,/ a deschis umbrela./*
 
 ### `SES-S21-SCOP` — S21 — Circumstanțialul de scop
 
@@ -3904,7 +3514,7 @@ Cu verbe de mișcare + supin:
 
 ### A. TRĂSĂTURI SPECIFICE ȘI ORIENTAREA TEMPORALĂ
 
-- Spre deosebire de cauză (care a avut loc deja în trecut), scopul este întotdeauna **orientat spre viitor**, reprezentând o intenție mentală sau un rezultat dorit:
+- Scopul este **prospectiv în raport cu acțiunea regentei**, reprezentând un rezultat urmărit. Cauza exprimă motivul, fără a fi obligatoriu situată în trecut:
   - *Muncim astăzi (prezent) / ca să ne bucurăm de roade mâine (viitor intenționat)./*
 
 ---
@@ -3942,7 +3552,7 @@ Cu verbe de mișcare + supin:
 
 - **Postpusă regentei și introdusă prin *să*:** De regulă **nu se desparte prin virgulă** dacă determină direct verbul regent (*A venit să mă vadă*).
 - **Introdusă prin *ca să*, *pentru ca să*:** Se desparte frecvent prin virgulă, mai ales dacă este mai dezvoltată (*A plecat din timp,/ ca să nu întârzie la conferință.*).
-- **Antepusă regentei:** Se desparte **obligatoriu prin virgulă** (*Ca să înveți bine,/ trebuie să fii consecvent.*).
+- **Antepusă regentei:** De regulă se desparte prin virgulă (*Ca să înveți bine,/ trebuie să fii consecvent.*). Nu se deduce folosirea virgulei doar din prezența lui *ca să*: *Am venit ca să discutăm* nu cere virgulă.
 - **Disjuncția *ca... să*:** Când subiectul sau alt termen este intercalat între *ca* și *să*, propoziția rămâne unitară: *A făcut totul / **ca** prietenii săi **să** fie în siguranță./*
 
 ---
@@ -3958,36 +3568,6 @@ Cu verbe de mișcare + supin:
 3. **Tabel comparativ Cauză vs. Scop:**
    - *A tremurat de frică.* → *pentru că s-a speriat* (CZ = motivul inițial).
    - *A tremurat să se încălzească.* → *ca să se încălzească* (CS = ținta urmărită).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S21-SCOP`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția circumstanțială de scop (CS / finală) exprimă scopul, obiectivul sau finalitatea urmărită prin realizarea acțiunii din propoziția regentă. Răspunde la întrebările *cu ce scop?*, *în ce scop?*, *pentru ce?*.
-
----
-
-### A. ELEMENTE DE RELAȚIE
-
-- Conjuncții subordonatoare specifice: *să, ca să, ca... să*;
-- Locuțiuni conjuncționale finale: *pentru ca să, cu scopul să, în ideea să*.
-- *Exemple:*
-  - *Învață zilnic / ca să ia examenul./*
-  - *A venit devreme / pentru ca să prindă loc în sală./*
-  - *A făcut economii / ca să-și cumpere un computer./*
-
----
-
-### B. TOPICĂ ȘI PUNCTUAȚIE
-
-- Când este postpusă regentei și legată prin *să*, de regulă nu se desparte prin virgulă (*A venit să mă vadă*).
-- Când este introdusă prin *ca să*, *pentru ca să* sau când este așezată înaintea regentei, **se desparte obligatoriu prin virgulă**:
-  - *Ca să reușești,/ trebuie să muncești.*
 
 ## `CUR-06` — 6. ORTOGRAFIE ȘI PUNCTUAȚIE
 
@@ -4161,7 +3741,7 @@ Se scriu fără cratimă:
 #### Rolul distinctiv (fonologic) al accentului:
 1. **Diferențiază timpul verbului:**
    - *el adúnă* (prezent) vs. *el adunắ* (perfect simplu);
-   - *el ádmiră* (prezent) vs. *el admirắ* (perfect simplu);
+   - *el admíră* (prezent) vs. *el admirắ* (perfect simplu);
    - *el áflă* (prezent) vs. *el aflắ* (perfect simplu).
 2. **Diferențiază persoana și timpul verbului:**
    - *tu aúzi* (prezent, pers. a II-a sg.) vs. *el auzí* (perfect simplu, pers. a III-a sg.);
@@ -4279,11 +3859,11 @@ Grupul de trei sunete (o vocală și două semivocale) pronunțate în aceeași 
 ### F. FORMELE DE *I* FINAL (-I, -II, -III)
 
 1. **Substantive și adjective masculine în -i / -ii / -iii:**
-   - *Un copil* (consoană + *i* asilabic) → *Doi copii* (-ii: vocală + semivocală, diftong descendent) → *Copiii sunt veseli* (-iii: vocală + diftong ascendent).
+   - *Un copil* (singular; *i* este vocală în silaba *pil*) → *Doi copii* (plural nearticulat, doi *i*) → *Copiii sunt veseli* (plural articulat, trei *i*). Numărul literelor nu se confundă cu numărul silabelor.
    - *Propriu* → *Proprii* (nearticulat) → *Propriii săi copii* (articulat, 3 de *i*).
    - *Fru-moși* (1 *i*) → *Fru-mo-șii* (2 *i*, articulat).
 2. **Substantive feminine terminate în -ii la Genitiv-Dativ:**
-   - Formează la sfârșit diftong ascendent: *femeii*, *ploii*, *cheii*, *văii*, *oii*.
+   - Se scriu cu doi *i*: *femeii*, *ploii*, *cheii*, *văii*, *oii*. Ultimul *i* reprezintă articolul hotărât; pronunțarea se verifică pentru fiecare cuvânt, fără a presupune automat un diftong ascendent.
 3. **Verbe de conjugarea a IV-a la perfect simplu:**
    - Persoana I singular primește desinența *-i*, alăturată temei în *-i*: *eu venii*, *eu sosii*, *eu fugii* (diftong descendent).
    - Verbele terminate în doi de *i* la infinitiv (*a se sfii*, *a prii*, *a înmii*) primesc trei de *i* la pers. I sg. perfect simplu: *eu mă sfiii*, *eu înmiii*.
@@ -5405,7 +4985,7 @@ Au formă numai de singular:
 
 #### 2. Cazul ACUZATIV:
 - **Complement direct:** *O ajut pe mama.*
-- **Complement indirect prepozițional:** *Mă gândesc la examen.*
+- **Complement prepozițional (indirect în terminologia tradițională):** *Mă gândesc la examen.*
 - **Complement de agent:** *Mașina este reparată de către mecanic.*
 - **Circumstanțial de loc:** *Merg la școală.*
 - **Circumstanțial de timp:** *Merg la școală odată cu Maria.*
@@ -5424,7 +5004,7 @@ Au formă numai de singular:
 - **Circumstanțial de cauză:** *Din cauza poleiului am alunecat.*
 - **Circumstanțial de scop:** *Muncește în scopul promovării.*
 - **Circumstanțial condițional:** *În locul tatălui, eu nu dădeam voie.*
-- **Complement indirect prepozițional:** *Câinele s-a năpustit asupra hoțului.*
+- **Complement prepozițional (indirect în terminologia tradițională):** *Câinele s-a năpustit asupra hoțului.*
 
 #### 4. Cazul DATIV:
 - **Complement indirect:** *Îi ofer flori mamei.*
@@ -5940,7 +5520,7 @@ Asociază două acțiuni sau însușiri:
 Exprimă o opoziție parțială (acțiunile se opun, dar nu se exclud complet):
 - *dar*, *iar*, *însă*, *ci*, *numai că*, *or*, *și* (= *dar*).
 - Ex: *Te-am căutat, dar nu erai acasă.* / *A fost atent, numai că n-a înțeles.*
-- Observație: Înaintea conjuncțiilor adversative se pune **întotdeauna virgulă**!
+- Observație: Virgula marchează granița dintre termenii coordonați adversativ. *Însă* poate apărea în interiorul propoziției fără izolare: *El însă nu vine*.
 
 ##### 3. Disjunctive:
 Exprimă o alternativă în care acțiunile se exclud reciproc (doar una este posibilă):
@@ -6146,7 +5726,7 @@ Deși în mod tradițional interjecția este lipsită de funcție sintactică de
 
 ### C. ELEMENTE REGENTE ALE PROPOZIȚIEI SUBIECTIVE
 
-Propoziția subiectivă determină întotdeauna un **termen impersonal** în regenta sa:
+Subiectiva poate depinde de un **verb personal** (*Cine muncește / câștigă./*) sau de o **construcție impersonală**. Mai jos sunt prezentate principalele construcții impersonale:
 
 #### 1. Adverbe și locuțiuni adverbiale predicative (urmate de *că* / *să*):
 Îndeplinesc funcția de predicat verbal:

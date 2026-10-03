@@ -1,4 +1,5 @@
 ---
+seo_title: Cum legăm termenii în „nu procurorul, ci avocatul”?
 category: Morfologie
 prompt: Alege conjuncția corectă după negație.
 question_title: >-

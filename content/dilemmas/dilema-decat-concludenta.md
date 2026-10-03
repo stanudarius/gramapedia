@@ -1,4 +1,5 @@
 ---
+seo_title: Mai concludentă decât mărturia sau ca mărturia?
 category: Lexicosemantică
 prompt: Alege construcția corectă a comparației.
 question_title: >-

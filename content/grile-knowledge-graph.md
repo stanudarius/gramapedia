@@ -13,7 +13,7 @@
 - `GRI-001`–`GRI-451` = întrebare individuală, cu numărul original păstrat.
 - `primary_category` este gruparea principală; `related` păstrează legături către teme apropiate.
 - `answer_key` conține litera variantei corecte.
-- În text pot rămâne artefacte de paginare sau de tabel din PDF; extracția brută este sursa de control.
+- Exercițiile revizuite au câmpurile `explanation` și `reviewed_at`. Referința `source` păstrează proveniența; enunțul și baremul pot fi corectate editorial față de extracția brută.
 
 ## Nod rădăcină
 
@@ -73,13 +73,15 @@ c) a, i, â, e, o d) e, u, ă
 - **primary_category:** `[[GRI-FON]]`
 - **related:** —
 - **answer_key:** `b`
+- **explanation:** Rău, lui, rai, iar și stea conțin diftongi. În seria d, aer conține hiatul a-e, deci seria nu îndeplinește cerința.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:6–9`
 
 #### Enunț și variante
 
 Conțin diftongi cuvintele din seria:
 a) lecția, aluatul, scaunul, dualism b) rău, lui, rai, iar, stea
-c) chiar, gheară, cioc, ceară, sprânceană, maghiar, ureche d) nu-i, să-i, dă-i, ba-i
+c) chiar, gheară, cioc, ceară, sprânceană, maghiar, ureche d) nu-i, să-i, dă-i, aer
 
 ### `GRI-003` — Întrebarea 3
 
@@ -87,6 +89,8 @@ c) chiar, gheară, cioc, ceară, sprânceană, maghiar, ureche d) nu-i, să-i, d
 - **primary_category:** `[[GRI-FON]]`
 - **related:** —
 - **answer_key:** `b`
+- **explanation:** Aripioară, leoaică, taioare și creioane conțin triftongi. În seria d, mi-a și ți-a conțin diftongi, nu triftongi.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:9–14`
 
 #### Enunț și variante
@@ -95,7 +99,7 @@ Conțin triftongi cuvintele din seria:
 a) chioară, cioară, gioarsă, sfărâmicioasă, ochioasă, ghioagă
 b) aripioară, leoaică, taioare, creioane
 c) dubioasă, curioasă, furioasă, caprioară
-d) ia-i, i-ai, ni-oi, ți-oi, mi-au, i-au
+d) ia-i, i-ai, mi-a, ți-a
 
 ### `GRI-004` — Întrebarea 4
 
@@ -243,15 +247,17 @@ c) cooperație, iarbă, roi, soare; d. fuior, iarbă, nuia, soare;
 - **primary_category:** `[[GRI-FON]]`
 - **related:** [[GRI-VOC]]
 - **answer_key:** `a`
+- **explanation:** În seria a, vocalele alăturate sunt în hiat: a-er, po-et, al-co-ol, fi-i-că. În celelalte serii apar diftongi.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2116–2121`
 
 #### Enunț și variante
 
-Nu conțin diftongi toate cuvintele din seria :
-a) mesteacăn, coafor, oacheș, lingual
-b) lornion, înfiera, jaguar, îngăima
-c) gheață, leandru, aghiotant, foileton
-d) iguană, impiegat, inaugura, fiică
+Nu conțin diftongi cuvintele din seria:
+a) aer, poet, alcool, fiică
+b) soare, seară, iarbă, pâine
+c) cai, lei, pui, doi
+d) iarnă, deal, moară, floare
 
 ### `GRI-401` — Întrebarea 401
 
@@ -380,6 +386,8 @@ d) buldozăr, picap, lider, indemnizație, excepție, contingent
 - **primary_category:** `[[GRI-ORT]]`
 - **related:** —
 - **answer_key:** `c`
+- **explanation:** DOOM3 înregistrează forma sociocultural, fără cratimă; sud-estic și instructiv-educativ se scriu cu cratimă.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:57–61`
 
 #### Enunț și variante
@@ -387,7 +395,7 @@ d) buldozăr, picap, lider, indemnizație, excepție, contingent
 Sunt scrise corect toate cuvintele din seria:
 a) socio-cultural, sud-estic, instructiv-educativ, un așa-zis prieten, clar-obscur, clar-văzător
 b) sociocultural, sudestic, instructiveducativ, un așazis prieten, clarobscur, clarvăzștor
-c) socio-cultural, sud-estic, instructiv-educativ, un așa-zis prieten, clarobscur, clarvăzător
+c) sociocultural, sud-estic, instructiv-educativ, un așa-zis prieten, clarobscur, clarvăzător
 
 ### `GRI-014` — Întrebarea 14
 
@@ -441,7 +449,9 @@ c) întâia d) antâia
 - **number:** 17
 - **primary_category:** `[[GRI-ORT]]`
 - **related:** [[GRI-NUM]]
-- **answer_key:** `b`
+- **answer_key:** `d`
+- **explanation:** Adjectivele cenușiu și argintiu au pluralul cenușii, respectiv argintii. Vii, zglobii și pustii se scriu aici cu doi i.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:75–80`
 
 #### Enunț și variante
@@ -618,6 +628,8 @@ d) șapte semne de punctuație;
 - **primary_category:** `[[GRI-ORT]]`
 - **related:** —
 - **answer_key:** `c`
+- **explanation:** Virgula detașează comparația ca în biserică. Punctuația nu este un mijloc de a elimina o cacofonie.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:724–729`
 
 #### Enunț și variante
@@ -625,8 +637,8 @@ d) șapte semne de punctuație;
 Virgula din textul : " Era o tăcere adâncă, ca în biserică" este întrebuințată pentru:
 a) coordonarea a două părți de propoziție;
 b) coordonarea a două părți de vorbire;
-c) evitarea unei cacofonii;
-d) enumerarea unor părți de propozitie de același fel;
+c) izolarea unei comparații explicative;
+d) enumerarea unor părți de propoziție de același fel;
 
 ### `GRI-151` — Întrebarea 151
 
@@ -1382,6 +1394,8 @@ c) douăsprezece octombrie, locul al optulea, nou-veniți, voi trebuia (să plec
 - **primary_category:** `[[GRI-VOC]]`
 - **related:** —
 - **answer_key:** `d`
+- **explanation:** Armaș și pârcălab denumesc vechi dregătorii, feregea o piesă de îmbrăcăminte istorică, iar părete este o formă veche pentru perete. Pârău este un cuvânt curent.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:802–807`
 
 #### Enunț și variante
@@ -1390,7 +1404,7 @@ Identifică seria în care există numai arhaisme:
 a) crenel, irod, polcovnic, truver;
 b) cetate, cneaz, ipohondru, postelnic;
 c) chezaș, greșale, ispravnic, ordonanță;
-d) armaș, feregea, pârău, părete.
+d) armaș, feregea, pârcălab, părete.
 
 ### `GRI-165` — Întrebarea 165
 
@@ -1465,12 +1479,14 @@ d) dus pe gânduri - absorbit, preocupat, trist;
 - **number:** 169
 - **primary_category:** `[[GRI-VOC]]`
 - **related:** —
-- **answer_key:** `b`
+- **answer_key:** `d`
+- **explanation:** Nevăzător și nevăzut sunt derivate cu ne-, iar a prevedea este derivat cu pre-. Formele alerg și căluți ilustrează flexiunea unor cuvinte, nu formarea unor derivate noi.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:833–838`
 
 #### Enunț și variante
 
-Identifică seria care conține numai derivate ale cuvântului inițial:
+Identifică seria care conține numai forme de dicționar ale unor cuvinte obținute prin derivare, direct sau în etape, de la cuvântul inițial:
 a) a alerga - alerg, alergare, alergător;
 b) cal - călăreț, căluț, căluți;
 c) a fi - ființă, fiu, neființă;
@@ -1592,22 +1608,26 @@ d) antonime
 - **primary_category:** `[[GRI-VOC]]`
 - **related:** —
 - **answer_key:** `c`
+- **explanation:** Un neologism este un element lexical nou în limbă. Poate fi un împrumut, o formație nouă pe baza elementelor existente sau un sens nou al unui cuvânt.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2136–2141`
 
 #### Enunț și variante
 
-Este neologism cuvântul :
-a) limbă
-b) ființă
-c) a depăși
-d) ispravnic
+Ce este un neologism?
+a) Un cuvânt ieșit din uz.
+b) Un cuvânt folosit numai într-o anumită regiune.
+c) Un cuvânt sau un sens intrat de curând în limbă.
+d) Un cuvânt cu sens opus altui cuvânt.
 
 ### `GRI-405` — Întrebarea 405
 
 - **number:** 405
 - **primary_category:** `[[GRI-VOC]]`
 - **related:** —
-- **answer_key:** `b`
+- **answer_key:** `a`
+- **explanation:** Buged înseamnă umflat, buhăit sau puhav. Balanța veniturilor și cheltuielilor se referă la buget, un alt cuvânt.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2141–2143`
 
 #### Enunț și variante
@@ -1751,7 +1771,7 @@ Cuvântul " a evoca" înseamnă :
 a) a implora o forță în clipele grele
 b) a învia amintiri
 c) a aduce numele unui argument în sprijinul unei idei
-c) a invita
+d) a invita
 
 ### `GRI-415` — Întrebarea 415
 
@@ -1854,12 +1874,14 @@ c) a face (cuiva) zile fripte d. a lua (cuiva) capul
 - **primary_category:** `[[GRI-VOC]]`
 - **related:** —
 - **answer_key:** `c`
+- **explanation:** Devoțiune poate însemna evlavie sau devotament, inclusiv abnegație. Indiferență nu este sinonim; exprimă lipsa de interes sau de participare afectivă.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2220–2222`
 
 #### Enunț și variante
 
 Cuvântul "devoțiune" nu este sinonim cu :
-a) pietate b. cucernicie c. abnegație d. evlavie
+a) pietate b. cucernicie c. indiferență d. evlavie
 
 ### `GRI-423` — Întrebarea 423
 
@@ -1928,11 +1950,13 @@ d) ghiveci, magiun, cazma
 - **primary_category:** `[[GRI-VOC]]`
 - **related:** —
 - **answer_key:** `c`
+- **explanation:** Efemer și vremelnic înseamnă de scurtă durată. Formele comparate trebuie să aibă același gen și număr.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2246–2248`
 
 #### Enunț și variante
 
-"Efemere" este sinonim cu :
+"Efemer" este sinonim cu :
 a) efervescent b. veșnic c. vremelnic d. etern
 
 ### `GRI-429` — Întrebarea 429
@@ -2083,15 +2107,17 @@ d) perceptorul copiilor
 - **primary_category:** `[[GRI-VOC]]`
 - **related:** —
 - **answer_key:** `a`
+- **explanation:** A frustra pe cineva de ceva înseamnă a-l lipsi de ceva. Participiul este frustrat, cu r după t; frustrant este adjectivul cu sensul care provoacă frustrare.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2288–2293`
 
 #### Enunț și variante
 
-Nu există nicio greșeală în enunțul :
-a) Exhibițiile făcute pentru a scăpa de fisc l-au coborât mult în ochii colegilor.
-b) Tinerii noștri necesită mulți bani ca să se distreze.
-c) Trebuie ca să vii pe la mine.
-d) În copilărie, copilul a fost frustat de iubirea a lor săi.
+Care enunț folosește corect verbul „a frustra” și participiul său?
+a) Copilul a fost frustrat de afecțiunea părinților.
+b) Copilul a fost frustat de afecțiunea părinților.
+c) Copilul a fost frustrant de afecțiunea părinților.
+d) Copilul a fost frustrați de afecțiunea părinților.
 
 ### `GRI-441` — Întrebarea 441
 
@@ -2266,13 +2292,15 @@ c) obligatorie în frazele 2, 3 si 5 și interzisă în 1 și 4 d. obligatorie �
 - **primary_category:** `[[GRI-VERB]]`
 - **related:** —
 - **answer_key:** `c`
+- **explanation:** La indicativ prezent spunem noi luăm, voi luați. Luam, fără ă, este forma de imperfect.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:127–130`
 
 #### Enunț și variante
 
 Verbul "a lua" are, la indicativ prezent I și a II-a plural, formele din seria:
 a) luom, luați b) lom, loați
-c) luam, luați d) loam, loați
+c) luăm, luați d) loam, loați
 
 ### `GRI-028` — Întrebarea 28
 
@@ -2328,15 +2356,17 @@ d) voi fii, voi știi, voi privii, mă voi sfi, voi pusti, voi înmi
 - **primary_category:** `[[GRI-VERB]]`
 - **related:** —
 - **answer_key:** `b`
+- **explanation:** Imperativul afirmativ este fii, iar cel negativ este nu fi. Formele de plural sunt scrieți, fiți și sfiiți-vă.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:145–150`
 
 #### Enunț și variante
 
 Sunt corecte formele de imperativ din seria:
 a) scrie, nu scrie, fii, nu fii, sfiestete, nu te sfii (tu)
-scrieti, nu scrieti, fiti, nu fiti, sfiiti-va, nu va sfiiti (voi)
-b) scrie, nu scrie, fii, nu fi, sfieste-te, nu te sfii (tu)
-scrieti, nu scrieti, fiti, nu fiti, sfiiti-va, nu va sfiiti (voi)
+scrieți, nu scrieți, fiți, nu fiți, sfiiți-vă, nu vă sfiiți (voi)
+b) scrie, nu scrie, fii, nu fi, sfiește-te, nu te sfii (tu)
+scrieți, nu scrieți, fiți, nu fiți, sfiiți-vă, nu vă sfiiți (voi)
 
 ### `GRI-032` — Întrebarea 32
 
@@ -2424,12 +2454,14 @@ d) adverb
 - **number:** 113
 - **primary_category:** `[[GRI-VERB]]`
 - **related:** —
-- **answer_key:** `c`
+- **answer_key:** `d`
+- **explanation:** A fost are aici sensul impersonal a fost sortit să se întâmple. El este subiectul verbului să ispășească, nu al lui a fost.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:534–539`
 
 #### Enunț și variante
 
-În exemplul: "A fost să ispășească el pentru toți, verbul "a fi" are valoare de:
+În exemplul: "A fost să ispășească el pentru toți", verbul "a fi" are valoare de:
 a) verb copulativ
 b) verb auxiliar
 c) verb predicativ și personal
@@ -2514,7 +2546,9 @@ d) activă sau pasivă, contextul menținând ambiguitatea
 - **number:** 224
 - **primary_category:** `[[GRI-VERB]]`
 - **related:** [[GRI-SINT]]
-- **answer_key:** `c`
+- **answer_key:** `d`
+- **explanation:** La perfect simplu, persoana I singular, tema pustii- primește desinența -i: eu pustiii. Persoana a III-a singular este el pustii.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1112–1115`
 
 #### Enunț și variante
@@ -2593,7 +2627,9 @@ d) imperativ
 - **number:** 257
 - **primary_category:** `[[GRI-VERB]]`
 - **related:** —
-- **answer_key:** `a`
+- **answer_key:** `d`
+- **explanation:** A veni este aici o formă populară de viitor, echivalentă cu va veni. De are valoare condițională, dar nu transformă timpul verbului în condițional-optativ.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1288–1293`
 
 #### Enunț și variante
@@ -2625,20 +2661,18 @@ d) zi !, nu zii !, ziceți !, nu ziceți !
 - **number:** 399
 - **primary_category:** `[[GRI-VERB]]`
 - **related:** [[GRI-SINT]]
-- **answer_key:** `d`
+- **answer_key:** `a`
+- **explanation:** Este în grădină înseamnă se află; este vesel alcătuiește un predicat nominal; este lăudat de profesor este o construcție pasivă cu auxiliarul a fi.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2109–2116`
 
 #### Enunț și variante
 
-În versurile : “De fapt eram Cenușăreasa,/ eram cea care poartă viața și cântă,/ eram aproape de
-pământ și frântă/ de marea mea putere ca un ram." (M. Isanos), verbul “a fi" (prezent în text sau
-subînțeles) are valoare :
-a) predicativă, completivă și auxiliară
-b) predicativă și copulativă
-c) predicativă și auxiliară
-d) copulativă și auxiliară
-
----
+În enunțurile „Copilul este în grădină”, „Copilul este vesel” și „Copilul este lăudat de profesor”, verbul „a fi” are, în ordine, valorile:
+a) predicativă, copulativă, auxiliară
+b) copulativă, predicativă, auxiliară
+c) auxiliară, copulativă, predicativă
+d) predicativă, auxiliară, copulativă
 
 ## `GRI-SUBST` — Substantivul
 
@@ -2764,6 +2798,8 @@ d) (a) seconda, ostatec, cismar
 - **primary_category:** `[[GRI-SUBST]]`
 - **related:** [[GRI-SINT]]
 - **answer_key:** `d`
+- **explanation:** În DOOM3, pluralul substantivului matrice este matrici. Varianta d folosește vechiul plural matrice.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:189–194`
 
 #### Enunț și variante
@@ -2905,11 +2941,13 @@ d) dens, treaz, verde, roșu, feroce
 - **primary_category:** `[[GRI-NUM]]`
 - **related:** [[GRI-PRON]], [[GRI-ADV]]
 - **answer_key:** `c`
+- **explanation:** Pronumele negativ niciunul se scrie într-un cuvânt. Nu este aici o coordonare de tipul nici unul, nici altul.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:437–442`
 
 #### Enunț și variante
 
-În exemplul: "Nu l-a văzut pe nici unul dintre ei", cuvântul "nici unul" este:
+În exemplul: "Nu l-a văzut pe niciunul dintre ei", cuvântul "niciunul" este:
 a) adverb + pronume nehotărât
 b) conjuncție coordonatoare + numeral cardinal
 c) pronume negativ
@@ -3041,12 +3079,14 @@ d) Le vede bine la matematică !
 - **primary_category:** `[[GRI-PRON]]`
 - **related:** —
 - **answer_key:** `d`
+- **explanation:** Nicio este adjectiv pronominal negativ. Nici din al doilea exemplu este adverb; în nici unul, nici altul, unul este pronume nehotărât, iar nici se scrie separat.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:381–391`
 
 #### Enunț și variante
 
 În exemplele:
-"Nici o fată nu a venit"
+"Nicio fată nu a venit"
 "Nici fata aceasta nu știe"
 "Nici unul, nici altul nu se interesează", există:
 a) pronume negative
@@ -3109,12 +3149,14 @@ d) adjectiv
 - **primary_category:** `[[GRI-PRON]]`
 - **related:** —
 - **answer_key:** `a`
+- **explanation:** Fiecare, altul și niciunul au corespondente adjectivale: fiecare elev, alt elev, niciun elev.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:457–460`
 
 #### Enunț și variante
 
 Conține numai pronume care își pot schimba valoarea devenind adjective pronominale, seria:
-a) fiecare, altul, nici unul b) ce, ai mei, eu
+a) fiecare, altul, niciunul b) ce, ai mei, eu
 c) sie, însuși, tot d) unul, oricine, noi
 
 ### `GRI-098` — Întrebarea 98
@@ -3409,16 +3451,18 @@ d) pronume posesiv în cazul acuzativ
 - **number:** 259
 - **primary_category:** `[[GRI-PRON]]`
 - **related:** —
-- **answer_key:** `b`
+- **answer_key:** `c`
+- **explanation:** În și-a adus aminte, și- este pronume reflexiv în dativ. Și de tatăl ei are sensul și despre tatăl ei, în plus; ultimul și coordonează două propoziții.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1299–1305`
 
 #### Enunț și variante
 
 În enunțul : “Atunci fata și-a adus aminte și de tatăl ei și a început să plângă.", cuvântul “și" are,
 în ordinea apariției, următoarele valori :
-a) conjunțtie coordonatoare copulativă; adverb de mod; pronume reflexiv
+a) adverb; conjuncție coordonatoare copulativă; pronume reflexiv
 b) conjuncție coordonatoare copulativă; adverb de mod; pronume reflexiv
-c) pronume reflexiv; adverb de mod; conjuncție coordonatoare copulativă
+c) pronume reflexiv; adverb cu valoare aditivă; conjuncție coordonatoare copulativă
 d) pronume reflexiv
 
 ### `GRI-263` — Întrebarea 263
@@ -3810,7 +3854,9 @@ d) Cât de frumoasă ești !
 - **number:** 391
 - **primary_category:** `[[GRI-ADV]]`
 - **related:** [[GRI-SINT]]
-- **answer_key:** `c`
+- **answer_key:** `a`
+- **explanation:** Locuțiunile vizate sunt a-și da osteneala (verbală), de toate zilele (adjectivală), cu totul (adverbială) și față de (prepozițională).
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2061–2069`
 
 #### Enunț și variante
@@ -3818,7 +3864,7 @@ d) Cât de frumoasă ești !
 În fraza : “Cine își dă osteneala să privească traiul de toate zilele al țăranului român, acela va
 ajunge la o concluzie cu totul deosebită : va vedea că ceea ce deosebește pe plugarul român de
 neamurile vecine este o mare cumpătare în judecată și o foarte delicată rezervă față de alții." (Simion
-Mehedinți), se pot identifica, în ordine, urmatoarele locuțiuni :
+Mehedinți), ce fel de locuțiuni sunt, în ordine, „își dă osteneala”, „de toate zilele”, „cu totul” și „față de”?
 a) verbală, adjectivală, adverbială, prepozițională
 b) adjectivală, adjectivală, pronominală, conjunctivală
 c) verbală, adjectivală, adverbială, pronominală, conjuncțională
@@ -3887,15 +3933,17 @@ c) în centrul, conform, de pe lângă, conform cu d) împotriva, împrejurul, �
 - **primary_category:** `[[GRI-PREP]]`
 - **related:** [[GRI-SINT]]
 - **answer_key:** `a`
+- **explanation:** Contra, împotriva și asupra cer genitivul. Împotrivă, fără -a final, este adverb.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1220–1227`
 
 #### Enunț și variante
 
 Se construiesc cu genitivul următoarele prepoziții :
 
-a) contra, împotrivă, asupra
+a) contra, împotriva, asupra
 b) contrar, grație, potrivit
-c) conform, multumită, asemenea
+c) conform, mulțumită, asemenea
 d) pentru, peste, lângă
 
 ---
@@ -3986,7 +4034,9 @@ d) interjecție
 - **number:** 271
 - **primary_category:** `[[GRI-INT]]`
 - **related:** [[GRI-SINT]]
-- **answer_key:** `a`
+- **answer_key:** `b`
+- **explanation:** Ia din Ia vino la mine este interjecție de îndemn. În celelalte enunțuri este o formă a verbului a lua.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1366–1371`
 
 #### Enunț și variante
@@ -4122,7 +4172,9 @@ d) există mai multe greșeli
 - **number:** 129
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `c`
+- **answer_key:** `a`
+- **explanation:** Cui are funcția de subiect al lui merită în subordonată, dar forma de dativ este impusă de regentul dă. Este o construcție relativă cu împletire de relații sintactice.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:604–611`
 
 #### Enunț și variante
@@ -4272,11 +4324,13 @@ d) complement circumstanțial de mod
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
 - **answer_key:** `c`
+- **explanation:** Gerunziul exprimă motivul rezultatului: a luat o notă mică fiindcă nu a învățat lecția.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:656–661`
 
 #### Enunț și variante
 
-În propoziția "Neînvățând, nu vei avea șansă de reușită.", cuvântul "Neînvățând" este:
+În propoziția "Neînvățând lecția, a luat o notă mică.", cuvântul "Neînvățând" este:
 a) complement circumstanțial de mod
 b) complement circumstanțial de timp
 c) complement circumstanțial de cauză
@@ -4387,11 +4441,13 @@ d) amândouă - subiective
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
 - **answer_key:** `a`
+- **explanation:** În analiza școlară tradițională, a-i părea rău este o expresie impersonală, iar subordonata introdusă prin că este subiectivă.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:696–701`
 
 #### Enunț și variante
 
-În fraza: "O să-i pară rău ca n-a venit", propoziția subordonată este:
+În fraza: "O să-i pară rău că n-a venit", propoziția subordonată este:
 a) subiectivă
 b) completivă indirectă
 c) completivă directă
@@ -4763,7 +4819,9 @@ c) circumstanțială de cauză.
 - **number:** 201
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `d`
+- **answer_key:** `b`
+- **explanation:** Noastră este adjectiv pronominal posesiv și se acordă în caz cu fața, aflat în acuzativ după în. Nu trebuie confundat cu un pronume personal în genitiv.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:986–992`
 
 #### Enunț și variante
@@ -4831,11 +4889,13 @@ d) Copii din cartier joacă împotriva voastră
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** [[GRI-SUBST]]
 - **answer_key:** `c`
+- **explanation:** Contrar este aici prepoziție cu regim de dativ. Substantivul voinței are caz; prepoziția contrar este invariabilă și nu are caz.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1016–1018`
 
 #### Enunț și variante
 
-În enunțul “Contrar voinței voastre, am venit aici", cuvântul “contrar" este în cazul :
+În enunțul “Contrar voinței voastre, am venit aici", substantivul “voinței" este în cazul :
 a) acuzativ b. genitiv c. dativ d. vocativ
 
 ### `GRI-207` — Întrebarea 207
@@ -4859,12 +4919,14 @@ d) Te ajung eu mai târziu !
 - **number:** 208
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** [[GRI-SUBST]]
-- **answer_key:** `c`
+- **answer_key:** `d`
+- **explanation:** Secerătoare, tei și unghi au forme identice la singular și plural. În DOOM3, pluralul lui matrice este matrici.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1023–1028`
 
 #### Enunț și variante
 
-Au aceași formă la singular și la plural toate substantivele din seria :
+Au aceeași formă la singular și la plural toate substantivele din seria :
 a) cicatrice, vulpoi, carte
 b) hârtie, bebe, creion
 c) unchi, învățătoare, matrice
@@ -4892,11 +4954,13 @@ d) creștinism, soare, unt, catană
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** [[GRI-SUBST]]
 - **answer_key:** `c`
+- **explanation:** Ingineră, bunică, prietenă și suedeză sunt substantive feminine formate cu sufixul moțional -ă. Derivarea nu trebuie confundată cu flexiunea prin desinențe.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1033–1039`
 
 #### Enunț și variante
 
-Se pot forma substantive de genul feminin, prin adăugarea desinenței “a", la toate substantivele
+Se pot forma substantive de genul feminin, prin adăugarea sufixului moțional „-ă”, la toate substantivele
 din seria :
 a) cal, nor, lup, foc, var
 b) școlar, elefant, băiat, elev
@@ -4909,13 +4973,15 @@ d) copil, urs, lup, stejar
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** [[GRI-SUBST]]
 - **answer_key:** `b`
+- **explanation:** Pluralul lui accident este accidente. Căpșune, plaje, hoteluri și surori sunt forme corecte; sore are utilizări specializate, nu înlocuiește pluralul obișnuit surori.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1039–1046`
 
 #### Enunț și variante
 
 Sunt corecte toate formele de plural ale substantivelor din seria :
 a) accidente, căpșuni, plăji, hoteluri, sore
-b) accidenți, căpșune, plaje, hoteluri, surori
+b) accidente, căpșune, plaje, hoteluri, surori
 c) accidenți, căpșune, plăji, hoteluri, surori
 d) accidenți, căpșune, plaje, hoteluri, sore
 
@@ -5056,11 +5122,13 @@ d) genitiv
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
 - **answer_key:** `c`
+- **explanation:** Formele cerute sunt articulate hotărât: cinstei, lenei, onoarei, gărzii. Cu articol nehotărât, construcția ar începe cu unei.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1115–1120`
 
 #### Enunț și variante
 
-Sunt corecte toate formele de dativ-genitiv, singular, cu articol nehotărât din seria :
+Sunt corecte toate formele de dativ-genitiv, singular, cu articol hotărât din seria :
 a) cinstii, lenei, onoarei, gardei
 b) cinstii, lenii, onorii, gardei
 c) cinstei, lenei, onoarei, gărzii
@@ -5137,6 +5205,8 @@ d) atribut substantival apozițional
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
 - **answer_key:** `b`
+- **explanation:** Surâzândă se acordă la feminin singular și are valoare adjectivală. Gerunziul verbal propriu-zis, surâzând, este invariabil.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1164–1170`
 
 #### Enunț și variante
@@ -5144,7 +5214,7 @@ d) atribut substantival apozițional
 În fraza : “Atunci tu în întuneric te apropii surâzândă,/ Albă ca zăpada iernii, dulce ca o zi de
 vară" (M. Eminescu), “surâzândă" este :
 a) adverb de mod
-b) verb la gerunziu acordat
+b) adjectiv provenit din gerunziu
 c) adjectiv propriu-zis
 d) verb la participiu
 
@@ -5411,7 +5481,9 @@ c) [. ] d. [. ]; [ ? ]; [ ! ]
 - **number:** 274
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `d`
+- **answer_key:** `c`
+- **explanation:** Cliticul -i înseamnă său și exprimă posesorul părului. În analiza școlară tradițională, este atribut pronominal în dativ posesiv, nu adjectiv.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1379–1384`
 
 #### Enunț și variante
@@ -5558,12 +5630,14 @@ d) Ce ție nu-ți place altuia nu-i face
 - **number:** 283
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `a`
+- **answer_key:** `b`
+- **explanation:** De acolo este un grup format din prepoziție și adverb de loc care determină substantivul băncile, deci are funcția de atribut adverbial.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1428–1433`
 
 #### Enunț și variante
 
-În enunțul : “În băncile din față erau câțiva elevi silitori.", cuvintele “din față" sunt :
+În enunțul : “În băncile de acolo erau câțiva elevi silitori.", cuvintele “de acolo" sunt :
 a) atribut substantival prepozițional
 b) atribut adverbial
 c) complement circumstanțial de loc
@@ -5607,22 +5681,26 @@ d) verb la gerunziu
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** [[GRI-VERB]]
 - **answer_key:** `d`
+- **explanation:** Grijă este substantiv, iar grupul cu grijă arată cum scrie elevul. Un circumstanțial de mod poate fi exprimat și printr-un substantiv cu prepoziție.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1445–1450`
 
 #### Enunț și variante
 
-Complementul circumstanțial de mod nu se exprimă prin :
-a) verbe la participiu
-b) verbe la gerunziu și la infinitiv
-c) adverbe
-d) substantive
+În enunțul „Elevul scrie cu grijă”, circumstanțialul de mod „cu grijă” este exprimat prin:
+a) verb la participiu
+b) verb la gerunziu
+c) adjectiv
+d) substantiv precedat de prepoziție
 
 ### `GRI-287` — Întrebarea 287
 
 - **number:** 287
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `a`
+- **answer_key:** `d`
+- **explanation:** În Fuge repede spre casă, verbul intranzitiv a fugi este determinat de circumstanțiale de mod și de loc. Nu cere un complement direct, iar atributele determină termeni nominali.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1450–1455`
 
 #### Enunț și variante
@@ -5816,18 +5894,18 @@ d) nu are funcție sintactică, deoarece este articol
 - **number:** 300
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `c`
+- **answer_key:** `a`
+- **explanation:** Stropirea este subiectul despre care se afirmă că a fost interzisă. Forma pasivă nu îl transformă în complement direct.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1519–1528`
 
 #### Enunț și variante
 
-Cuvintele din propoziția : “Stropirea copiilor cu apa de către colegii lor a fost interzisă.", au, în
-ordine, următoarele funcții sintactice :
-a) subiect, atribut, atribut, atribut, atribut, predicat verbal
-b) subiect, atribut, complement indirect, atribut, atribut, predicat verbal
-c) subiect, atribut, complement indirect, complement de agent, atribut, predicat verbal, complement de
-mod
-d) subiect, atribut, atribut, complement de agent, atribut, predicat nominal
+În propoziția „Stropirea copiilor cu apă de către colegii lor a fost interzisă”, substantivul „Stropirea” are funcția de:
+a) subiect
+b) complement direct
+c) complement de agent
+d) circumstanțial de mod
 
 ### `GRI-301` — Întrebarea 301
 
@@ -5882,16 +5960,18 @@ d) genitiv
 - **number:** 304
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `c`
+- **answer_key:** `d`
+- **explanation:** Mulți bani este complementul direct. Pe carte exprimă obiectul pentru care se plătește și este complement prepozițional; în terminologia tradițională, era inclus la complementul indirect.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1543–1548`
 
 #### Enunț și variante
 
-În enunțul : "Pe carte am dat mulți bani.", cuvântul "pe carte" este :
+În enunțul : "Pe carte am dat mulți bani.", grupul "pe carte" este :
 a) complement circumstanțial de loc
 b) subiect
 c) complement direct
-d) complement indirect
+d) complement prepozițional
 
 ### `GRI-305` — Întrebarea 305
 
@@ -6031,7 +6111,9 @@ d) 1 predicat verbal și 4 predicate nominale
 - **number:** 314
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `b`
+- **answer_key:** `d`
+- **explanation:** Oricărei determină substantivul fete, cu care se acordă. Este adjectiv pronominal nehotărât cu funcția de atribut adjectival; grupul oricărei fete este complement indirect.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1600–1606`
 
 #### Enunț și variante
@@ -6099,12 +6181,14 @@ d) numai predicate verbale
 - **number:** 318
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `c`
+- **answer_key:** `b`
+- **explanation:** În analiza școlară, participiul care determină și se acordă cu un substantiv are valoare adjectivală, deci formează atribut adjectival. Gerunziul neacordat poate forma atribut verbal: oameni suferind.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1625–1630`
 
 #### Enunț și variante
 
-Atributul verbal nu se exprimă prin verb la modul :
+Atributul verbal nu se exprimă prin verb la forma nepersonală :
 a) infinitiv
 b) participiu
 c) gerunziu neacordat
@@ -6167,14 +6251,16 @@ d) 8 atribute adjectivale
 - **number:** 322
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `c`
+- **answer_key:** `a`
+- **explanation:** Ta este adjectiv pronominal posesiv acordat cu cetățuia, în acuzativ după în. Sensul posesiv nu implică automat cazul genitiv.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1649–1655`
 
 #### Enunț și variante
 
 În versurile : "În cetățuia ta de ape/ Dorm cântecele noastre toate...." (O. Goga), cuvântul "ta"
 este :
-a) atribut adjectival exprimat prin adjectiv posesiv în cazul în cazul acuzativ
+a) atribut adjectival exprimat prin adjectiv posesiv în cazul acuzativ
 b) atribut pronominal exprimat prin pronume posesiv în cazul genitiv
 c) atribut adjectival exprimat prin adjectiv posesiv în cazul genitiv
 d) complement circumstanțial de loc
@@ -6184,7 +6270,9 @@ d) complement circumstanțial de loc
 - **number:** 323
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `a`
+- **answer_key:** `d`
+- **explanation:** Unui este articol nehotărât atașat substantivului nufăr la genitiv singular. Nu are aici sens numeral contrastiv și nu se analizează ca atribut separat.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1655–1663`
 
 #### Enunț și variante
@@ -6361,13 +6449,15 @@ d) Cui îi este sete ?
 - **number:** 335
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `d`
+- **answer_key:** `b`
+- **explanation:** Un complement poate determina un verb, un adjectiv sau un adverb, dar nu o conjuncție. De exemplu: răspunde elevului, util elevului, asemenea elevului.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1719–1721`
 
 #### Enunț și variante
 
 Complementul nu poate determina :
-a) adjectiv b. pronume c. verb d. adverb
+a) adjectiv b. conjuncție c. verb d. adverb
 
 ### `GRI-336` — Întrebarea 336
 
@@ -6459,12 +6549,14 @@ d) circumstanțială de mod
 - **number:** 341
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `c`
+- **answer_key:** `b`
+- **explanation:** A însemna are aici valoare copulativă: învățarea înseamnă înțelegere. Prima subordonată ocupă poziția de subiect, iar ultima poziția de nume predicativ.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1752–1757`
 
 #### Enunț și variante
 
-În fraza : " Dacă învață (1)/ înseamnă (2)/ că va înțelege (3)/", propozițiile subordonate sunt :
+În fraza : " Să înveți (1)/ înseamnă (2)/ să înțelegi (3)/", propozițiile subordonate sunt :
 a) condițională și completivă directă
 b) subiectivă și predicativă
 c) condițională și predicativă
@@ -6508,6 +6600,8 @@ d) Du-te de te culcă !
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
 - **answer_key:** `c`
+- **explanation:** A conta pe cineva cere prepoziția pe. În terminologia actuală, subordonata este completivă prepozițională; gramatica tradițională o includea la completiva indirectă.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1767–1772`
 
 #### Enunț și variante
@@ -6515,7 +6609,7 @@ d) Du-te de te culcă !
 În fraza : "Contează (1)/ pe cine e cel mai bun (2)/", propoziția subordonată este :
 a) subiectivă
 b) completivă directă
-c) completivă indirectă
+c) completivă prepozițională
 d) predicativă
 
 ### `GRI-345` — Întrebarea 345
@@ -6571,7 +6665,9 @@ d) subiectivă
 - **number:** 348
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `a`
+- **answer_key:** `c`
+- **explanation:** Subordonata este complementul direct al verbului dovedește și este reluată prin cliticul o. Subiectul regentei este frica de moarte.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1784–1792`
 
 #### Enunț și variante
@@ -6673,14 +6769,16 @@ c) subiectivă
 - **number:** 354
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `a`
+- **answer_key:** `b`
+- **explanation:** Ne este complementul direct al lui ajută; să înțelegem adevărul corespunde grupului la înțelegerea adevărului. În terminologia actuală, subordonata este completivă prepozițională.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1822–1826`
 
 #### Enunț și variante
 
 În fraza : "Arta este o minciună (1)/ care ne ajută (2)/ să înțelegem adevărul.(3)" (P. Picasso),
 propoziția 3 este :
-a) completivă directă b. completivă indirectă
+a) completivă directă b. completivă prepozițională
 c) atributivă d. subiectivă
 
 ### `GRI-355` — Întrebarea 355
@@ -6720,7 +6818,9 @@ d) atributivă
 - **number:** 357
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `b`
+- **answer_key:** `a`
+- **explanation:** În această construcție, una și alta au valoare de nume predicativ. Subordonatele să te plimbi și să muncești ocupă poziția de subiect.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1838–1843`
 
 #### Enunț și variante
@@ -6770,20 +6870,17 @@ d) 2 principale; 2 suniective
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
 - **answer_key:** `d`
+- **explanation:** Subordonata introdusă prin întrucât exprimă cauza afirmației artistul este liber. Este intercalată în propoziția pe care o determină și se izolează prin virgule.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1854–1864`
 
 #### Enunț și variante
 
-Fraza : “Țin (1)/ să subliniez (2)/ că (3)/ întrucât motivul vieții și al morții este învăluit în mister,
-(4)/ artistul este liber (3)/ să-l prelucreze (5)/ cum vrea. (6)", are urmatoarea structură :
-a) 1.propoziție principală; 2.completivă indirectă; 3.subiectivă; 4. consecutivă; 5.completivă directă; 6.
-modală
-b) 1.propozțtie principală; 2.completivă indirectă; 3.subiectivă; 4. cauzală; 5.completivă indirectă; 6.
-modală
-c) 1.propoziție principală; 2.subiectivă; 3.cauzală; 4. cauzală; 5.finală;
-6. predicativă
-d) 1.propoziție principală; 2.completivă directă; 3.completivă directă; 4. cauzală; 5.completivă
-indirectă; 6. modală
+În fraza „Țin să subliniez că, întrucât motivul vieții și al morții este învăluit în mister, artistul este liber să-l prelucreze cum vrea”, subordonata „întrucât motivul vieții și al morții este învăluit în mister” este:
+a) subiectivă
+b) completivă directă
+c) consecutivă
+d) cauzală
 
 ### `GRI-361` — Întrebarea 361
 
@@ -6820,22 +6917,26 @@ d) există mai multe greșeli
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
 - **answer_key:** `b`
+- **explanation:** Subordonata ocupă poziția complementului direct al verbului știu: Știu acest lucru. Subiectul regentei este eu, subînțeles.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1884–1889`
 
 #### Enunț și variante
 
-Verbul "a ști" poate fi termen regent pentru toate subordonatele cu excepția propozițiilor :
-a) subiectivă și completivă directă
-b) concesivă și consecutivă
-c) predicativă, atributivă și completivă indirectă
-d) condițională și modală
+În fraza „Știu că ai învățat lecția”, subordonata „că ai învățat lecția” este:
+a) subiectivă
+b) completivă directă
+c) predicativă
+d) atributivă
 
 ### `GRI-363` — Întrebarea 363
 
 - **number:** 363
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `c`
+- **answer_key:** `b`
+- **explanation:** Prima subordonată este obiectul lui veți face, reluat prin o. A doua exprimă ceea ce ați văzut. Ambele sunt completive directe în analiza tradițională a frazei.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1889–1895`
 
 #### Enunț și variante
@@ -6852,7 +6953,9 @@ d) P1 este completivă directă și P 2 subiectivă
 - **number:** 364
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `d`
+- **answer_key:** `a`
+- **explanation:** P2 completează interjecția predicativă iată, iar P6 verbul să încerci. P5 este subiectiva expresiei impersonale n-ar fi rău, nu completivă directă.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1895–1901`
 
 #### Enunț și variante
@@ -6901,12 +7004,14 @@ d) o subiectivă și o predicativă
 - **number:** 367
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `c`
+- **answer_key:** `b`
+- **explanation:** În analiza copulativă din acest exercițiu, supărarea lui este subiectul, iar subordonata completează verbul e ca nume predicativ. Conectorul că nu stabilește singur tipul subordonatei.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:1911–1916`
 
 #### Enunț și variante
 
-În fraza : "Supărarea lui e (1)/ fiindcă n-am rezolvat corect toate problemele. (2)", propoziția 2este
+În fraza : "Supărarea lui e (1)/ că n-am rezolvat corect toate problemele. (2)", propoziția 2 este:
 a) subiectivă
 b) predicativă
 c) cauzală
@@ -7163,7 +7268,9 @@ d) propoziția 1 este reluată în regenta ei prin pronumele personal "o"
 - **number:** 383
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `c`
+- **answer_key:** `a`
+- **explanation:** Se identifică principala, atributivele tot ce se petrece, care bate și care cugetă, consecutiva încât mi se pare și cele două subiective coordonate fiecare idee are o inimă și fiecare simțământ are un cap.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2000–2007`
 
 #### Enunț și variante
@@ -7226,7 +7333,9 @@ d) 2 principale, 3 subiective, 2 indirecte, 1 finală (2 dintre propoziții fiin
 - **number:** 386
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `a`
+- **answer_key:** `d`
+- **explanation:** De-ar veni mai repede vacanța exprimă independent o dorință. Nu indică o condiție pentru o regentă; să mă joc este subordonata de scop.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2031–2036`
 
 #### Enunț și variante
@@ -7342,23 +7451,26 @@ d) prin juxtapunere
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
 - **answer_key:** `a`
+- **explanation:** Să fii sincer ocupă poziția de subiect al expresiei este important. Conjuncția să poate introduce și o subiectivă, nu doar o finală sau o completivă.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2079–2085`
 
 #### Enunț și variante
 
-În fraza : “Ca să spui conștiinței tale că este liberă este ca și când ai asigura universul că este liber
-să fie infinit." (I. Buga), există :
-a) 1 principală, 1 predicativă, 3 completive directe, 1 finală
-b) 1 principală, 1 predicativă, 2 subiective, 2 completive directe
-c) 1 principală, 1 subiectivă, 1 predicativă, 1 completivă directă, 2 completive indirecte
-d) 1 principală, 4 completive directe, 1 finală
+În fraza „Să fii sincer este important”, propoziția „Să fii sincer” este:
+a) subiectivă
+b) completivă directă
+c) circumstanțială de scop
+d) atributivă
 
 ### `GRI-395` — Întrebarea 395
 
 - **number:** 395
 - **primary_category:** `[[GRI-SINT]]`
 - **related:** —
-- **answer_key:** `a`
+- **answer_key:** `c`
+- **explanation:** Dac-a fi auzit de dânsa este o intervenție adresată interlocutorului, izolată în enunț. Existența salăților în grădină nu depinde de faptul că interlocutorul a auzit de ea.
+- **reviewed_at:** 2026-11-28
 - **source:** `grile-extrase.txt:2085–2091`
 
 #### Enunț și variante

@@ -1,4 +1,6 @@
 ---
+card_summary: "O lege se adoptă când este aprobată oficial. A adapta înseamnă a modifica ceva pentru un alt scop."
+seo_title: Lege adoptată sau adaptată?
 category: Lexicosemantică
 prompt: Alege verbul potrivit pentru o lege aprobată de Parlament.
 question_title: >-

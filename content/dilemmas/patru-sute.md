@@ -1,19 +1,21 @@
 ---
+card_summary: "Auxiliarul și participiul sunt la plural. Forma «cheltuiți» se acordă la masculin cu «lei»."
+seo_title: "Patru sute de lei au fost cheltuiți: acordul predicatului"
 category: Sintaxă
-prompt: «Patru sute de lei este...» sau «patru sute de lei sunt...»?
+prompt: «Patru sute de lei au fost cheltuiți» sau «patru sute de lei a fost cheltuiți»?
 question_title: >-
-  «Patru sute de lei este...» sau «patru sute de lei sunt...»? Care este forma
+  «Patru sute de lei au fost cheltuiți» sau «patru sute de lei a fost cheltuiți»? Care este forma
   corectă
-wrong: Patru sute de lei este o sumă importantă
-correct: Patru sute de lei sunt o sumă importantă
-short_rule: Patru sute de lei sunt o sumă importantă.
+wrong: Patru sute de lei a fost cheltuiți
+correct: Patru sute de lei au fost cheltuiți
+short_rule: Patru sute de lei au fost cheltuiți.
 choices:
-  - Patru sute de lei este o sumă importantă.
-  - Patru sute de lei sunt o sumă importantă.
-  - Patru sute de lei fii o sumă importantă.
-correct_choice: Patru sute de lei sunt o sumă importantă.
+  - Patru sute de lei a fost cheltuiți.
+  - Patru sute de lei au fost cheltuiți.
+  - Patru sute de lei au fost cheltuit.
+correct_choice: Patru sute de lei au fost cheltuiți.
 examples:
-  - Patru sute de lei sunt o sumă importantă pentru proiect.
+  - Patru sute de lei au fost cheltuiți pentru proiect.
   - Două sute de pagini au fost analizate.
 related_ids:
   - al-carui
@@ -21,4 +23,6 @@ related_ids:
   - dilema-conform-legii
   - dilema-contrar-asteptarilor
 ---
-Când numeralul exprimă mai multe unități, predicatul se acordă la plural.
+În «Patru sute de lei au fost cheltuiți», auxiliarul și participiul se acordă la plural; participiul are forma masculină «cheltuiți», după «lei».
+
+Nu generalizăm acest exemplu la toate enunțurile despre cantități. Când o sumă este privită ca un întreg, poate interveni acordul după înțeles. Pentru a evita ezitarea, putem spune «Suma de patru sute de lei este importantă».

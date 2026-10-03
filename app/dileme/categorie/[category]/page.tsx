@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { DilemmaPreview } from "@/components/dilemma-preview";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ArrowRight, Check } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { LearningHeader } from "@/components/learning-header";
 import {
   CATEGORY_MAP,
@@ -45,9 +46,8 @@ export async function generateMetadata({
     };
   }
 
-  const dilemmas = getDilemmasByCategory(categoryName);
-  const title = `Dileme de ${categoryName} — Reguli și Exemple Corecte`;
-  const description = `Ghid complet de ${categoryName.toLowerCase()}: ${dilemmas.length} dileme rezolvate și explicate pas cu pas, cu exemple autentice și reguli DOOM3.`;
+  const title = `Dileme de ${categoryName.toLowerCase()} cu exemple`;
+  const description = CATEGORY_DESCRIPTIONS[categoryName];
   const canonicalUrl = `${siteConfig.url}/dileme/categorie/${categorySlug}/`;
 
   return {
@@ -65,7 +65,7 @@ export async function generateMetadata({
       type: "website",
       images: [
         {
-          url: `${siteConfig.url}/og-image.svg`,
+          url: `${siteConfig.url}/og-image.png`,
           width: 1200,
           height: 630,
           alt: `Dileme de ${categoryName}`,
@@ -76,7 +76,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: [`${siteConfig.url}/og-image.svg`],
+      images: [`${siteConfig.url}/og-image.png`],
     },
   };
 }
@@ -164,12 +164,8 @@ export default async function CategoryHubPage({
 
         <header className="knowledge-hero">
           <div>
-            <p className="knowledge-eyebrow">Categorie tematică</p>
-            <h1>Dileme de {categoryName}</h1>
+            <h1>Dileme de {categoryName.toLocaleLowerCase("ro")}</h1>
             <p className="knowledge-lede">{description}</p>
-          </div>
-          <div className="knowledge-hero__actions">
-            <span className="knowledge-kicker">{dilemmas.length} dileme rezolvate</span>
           </div>
         </header>
 
@@ -193,35 +189,27 @@ export default async function CategoryHubPage({
           })}
         </nav>
 
+        {categorySlug === "morfologie" && (
+          <section className="knowledge-callout" aria-label="Ghid de morfologie">
+            <div>
+              <h2>De la forma corectă la regula de acord</h2>
+              <p>La verbe, verifică persoana și numărul. La formele posesive, identifică substantivul cu care se face acordul.</p>
+              <div className="knowledge-inline-links">
+                <Link className="knowledge-text-link" href="/teorie/MOR-002/">Recapitulează pronumele</Link>
+                <Link className="knowledge-text-link" href="/teorie/MOR-003/">Recapitulează articolul</Link>
+              </div>
+            </div>
+          </section>
+        )}
+
         <section aria-label={`Lista dilemelor de ${categoryName}`}>
           <div className="related-dilemmas-grid">
             {dilemmas.map((d) => (
-              <Link
-                key={d.id}
-                href={`/dileme/${d.id}/`}
-                className="related-dilemma-card"
-              >
-                <div>
-                  <span className="related-dilemma-card__category">{d.category}</span>
-                  <h2 className="related-dilemma-card__title">{d.questionTitle}</h2>
-                </div>
-                <div className="related-dilemma-card__answer">
-                  <Check size={16} aria-hidden="true" />
-                  <span>{d.correct || d.answer}</span>
-                </div>
-              </Link>
+              <DilemmaPreview key={d.id} dilemma={d} heading="h2" />
             ))}
           </div>
         </section>
 
-        <div className="knowledge-detail-footer" style={{ marginTop: "48px" }}>
-          <Link className="knowledge-text-link" href="/dileme/">
-            <ArrowLeft size={15} aria-hidden="true" /> Înapoi la toate dilemele
-          </Link>
-          <Link className="knowledge-text-link" href="/teorie/">
-            Mergi la noțiunile de Teorie <ArrowRight size={15} aria-hidden="true" />
-          </Link>
-        </div>
       </div>
     </main>
   );
