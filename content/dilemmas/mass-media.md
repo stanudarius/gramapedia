@@ -1,7 +1,8 @@
 ---
+seo_title: "Mass-media a transmis sau au transmis?"
 category: Sintaxă
-prompt: «Mass-media a transmis» sau «mass-media au transmis»?
-question_title: «Mass-media a transmis» sau «mass-media au transmis»? Care este forma corectă
+prompt: „Mass-media a transmis” sau „mass-media au transmis”?
+question_title: „Mass-media a transmis” sau „mass-media au transmis”? Care este forma corectă?
 wrong: Mass-media au transmis informația
 correct: Mass-media a transmis informația
 short_rule: Mass-media a transmis informația.
@@ -19,4 +20,4 @@ related_ids:
   - dilema-conform-legii
   - dilema-contrar-asteptarilor
 ---
-Substantivul «mass-media» este folosit la singular în această construcție, iar predicatul se acordă la singular.
+Substantivul „mass-media” este folosit la singular în această construcție, iar predicatul se acordă la singular.

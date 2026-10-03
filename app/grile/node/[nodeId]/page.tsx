@@ -1,46 +1,59 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowLeft, BookOpen } from "lucide-react";
-import { LearningHeader } from "@/components/learning-header";
-import { GrileBrowser } from "@/components/grile-browser";
-import { getQuestionsForNode, getTheoryNode, getTheoryNodes } from "@/lib/knowledge";
+import { notFound } from "next/navigation";
+import { LearningHeader } from "@/components/learning/learning-header";
+import { GrileBrowser } from "@/components/quiz/grile-browser";
+import { JsonLd } from "@/components/json-ld";
+import { getQuestionsForNode, getQuizCollection, getQuizCollectionNodes } from "@/lib/content/quiz-collections";
+import { toQuestionSummary } from "@/lib/content/questions";
+import { getTheoryNode } from "@/lib/content/theory";
+import { breadcrumbList } from "@/lib/seo/json-ld";
+import { pageMetadata } from "@/lib/seo/metadata";
+import { countLabel } from "@/lib/text";
+
+type PageProps = { params: Promise<{ nodeId: string }> };
 
 export function generateStaticParams() {
-  return getTheoryNodes().map((node) => ({ nodeId: node.id }));
+  return getQuizCollectionNodes().map((node) => ({ nodeId: node.id }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ nodeId: string }> }): Promise<Metadata> {
-  const { nodeId } = await params;
-  const node = getTheoryNode(nodeId);
-  return { title: node ? `Grile · ${node.title}` : "Grile" };
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const node = getTheoryNode((await params).nodeId);
+  if (!node) notFound();
+
+  const collection = getQuizCollection(node);
+  const count = countLabel(getQuestionsForNode(node.id).length, "grilă", "grile");
+  return pageMetadata({
+    path: `/grile/node/${node.id}/`,
+    title: `${collection.title} — ${count}`,
+    description: `${count} de antrenament: ${collection.title}. ${collection.introduction ?? "Verifică răspunsurile și aprofundează teoria."}`,
+    robots: { index: collection.isIndexed, follow: true },
+  });
 }
 
-export default async function NodeQuestionsPage({ params }: { params: Promise<{ nodeId: string }> }) {
-  const { nodeId } = await params;
-  const node = getTheoryNode(nodeId);
-  if (!node) return null;
+export default async function NodeQuestionsPage({ params }: PageProps) {
+  const node = getTheoryNode((await params).nodeId);
+  if (!node) notFound();
 
-  const questions = getQuestionsForNode(nodeId);
+  const collection = getQuizCollection(node);
+  const path = `/grile/node/${node.id}/`;
 
   return (
     <main className="knowledge-page">
+      <JsonLd graph={[breadcrumbList({ name: "Grile", path: "/grile/" }, { name: collection.title, path })]} />
       <LearningHeader />
       <div className="knowledge-shell">
-        <div className="knowledge-breadcrumbs">
-          <Link href="/grile/"><ArrowLeft size={14} aria-hidden="true" /> Grile</Link>
+        <nav className="knowledge-breadcrumbs" aria-label="Fir de navigare">
+          <Link href="/grile/" prefetch={false}><ArrowLeft size={14} aria-hidden="true" /> Grile</Link>
           <span>/</span>
-          <Link href={node.id === "GRA-ROOT" ? "/teorie/" : `/teorie/${node.id}/`}><BookOpen size={14} aria-hidden="true" /> {node.title}</Link>
-        </div>
-        <section className="knowledge-hero knowledge-hero--compact">
-          <div>
-            <h1>{node.title}</h1>
-          </div>
-          <div className="knowledge-stat-card">
-            <strong>{questions.length}</strong>
-            <span>grile</span>
-          </div>
-        </section>
-        <GrileBrowser questions={questions} />
+          <Link href={`/teorie/${node.id}/`}><BookOpen size={14} aria-hidden="true" /> {node.title}</Link>
+        </nav>
+        <header className="knowledge-hero knowledge-hero--stacked knowledge-hero--compact">
+          <h1>{collection.title}</h1>
+          {collection.introduction && <p className="knowledge-lede">{collection.introduction}</p>}
+        </header>
+        <GrileBrowser questions={getQuestionsForNode(node.id).map(toQuestionSummary)} title={collection.title} />
       </div>
     </main>
   );

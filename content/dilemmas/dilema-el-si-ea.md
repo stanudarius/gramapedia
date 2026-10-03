@@ -1,9 +1,10 @@
 ---
+seo_title: El și ea au fost sau ați fost?
 category: Sintaxă
 prompt: Alege forma corectă a predicatului pentru un subiect compus.
 question_title: >-
-  «El și ea au fost prezenți la fața locului» sau «El și ea ați fost prezenți la
-  fața locului»? Care este forma corectă
+  „El și ea au fost prezenți la fața locului” sau „El și ea ați fost prezenți la
+  fața locului”? Care este forma corectă?
 wrong: El și ea ați fost prezenți la fața locului
 correct: El și ea au fost prezenți la fața locului
 short_rule: El și ea au fost prezenți la fața locului.

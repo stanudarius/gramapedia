@@ -1,9 +1,10 @@
 ---
+seo_title: Eu și colegul meu vom depune sau veți depune?
 category: Sintaxă
 prompt: Alege forma corectă a predicatului pentru un subiect compus.
 question_title: >-
-  «Eu și colegul meu vom depune raportul mâine» sau «Eu și colegul meu veți
-  depune raportul mâine»? Care este forma corectă
+  „Eu și colegul meu vom depune raportul mâine” sau „Eu și colegul meu veți
+  depune raportul mâine”? Care este forma corectă?
 wrong: Eu și colegul meu veți depune raportul mâine
 correct: Eu și colegul meu vom depune raportul mâine
 short_rule: Eu și colegul meu vom depune raportul mâine.

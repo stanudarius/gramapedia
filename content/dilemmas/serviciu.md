@@ -1,7 +1,7 @@
 ---
 category: Ortografie
-prompt: «Servici» sau «serviciu»?
-question_title: «Serviciu» sau «servici»? Care este forma corectă
+prompt: „Servici” sau „serviciu”?
+question_title: „Serviciu” sau „servici”? Care este forma corectă?
 wrong: servici
 correct: serviciu
 short_rule: serviciu
@@ -19,4 +19,4 @@ related_ids:
   - dilema-mi-s-a
   - dilema-ni-s-a
 ---
-Substantivul se scrie «serviciu», cu «u» final.
+Substantivul se scrie „serviciu”, cu „u” final.

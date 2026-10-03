@@ -1,154 +1,125 @@
+// Checks the exported site (`out/`): every page, the links between pages, the sitemap and robots.txt.
 import fs from 'node:fs';
 import path from 'node:path';
 
 const outDir = path.join(process.cwd(), 'out');
-const dilemmasDir = path.join(outDir, 'dileme');
-
-if (!fs.existsSync(dilemmasDir)) {
-  console.error(`Error: ${dilemmasDir} does not exist. Run 'npm run build' first.`);
+const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL?.trim() || 'https://gramapedia.ro').replace(/\/+$/, '');
+if (!fs.existsSync(outDir)) {
+  console.error(`Error: ${outDir} does not exist. Run 'npm run build' first.`);
   process.exit(1);
 }
 
-console.log('--- Starting SEO and Structured Data Validation ---');
+const MAX_TITLE = 80; // „ | Gramapedia” included
+const DESCRIPTION = { min: 40, max: 160 };
 
-let totalTested = 0;
+let checks = 0;
 let failures = 0;
+function report(name, errors) {
+  checks++;
+  if (!errors.length) return;
+  failures++;
+  console.error(`✖ FAIL [${name}]:`);
+  errors.forEach((error) => console.error(`    - ${error}`));
+}
 
-function validatePageHtml(filePath, relativeUrl, pageType = 'dilemma') {
-  totalTested++;
-  const html = fs.readFileSync(filePath, 'utf8');
+const decode = (text) => text
+  .replace(/&quot;/g, '"').replace(/&#x27;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
-  const errors = [];
+function readPages(directory = outDir) {
+  return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const file = path.join(directory, entry.name);
+    if (entry.isDirectory()) return ['_next', '404', '_not-found'].includes(entry.name) ? [] : readPages(file);
+    if (entry.name !== 'index.html') return [];
+    const html = fs.readFileSync(file, 'utf8');
+    const first = (pattern) => decode(html.match(pattern)?.[1] ?? '');
+    const meta = (name) => first(new RegExp(`<meta (?:name|property)="${name}" content="([^"]*)"`));
+    return [{
+      url: `/${path.relative(outDir, directory).split(path.sep).join('/')}/`.replace('//', '/'),
+      html,
+      title: first(/<title>([^<]*)<\/title>/),
+      description: meta('description'),
+      canonical: first(/<link rel="canonical" href="([^"]*)"/),
+      meta,
+      isIndexed: !meta('robots').includes('noindex'),
+      links: Array.from(html.replace(/<script[\s\S]*?<\/script>/g, '').matchAll(/<a [^>]*href="(\/[^"#?]*)/g), (match) => match[1]),
+    }];
+  });
+}
 
-  // Title check
-  const titleMatch = html.match(/<title>([^<]+)<\/title>/);
-  if (!titleMatch) {
-    errors.push('Missing <title>');
-  } else {
-    const title = titleMatch[1];
-    if (title.length < 15) errors.push(`Title too short (${title.length} chars): "${title}"`);
-    if (title.includes('— Gramapedia — Gramapedia')) errors.push(`Duplicate brand in title: "${title}"`);
+function getExpectedTypes(url) {
+  if (url === '/') return ['WebSite', 'EducationalOrganization'];
+  if (/^\/(?:teorie|dileme)\/[^/]+\/$/.test(url)) return ['Article', 'BreadcrumbList'];
+  return ['BreadcrumbList'];
+}
+
+function getStructuredDataErrors({ url, html }) {
+  const scripts = Array.from(html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g), (match) => match[1]);
+  if (scripts.length !== 1) return [`Expected one JSON-LD script, found ${scripts.length}`];
+  let graph;
+  try {
+    graph = JSON.parse(scripts[0])['@graph'];
+  } catch (error) {
+    return [`Invalid JSON-LD: ${error.message}`];
   }
+  const types = graph.map((node) => node['@type']);
+  const expected = getExpectedTypes(url);
+  if (types.join() !== expected.join()) return [`Expected ${expected.join(', ')} in JSON-LD, found ${types.join(', ')}`];
+  return graph.flatMap((node) => {
+    if (node['@type'] === 'Article' && !(node.headline && node.description && node.author?.name)) return ['Incomplete Article'];
+    if (node['@type'] === 'BreadcrumbList' && node.itemListElement.at(-1).item !== siteUrl + url) return ['The breadcrumbs end at another page'];
+    return [];
+  });
+}
 
-  // Meta description check
-  const descMatch = html.match(/<meta name="description" content="([^"]+)"/);
-  if (!descMatch) {
-    errors.push('Missing <meta name="description">');
-  } else {
-    const desc = descMatch[1];
-    if (desc.length < 25) errors.push(`Meta description too short (${desc.length} chars)`);
-  }
+const pages = readPages();
+const pagesByUrl = new Map(pages.map((page) => [page.url, page]));
+const indexed = pages.filter((page) => page.isIndexed);
+const linked = new Set(pages.flatMap(({ url, links }) => links.filter((link) => link !== url)));
 
-  // Canonical check
-  const canonMatch = html.match(/<link rel="canonical" href="([^"]+)"/);
-  if (!canonMatch) {
-    errors.push('Missing <link rel="canonical">');
-  } else {
-    const canon = canonMatch[1];
-    if (!canon.startsWith('https://')) errors.push(`Canonical URL not absolute: "${canon}"`);
-  }
+function findDuplicate(page, field) {
+  return indexed.find((other) => other !== page && other[field] === page[field]);
+}
 
-  // OpenGraph checks
-  const ogTitleMatch = html.match(/<meta property="og:title" content="([^"]+)"/);
-  const ogDescMatch = html.match(/<meta property="og:description" content="([^"]+)"/);
-  if (!ogTitleMatch) errors.push('Missing og:title');
-  if (!ogDescMatch) errors.push('Missing og:description');
+for (const page of pages) {
+  const { url, html, title, description, canonical, meta, isIndexed, links } = page;
+  const errors = links
+    .filter((link) => link.endsWith('/') ? !pagesByUrl.has(link) : !fs.existsSync(path.join(outDir, link)))
+    .map((link) => `Broken link: ${link}`);
+  if (!title) errors.push('Missing <title>');
+  if ((html.match(/<h1(?=[\s>])/g) ?? []).length !== 1) errors.push('Expected exactly one <h1>');
 
-  // H1 check
-  const h1Match = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/);
-  const h1Text = h1Match ? h1Match[1].replace(/<!--[\s\S]*?-->/g, '').replace(/<[^>]+>/g, '').trim() : '';
-  if (!h1Text) {
-    errors.push('Missing or empty <h1> tag');
-  }
-
-  // JSON-LD checks
-  const jsonLdMatch = html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/);
-  if (!jsonLdMatch) {
-    errors.push('Missing <script type="application/ld+json">');
-  } else {
-    try {
-      const parsed = JSON.parse(jsonLdMatch[1]);
-      const graph = parsed['@graph'];
-      if (!Array.isArray(graph) || graph.length === 0) {
-        errors.push('JSON-LD @graph is missing or empty');
-      } else {
-        const types = graph.map(item => item['@type']);
-
-        if (pageType === 'dilemma') {
-          if (!types.includes('QAPage') && !types.includes('FAQPage')) {
-            errors.push(`Expected QAPage or FAQPage in JSON-LD, found: ${types.join(', ')}`);
-          }
-          if (!types.includes('BreadcrumbList')) {
-            errors.push('Expected BreadcrumbList in JSON-LD');
-          }
-
-          const qaNode = graph.find(item => item['@type'] === 'QAPage');
-          if (qaNode) {
-            if (!qaNode.mainEntity || !qaNode.mainEntity.name || !qaNode.mainEntity.acceptedAnswer) {
-              errors.push('QAPage mainEntity structure incomplete');
-            }
-          }
-        } else if (pageType === 'hub' || pageType === 'category') {
-          if (!types.includes('CollectionPage')) {
-            errors.push(`Expected CollectionPage in JSON-LD, found: ${types.join(', ')}`);
-          }
-          if (!types.includes('BreadcrumbList')) {
-            errors.push('Expected BreadcrumbList in JSON-LD');
-          }
-        }
-      }
-    } catch (err) {
-      errors.push(`Invalid JSON in application/ld+json: ${err.message}`);
+  if (isIndexed) {
+    if (title.length > MAX_TITLE) errors.push(`Title too long (${title.length}): ${title}`);
+    if (title.split('Gramapedia').length !== 2) errors.push(`The site name should appear once in the title: ${title}`);
+    if (description.length < DESCRIPTION.min || description.length > DESCRIPTION.max) {
+      errors.push(`Description of ${description.length} characters: ${description}`);
     }
-  }
-
-  if (errors.length > 0) {
-    failures++;
-    console.error(`✖ FAIL [${relativeUrl}]:`);
-    errors.forEach(e => console.error(`    - ${e}`));
-  }
-}
-
-// 1. Validate Dilemmas Hub (/dileme/index.html)
-const hubFile = path.join(dilemmasDir, 'index.html');
-if (fs.existsSync(hubFile)) {
-  validatePageHtml(hubFile, '/dileme/', 'hub');
-}
-
-// 2. Validate Category Hubs (/dileme/categorie/*/index.html)
-const categoryDir = path.join(dilemmasDir, 'categorie');
-if (fs.existsSync(categoryDir)) {
-  const catSlugs = fs.readdirSync(categoryDir).filter(f => fs.statSync(path.join(categoryDir, f)).isDirectory());
-  for (const slug of catSlugs) {
-    const catHtml = path.join(categoryDir, slug, 'index.html');
-    if (fs.existsSync(catHtml)) {
-      validatePageHtml(catHtml, `/dileme/categorie/${slug}/`, 'category');
+    for (const field of ['title', 'description']) {
+      const duplicate = findDuplicate(page, field);
+      if (duplicate) errors.push(`Same ${field} as ${duplicate.url}`);
     }
+    if (canonical !== siteUrl + url) errors.push(`Wrong canonical: ${canonical}`);
+    if (meta('og:url') !== siteUrl + url) errors.push(`Wrong og:url: ${meta('og:url')}`);
+    for (const name of ['og:title', 'og:description', 'og:image', 'twitter:card']) if (!meta(name)) errors.push(`Missing ${name}`);
+    if (!linked.has(url)) errors.push('No other page links here');
+    errors.push(...getStructuredDataErrors(page));
   }
+  report(url, errors);
 }
 
-// 3. Validate All Dilemma Detail Pages (/dileme/*/index.html)
-const items = fs.readdirSync(dilemmasDir);
-for (const item of items) {
-  if (item === 'index.html' || item === 'categorie') continue;
-  const itemPath = path.join(dilemmasDir, item);
-  if (fs.statSync(itemPath).isDirectory()) {
-    const pageHtml = path.join(itemPath, 'index.html');
-    if (fs.existsSync(pageHtml)) {
-      validatePageHtml(pageHtml, `/dileme/${item}/`, 'dilemma');
-    }
-  }
-}
+const readText = (name) => fs.existsSync(path.join(outDir, name)) ? fs.readFileSync(path.join(outDir, name), 'utf8') : '';
 
-console.log(`\nValidation Summary:`);
-console.log(`  Total pages tested: ${totalTested}`);
-console.log(`  Passed: ${totalTested - failures}`);
-console.log(`  Failed: ${failures}`);
+const sitemap = Array.from(readText('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g), (match) => match[1]);
+const expectedUrls = new Set(indexed.map(({ url }) => siteUrl + url));
+report('sitemap.xml', [
+  ...(new Set(sitemap).size === sitemap.length ? [] : ['Duplicate addresses']),
+  ...sitemap.filter((url) => !expectedUrls.has(url)).map((url) => `Not an indexed page: ${url}`),
+  ...[...expectedUrls].filter((url) => !sitemap.includes(url)).map((url) => `Missing page: ${url}`),
+]);
+report('robots.txt', readText('robots.txt').includes(`Sitemap: ${siteUrl}/sitemap.xml`) ? [] : ['Missing sitemap address']);
 
-if (failures > 0) {
-  console.error(`\n✖ SEO validation failed with ${failures} errors.`);
+if (failures) {
+  console.error(`\n✖ SEO validation failed: ${failures} of ${checks} checks.`);
   process.exit(1);
-} else {
-  console.log(`\n✔ All ${totalTested} SEO and structured data checks PASSED!`);
-  process.exit(0);
 }
+console.log(`✔ All ${checks} SEO, sitemap, and structured data checks PASSED!`);

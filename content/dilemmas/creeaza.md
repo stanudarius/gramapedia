@@ -1,7 +1,7 @@
 ---
 category: Morfologie
-prompt: «Creează» sau «crează»?
-question_title: «Creează» sau «crează»? Care este forma corectă
+prompt: „Creează” sau „crează”?
+question_title: „Creează” sau „crează”? Care este forma corectă?
 wrong: crează
 correct: creează
 short_rule: creează
@@ -19,4 +19,4 @@ related_ids:
   - dilema-a-caror-vina
   - dilema-a-instantei
 ---
-Verbul «a crea» se păstrează cu doi «e» la persoana a III-a singular: «el creează».
+Verbul „a crea” se păstrează cu doi „e” la persoana a III-a singular: „el creează”.

@@ -1,0 +1,363 @@
+/* Course units */
+
+.knowledge-unit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding-top: 34px;
+}
+
+.knowledge-unit-card {
+  position: relative;
+  min-height: 310px;
+  padding: clamp(24px, 3.5vw, 32px);
+  border: 1px solid var(--line);
+  background: var(--white);
+  border-radius: 14px;
+  transition: transform 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.knowledge-unit-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px rgba(46, 36, 39, 0.07);
+  border-color: var(--plum-soft);
+}
+
+.knowledge-unit-card:nth-child(3n) {
+  background: var(--lavender);
+}
+
+.knowledge-unit-card__index {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  color: color-mix(in srgb, var(--plum) 18%, transparent);
+  font-family: var(--font-serif);
+  font-size: 2.8rem;
+  line-height: 1;
+  font-weight: 400;
+  user-select: none;
+  pointer-events: none;
+}
+
+.knowledge-unit-card:nth-child(3n) .knowledge-unit-card__index {
+  color: color-mix(in srgb, var(--plum) 24%, transparent);
+}
+
+.knowledge-unit-card h2 {
+  max-width: 100%;
+  padding-right: 74px;
+  margin: 6px 0 24px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.4rem, 2.2vw, 2rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.knowledge-unit-card__sessions {
+  display: grid;
+  gap: 7px;
+  margin-bottom: 26px;
+}
+
+@media (max-width: 760px) {
+  .knowledge-unit-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Session links and child cards */
+
+.knowledge-session-link,
+.knowledge-child-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 11px 12px;
+  border: 1px solid var(--line);
+  background: color-mix(in srgb, var(--white) 72%, transparent);
+  color: var(--ink);
+  font-size: 0.86rem;
+  font-weight: 700;
+  border-radius: 8px;
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.knowledge-session-link:hover,
+.knowledge-session-link:focus-visible,
+.knowledge-child-card:hover,
+.knowledge-child-card:focus-visible {
+  color: var(--plum);
+  border-color: var(--plum-soft);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(46, 36, 39, 0.06);
+}
+
+.knowledge-session-link:active,
+.knowledge-child-card:active {
+  transform: scale(0.985);
+  transition-duration: 60ms;
+}
+
+.knowledge-child-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.knowledge-child-card {
+  min-height: 64px;
+}
+
+.knowledge-child-card__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.knowledge-child-card__type {
+  display: block;
+  margin: 0;
+  color: var(--coral-dark);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+
+.knowledge-child-card strong {
+  display: block;
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--ink);
+  word-break: break-word;
+}
+
+.knowledge-child-card > svg {
+  flex: 0 0 auto;
+  color: var(--plum-soft);
+  transition: transform 180ms ease, color 180ms ease;
+}
+
+.knowledge-child-card:hover > svg,
+.knowledge-child-card:focus-visible > svg {
+  color: var(--plum);
+  transform: translateX(3px);
+}
+
+@media (max-width: 760px) {
+  .knowledge-child-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Source cards */
+
+.knowledge-source-card {
+  margin-top: 18px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+.knowledge-source-card--link {
+  display: block;
+  padding: 20px 22px;
+}
+
+.knowledge-source-card--link:hover,
+.knowledge-source-card--link:focus-visible {
+  border-color: var(--plum-soft);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 38px rgba(46, 36, 39, 0.08);
+}
+
+.knowledge-source-card__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 20px;
+}
+
+.knowledge-source-card__heading h3 {
+  margin: 0;
+  font-family: inherit;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--plum);
+}
+
+.knowledge-source-card--link > p {
+  max-width: 60ch;
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+/* Callout */
+
+.knowledge-callout {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 26px;
+  padding: 24px 26px;
+  border: 1px solid var(--lavender-deep);
+  background: var(--lavender);
+  border-radius: 12px;
+}
+
+.knowledge-callout > svg {
+  flex: 0 0 auto;
+  color: var(--plum);
+}
+
+.knowledge-callout h2 {
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}
+
+.knowledge-callout p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.knowledge-callout .knowledge-text-link {
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+
+@media (max-width: 760px) {
+  .knowledge-callout {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .knowledge-callout .knowledge-text-link {
+    margin-left: 0;
+  }
+}
+
+/* Link to the theory, on question and dilemma pages */
+
+.theory-callout-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  width: 100%;
+  margin: 24px 0 20px;
+  padding: 16px 20px;
+  border: 1px solid var(--lavender-deep);
+  background: var(--lavender);
+  border-radius: 12px;
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.theory-callout-card:hover,
+.theory-callout-card:focus-visible {
+  border-color: var(--plum-soft);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(81, 57, 88, 0.08);
+}
+
+.theory-callout-card__main {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.theory-callout-card__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--plum);
+  border: 1px solid var(--line);
+  box-shadow: 0 2px 6px rgba(46, 36, 39, 0.04);
+}
+
+.theory-callout-card__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 3px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.theory-callout-card__eyebrow {
+  display: block;
+  margin: 0;
+  color: var(--plum);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.theory-callout-card__title {
+  display: block;
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+  word-break: break-word;
+}
+
+.theory-callout-card__action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: 0 0 auto;
+  color: var(--plum);
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: transform 180ms ease, color 180ms ease;
+}
+
+.theory-callout-card:hover .theory-callout-card__action svg {
+  transform: translateX(4px);
+}
+
+.theory-callout-card__action svg {
+  transition: transform 180ms ease;
+}
+
+@media (max-width: 600px) {
+  .theory-callout-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px;
+  }
+
+  .theory-callout-card__action {
+    align-self: flex-end;
+  }
+}

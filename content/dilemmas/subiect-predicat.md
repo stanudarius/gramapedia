@@ -1,7 +1,7 @@
 ---
 category: Punctuație
-prompt: '«Cine învață, reușește» sau «cine învață reușește»?'
-question_title: Se pune virgulă între subiect și predicat? Care este regula corectă
+prompt: '„Cine învață, reușește” sau „cine învață reușește”?'
+question_title: Se pune virgulă între subiect și predicat? Care este regula corectă?
 wrong: 'Cine învață, reușește'
 correct: Cine învață reușește
 short_rule: Cine învață reușește.

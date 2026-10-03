@@ -1,0 +1,179 @@
+/* Verdict */
+
+.dilemma-verdict {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.dilemma-verdict-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.dilemma-verdict-card--correct {
+  border-color: var(--correct-border);
+  background: var(--correct-bg);
+}
+
+.dilemma-verdict-card--wrong {
+  border-color: var(--incorrect-border);
+  background: var(--incorrect-bg);
+}
+
+.dilemma-verdict-card__icon {
+  display: grid;
+  width: 32px;
+  height: 32px;
+  place-items: center;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dilemma-verdict-card--correct .dilemma-verdict-card__icon {
+  background: rgba(35, 92, 59, 0.15);
+  color: var(--correct);
+}
+
+.dilemma-verdict-card--wrong .dilemma-verdict-card__icon {
+  background: rgba(185, 79, 61, 0.15);
+  color: var(--incorrect);
+}
+
+.dilemma-verdict-card__content {
+  flex: 1;
+  min-width: 0;
+}
+
+.dilemma-verdict-card__title {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.dilemma-verdict-card--correct .dilemma-verdict-card__title {
+  color: var(--correct);
+}
+
+.dilemma-verdict-card--wrong .dilemma-verdict-card__title {
+  color: var(--incorrect);
+  text-decoration: line-through;
+}
+
+.dilemma-verdict-card__label {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.dilemma-verdict-card--correct .dilemma-verdict-card__label {
+  color: var(--correct);
+}
+
+.dilemma-verdict-card--wrong .dilemma-verdict-card__label {
+  color: var(--incorrect);
+}
+
+.dilemma-verdict ~ .knowledge-prose {
+  padding: 0;
+}
+
+/* Related dilemmas */
+
+.related-dilemmas-section {
+  margin-top: 54px;
+  padding-top: 40px;
+  border-top: 1px solid var(--line);
+}
+
+.related-dilemmas-title {
+  margin: 0 0 24px;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 400;
+  letter-spacing: -0.04em;
+}
+
+.related-dilemmas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr));
+  gap: 20px;
+}
+
+.related-dilemmas-grid--detail {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.related-dilemma-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  padding: clamp(16px, 2vw, 22px);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: transform 200ms ease, box-shadow 200ms ease, border-color 200ms ease;
+}
+
+.related-dilemma-card:hover,
+.related-dilemma-card:focus-visible {
+  border-color: var(--plum-soft);
+  box-shadow: 0 8px 20px rgba(46, 36, 39, 0.06);
+}
+
+.related-dilemma-card:hover {
+  transform: translateY(-2px);
+}
+
+.related-dilemma-card__category {
+  display: block;
+  color: var(--coral-dark);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.related-dilemma-card__title {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.related-dilemma-card__answer {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  color: var(--plum);
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.related-dilemma-card__answer svg {
+  flex: none;
+  margin-top: 2px;
+}
+
+@media (max-width: 620px) {
+  .related-dilemmas-grid--detail {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

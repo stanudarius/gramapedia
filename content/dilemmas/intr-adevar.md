@@ -1,7 +1,7 @@
 ---
 category: Ortografie
-prompt: «Într-adevăr» sau «întradevăr»?
-question_title: «Într-adevăr» sau «întradevăr»? Care este forma corectă
+prompt: „Într-adevăr” sau „întradevăr”?
+question_title: „Într-adevăr” sau „întradevăr”? Care este forma corectă?
 wrong: întradevăr
 correct: într-adevăr
 short_rule: într-adevăr
@@ -19,4 +19,4 @@ related_ids:
   - dilema-mi-s-a
   - dilema-ni-s-a
 ---
-Locuțiunea adverbială se scrie cu cratimă și cu «î» la început: «într-adevăr».
+Locuțiunea adverbială se scrie cu cratimă și cu „î” la început: „într-adevăr”.

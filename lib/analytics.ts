@@ -7,7 +7,7 @@ declare global {
   }
 }
 
-export function trackEvent(eventName: string, params: Record<string, unknown> = {}) {
+function trackEvent(eventName: string, params: Record<string, unknown> = {}) {
   if (typeof window === "undefined" || typeof window.gtag !== "function") {
     return;
   }
@@ -30,6 +30,8 @@ export function trackQuizStart(quizCategory?: string) {
 }
 
 export function trackQuizComplete(score: number, total: number) {
+  if (total <= 0) return;
+
   trackEvent("quiz_complete", {
     score,
     total,

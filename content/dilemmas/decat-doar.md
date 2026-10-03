@@ -1,7 +1,8 @@
 ---
+seo_title: "Am doar două minute sau am decât două minute?"
 category: Lexicosemantică
-prompt: «Am decât două minute» sau «Am doar două minute»?
-question_title: «Am decât două minute» sau «Am doar două minute»? Care este forma corectă
+prompt: „Am decât două minute” sau „Am doar două minute”?
+question_title: „Am decât două minute” sau „Am doar două minute”? Care este forma corectă?
 wrong: Am decât două minute
 correct: Am doar două minute
 short_rule: Am doar două minute.
@@ -19,4 +20,4 @@ related_ids:
   - concentreaza
   - dilema-adoptata
 ---
-Într-o construcție afirmativă cu sens de limitare, folosim «doar» sau «numai». «Decât» apare, de regulă, în construcții negative.
+Într-o construcție afirmativă cu sens de limitare, folosim „doar” sau „numai”. „Decât” apare, de regulă, în construcții negative.

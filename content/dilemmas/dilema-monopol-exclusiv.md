@@ -1,9 +1,10 @@
 ---
+seo_title: „Monopol exclusiv” este un pleonasm?
 category: Lexicosemantică
 prompt: Alege formularea fără pleonasm.
 question_title: >-
-  «Compania deține un monopol pe piață» sau «Compania deține un monopol exclusiv
-  pe piață»? Care este forma corectă
+  „Compania deține un monopol pe piață” sau „Compania deține un monopol exclusiv
+  pe piață”? Care este forma corectă?
 wrong: Compania deține un monopol exclusiv pe piață
 correct: Compania deține un monopol pe piață
 short_rule: Compania deține un monopol pe piață.
@@ -19,4 +20,4 @@ related_ids:
   - concentreaza
   - decat-doar
 ---
-Monopolul presupune exclusivitate; adjectivul «exclusiv» repetă sensul termenului.
+Monopolul presupune exclusivitate; adjectivul „exclusiv” repetă sensul termenului.

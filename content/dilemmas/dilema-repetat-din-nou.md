@@ -1,9 +1,10 @@
 ---
+seo_title: „A repetat din nou” este un pleonasm?
 category: Lexicosemantică
 prompt: Alege formularea fără pleonasm.
 question_title: >-
-  «Instanța a repetat întrebarea» sau «Instanța a repetat din nou întrebarea»?
-  Care este forma corectă
+  „Instanța a repetat întrebarea” sau „Instanța a repetat din nou întrebarea”?
+  Care este forma corectă?
 wrong: Instanța a repetat din nou întrebarea
 correct: Instanța a repetat întrebarea
 short_rule: Instanța a repetat întrebarea.
@@ -19,4 +20,4 @@ related_ids:
   - concentreaza
   - decat-doar
 ---
-Verbul «a repeta» exprimă deja reluarea; «din nou» nu mai este necesar.
+Verbul „a repeta” exprimă deja reluarea; „din nou” nu mai este necesar.

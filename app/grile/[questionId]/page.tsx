@@ -1,91 +1,83 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, BookOpen } from "lucide-react";
-import { LearningHeader } from "@/components/learning-header";
-import { QuestionPractice } from "@/components/question-practice";
-import { getQuestion, getQuestions, getTheoryNode } from "@/lib/knowledge";
+import { notFound } from "next/navigation";
+import { ArrowLeft } from "lucide-react";
+import { RelatedDilemmas } from "@/components/dilemmas/related-dilemmas";
+import { JsonLd } from "@/components/json-ld";
+import { LearningHeader } from "@/components/learning/learning-header";
+import { TheoryCallout } from "@/components/learning/theory-callout";
+import { QuestionPractice } from "@/components/quiz/question-practice";
+import { QuestionSeriesLink, QuestionSeriesPager } from "@/components/quiz/question-series";
+import { getDilemmasForTheoryNode } from "@/lib/content/dilemma-lessons";
+import { getQuestionSubject } from "@/lib/content/question-subject";
+import { getQuestion, getQuestions } from "@/lib/content/questions";
+import { getLessonIdForCategory } from "@/lib/content/quiz-categories";
+import { getTheoryNode } from "@/lib/content/theory";
+import { breadcrumbList } from "@/lib/seo/json-ld";
+import { pageMetadata } from "@/lib/seo/metadata";
+import { truncate } from "@/lib/text";
+
+type PageProps = { params: Promise<{ questionId: string }> };
 
 export function generateStaticParams() {
   return getQuestions().map((question) => ({ questionId: question.id }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ questionId: string }> }): Promise<Metadata> {
-  const { questionId } = await params;
-  const question = getQuestion(questionId);
-  const description = question
-    ? `${question.prompt.slice(0, 157).trimEnd()}${question.prompt.length > 157 ? "…" : ""} — Grilă de antrenament Gramapedia.`
-    : "Grilă de antrenament Gramapedia — limbă română, gramatică, DOOM2.";
-  return {
-    title: question ? `Grila ${question.number}` : "Grilă",
-    description,
-    alternates: { canonical: `/grile/${questionId}/` },
-  };
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const question = getQuestion((await params).questionId);
+  if (!question) notFound();
+
+  // Quotes inside a quote are written « ».
+  const quote = truncate(question.prompt.replace(/\s+/g, " ").trim(), 85).replaceAll("„", "«").replaceAll("”", "»");
+
+  return pageMetadata({
+    path: `/grile/${question.id}/`,
+    title: `Grila #${question.number}: ${getQuestionSubject(question.prompt)}`,
+    description: `Grila #${question.number} de gramatică: „${quote}”. Vezi răspunsul corect și explicația.`,
+  });
 }
 
-export default async function QuestionPage({ params }: { params: Promise<{ questionId: string }> }) {
-  const { questionId } = await params;
-  const question = getQuestion(questionId);
-  if (!question) return null;
+export default async function QuestionPage({ params }: PageProps) {
+  const question = getQuestion((await params).questionId);
+  if (!question) notFound();
 
-  const allQuestions = getQuestions();
-  const prevQuestion = allQuestions.find((item) => item.number === question.number - 1);
-  const nextQuestion = allQuestions.find((item) => item.number === question.number + 1);
-  const sourceNode = question.source?.match(/(FON|ORT|SIL|LEX|MOR|SIN)-\d+/)?.[0];
-  const theoryNode = sourceNode ? getTheoryNode(sourceNode) : null;
+  const categoryLessonId = getLessonIdForCategory(question.categoryId);
+  const theoryNode = [...question.relatedIds, categoryLessonId].map(getTheoryNode).find((node) => node !== null);
+  const categorySeries = {
+    href: `/grile/node/${categoryLessonId}/`,
+    label: question.categoryLabel,
+    ids: getQuestions().filter((item) => item.categoryId === question.categoryId).map((item) => item.id),
+  };
 
   return (
     <main className="knowledge-page">
       <LearningHeader />
+      <JsonLd
+        graph={[
+          breadcrumbList(
+            { name: "Grile", path: "/grile/" },
+            { name: `Grila #${question.number}`, path: `/grile/${question.id}/` },
+          ),
+        ]}
+      />
       <div className="knowledge-shell knowledge-shell--detail">
-        <div className="knowledge-breadcrumbs">
-          <Link href="/grile/"><ArrowLeft size={14} aria-hidden="true" /> Grile</Link>
+        <nav className="knowledge-breadcrumbs" aria-label="Fir de navigare">
+          <Link href="/grile/" prefetch={false}><ArrowLeft size={14} aria-hidden="true" /> Grile</Link>
           <span>/</span>
-          <span>{question.categoryLabel}</span>
-        </div>
+          <QuestionSeriesLink questionId={question.id} fallback={categorySeries} />
+        </nav>
         <section className="knowledge-detail-header">
-          <div>
-            <h1>Întrebarea {question.number}</h1>
-            {question.prompt ? (
-              <p className="knowledge-lede">{question.prompt}</p>
-            ) : null}
-          </div>
-          <Link className="knowledge-icon-action knowledge-icon-action--large" href="/teorie/" aria-label="Mergi la teorie" title="Mergi la teorie"><BookOpen size={18} aria-hidden="true" /></Link>
+          <h1>Grila #{question.number}</h1>
         </section>
         <QuestionPractice question={question} />
-        {theoryNode ? (
-          <section className="question-context">
-            <Link className="knowledge-child-card" href={`/teorie/${theoryNode.id}/`}>
-              <div>
-                <span className="eyebrow eyebrow--plum">Lecție asociată</span>
-                <strong>{theoryNode.title}</strong>
-              </div>
-              <ArrowRight size={16} aria-hidden="true" />
-            </Link>
-          </section>
-        ) : null}
-        <div className="knowledge-detail-footer">
-          {prevQuestion ? (
-            <Link className="knowledge-text-link" href={`/grile/${prevQuestion.id}/`}>
-              <ArrowLeft size={15} aria-hidden="true" /> Întrebarea {prevQuestion.number}
-            </Link>
-          ) : (
-            <Link className="knowledge-text-link" href="/grile/">
-              <ArrowLeft size={15} aria-hidden="true" /> Toate grilele
-            </Link>
-          )}
-          <Link className="knowledge-text-link knowledge-text-link--center" href="/grile/">
-            Index grile ({question.number} / {allQuestions.length})
-          </Link>
-          {nextQuestion ? (
-            <Link className="knowledge-text-link" href={`/grile/${nextQuestion.id}/`}>
-              Întrebarea {nextQuestion.number} <ArrowRight size={15} aria-hidden="true" />
-            </Link>
-          ) : (
-            <Link className="knowledge-text-link" href="/grile/">
-              Final bancă <ArrowRight size={15} aria-hidden="true" />
-            </Link>
-          )}
-        </div>
+        <QuestionSeriesPager questionId={question.id} fallback={categorySeries} />
+        {theoryNode ? <TheoryCallout node={theoryNode} /> : null}
+        <RelatedDilemmas
+          title="Dileme de exprimare corelate"
+          label="Dileme rezolvate corelate"
+          dilemmas={theoryNode ? getDilemmasForTheoryNode(theoryNode.id, 2) : []}
+          hasAllLink
+        />
       </div>
     </main>
   );

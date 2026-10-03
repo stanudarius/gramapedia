@@ -1,9 +1,10 @@
 ---
+seo_title: Judecătorul însuși sau judecătorul însăși?
 category: Sintaxă
 prompt: Alege forma corectă a pronumelui de întărire.
 question_title: >-
-  «Judecătorul însuși a recunoscut eroarea din sentință» sau «Judecătorul însăși
-  a recunoscut eroarea din sentință»? Care este forma corectă
+  „Judecătorul însuși a recunoscut eroarea din sentință” sau „Judecătorul însăși
+  a recunoscut eroarea din sentință”? Care este forma corectă?
 wrong: Judecătorul însăși a recunoscut eroarea din sentință
 correct: Judecătorul însuși a recunoscut eroarea din sentință
 short_rule: Judecătorul însuși a recunoscut eroarea din sentință.
@@ -19,4 +20,4 @@ related_ids:
   - dilema-conform-legii
   - dilema-contrar-asteptarilor
 ---
-«Însuși» se acordă cu substantivul masculin singular «judecătorul».
+„Însuși” se acordă cu substantivul masculin singular „judecătorul”.

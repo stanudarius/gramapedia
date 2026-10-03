@@ -1,10 +1,11 @@
 ---
+seo_title: Firma a cărei activitate a fost suspendată
 category: Morfologie
-prompt: Alege forma corectă pentru «al cărui / a cărui».
+prompt: Alege forma corectă pentru „al cărei / a cărei”.
 question_title: >-
-  «Firma, a cărei activitate a fost suspendată, a contestat decizia» sau «Firma,
-  al cărei activitate a fost suspendată, a contestat decizia»? Care este forma
-  corectă
+  „Firma, a cărei activitate a fost suspendată, a contestat decizia” sau „Firma,
+  al cărei activitate a fost suspendată, a contestat decizia”? Care este forma
+  corectă?
 wrong: 'Firma, al cărei activitate a fost suspendată, a contestat decizia'
 correct: 'Firma, a cărei activitate a fost suspendată, a contestat decizia'
 short_rule: 'Firma, a cărei activitate a fost suspendată, a contestat decizia.'
@@ -20,4 +21,4 @@ related_ids:
   - dilema-a-caror-vina
   - dilema-a-instantei
 ---
-«A» se acordă cu substantivul posedat feminin «activitate».
+„A” se acordă cu substantivul posedat feminin „activitate”.

@@ -1,7 +1,8 @@
 ---
 category: Lexicosemantică
-prompt: «Te focusezi» sau «te concentrezi»?
-question_title: «Te focusezi» sau «te concentrezi»? Care este forma corectă
+style_preference: true
+prompt: „Te focusezi” sau „te concentrezi”?
+question_title: „Te focusezi” sau „te concentrezi”? Care este forma recomandată?
 wrong: te focusezi
 correct: te concentrezi
 short_rule: te concentrezi
@@ -19,4 +20,4 @@ related_ids:
   - decat-doar
   - dilema-adoptata
 ---
-În exprimarea generală, preferăm verbul consacrat «a se concentra» pentru ideea de a-ți îndrepta atenția asupra unui lucru.
+DOOM3 înregistrează și verbul „a focusa”, deci nu este o greșeală de scriere. În exprimarea îngrijită, preferăm însă verbul consacrat „a se concentra” pentru ideea de a-ți îndrepta atenția asupra unui lucru.

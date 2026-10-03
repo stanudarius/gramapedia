@@ -1,7 +1,7 @@
 ---
 category: Lexicosemantică
-prompt: «A abuzat de funcție» sau «a abuzat funcția»?
-question_title: «A abuzat de funcție» sau «a abuzat funcția»? Care este forma corectă
+prompt: „A abuzat de funcție” sau „a abuzat funcția”?
+question_title: „A abuzat de funcție” sau „a abuzat funcția”? Care este forma corectă?
 wrong: A abuzat funcția
 correct: A abuzat de funcție
 short_rule: A abuzat de funcție.
@@ -19,4 +19,4 @@ related_ids:
   - decat-doar
   - dilema-adoptata
 ---
-Cu sensul de a folosi în mod excesiv sau nedrept, verbul «a abuza» se construiește cu prepoziția «de».
+Cu sensul de a folosi în mod excesiv sau nedrept, verbul „a abuza” se construiește cu prepoziția „de”.

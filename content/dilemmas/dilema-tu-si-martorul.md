@@ -1,9 +1,10 @@
 ---
+seo_title: Tu și martorul veți fi sau vor fi audiați?
 category: Sintaxă
 prompt: Alege forma corectă a predicatului pentru un subiect compus.
 question_title: >-
-  «Tu și martorul veți fi audiați separat» sau «Tu și martorul vor fi audiați
-  separat»? Care este forma corectă
+  „Tu și martorul veți fi audiați separat” sau „Tu și martorul vor fi audiați
+  separat”? Care este forma corectă?
 wrong: Tu și martorul vor fi audiați separat
 correct: Tu și martorul veți fi audiați separat
 short_rule: Tu și martorul veți fi audiați separat.

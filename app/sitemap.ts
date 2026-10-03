@@ -1,52 +1,29 @@
 import type { MetadataRoute } from "next";
-import { siteConfig } from "@/lib/site-config";
-import { getQuestions, getTheoryNodes } from "@/lib/knowledge";
-import { categoryToSlug, getDilemmaCategories, getDilemmas } from "@/lib/content";
+import { getDilemmaCategories, getDilemmaCategoryPath } from "@/lib/content/dilemma-categories";
+import { getDilemmas } from "@/lib/content/dilemmas";
+import { getQuestions } from "@/lib/content/questions";
+import { getQuizCollection, getQuizCollectionNodes } from "@/lib/content/quiz-collections";
+import { getTheoryPages } from "@/lib/content/theory";
+import { absoluteUrl } from "@/lib/seo/site-config";
+import { POPULAR_VERBS } from "@/lib/conjugation/popular-verbs";
+import { POPULAR_DICTIONARY_WORDS } from "@/lib/dictionary/popular-words";
 
 export const dynamic = "force-static";
 
+// Only the quizzes have a real date: file times just show when the repository was cloned, and search
+// engines stop trusting a sitemap in which every page changes on every deploy. They ignore priorities.
 export default function sitemap(): MetadataRoute.Sitemap {
-  const theoryUrls = getTheoryNodes()
-    .filter((node) => /^(CUR|SES|LES|SUP|FON|ORT|SIL|LEX|MOR|SIN)-/.test(node.id))
-    .map((node) => ({
-      url: `${siteConfig.url}/teorie/${node.id}/`,
-      priority: 0.6,
-      changeFrequency: "monthly" as const,
-    }));
-
-  const questionUrls = getQuestions().map((question) => ({
-    url: `${siteConfig.url}/grile/${question.id}/`,
-    priority: 0.5,
-    changeFrequency: "monthly" as const,
-  }));
-
-  const questionNodeUrls = getTheoryNodes().map((node) => ({
-    url: `${siteConfig.url}/grile/node/${node.id}/`,
-    priority: 0.3,
-    changeFrequency: "monthly" as const,
-  }));
-
-  const categoryUrls = getDilemmaCategories().map((cat) => ({
-    url: `${siteConfig.url}/dileme/categorie/${categoryToSlug(cat)}/`,
-    priority: 0.8,
-    changeFrequency: "weekly" as const,
-  }));
-
-  const dilemmaUrls = getDilemmas().map((dilemma) => ({
-    url: `${siteConfig.url}/dileme/${dilemma.id}/`,
-    priority: 0.75,
-    changeFrequency: "monthly" as const,
-  }));
-
+  const paths = [
+    "/", "/dileme/", "/teorie/", "/grile/", "/conjugare/", "/dictionar/",
+    ...getDilemmaCategories().map(({ name }) => getDilemmaCategoryPath(name)),
+    ...getDilemmas().map(({ id }) => `/dileme/${id}/`),
+    ...POPULAR_VERBS.map(({ slug }) => `/conjugare/${slug}/`),
+    ...POPULAR_DICTIONARY_WORDS.map(({ slug }) => `/dictionar/${slug}/`),
+    ...getTheoryPages().map(({ id }) => `/teorie/${id}/`),
+    ...getQuizCollectionNodes().filter((node) => getQuizCollection(node).isIndexed).map(({ id }) => `/grile/node/${id}/`),
+  ];
   return [
-    { url: siteConfig.url, priority: 1, changeFrequency: "weekly" as const },
-    { url: `${siteConfig.url}/dileme/`, priority: 0.9, changeFrequency: "weekly" as const },
-    { url: `${siteConfig.url}/teorie/`, priority: 0.9, changeFrequency: "monthly" as const },
-    { url: `${siteConfig.url}/grile/`, priority: 0.85, changeFrequency: "monthly" as const },
-    ...categoryUrls,
-    ...dilemmaUrls,
-    ...theoryUrls,
-    ...questionUrls,
-    ...questionNodeUrls,
+    ...paths.map((path) => ({ url: absoluteUrl(path) })),
+    ...getQuestions().map(({ id, reviewedAt }) => ({ url: absoluteUrl(`/grile/${id}/`), lastModified: reviewedAt })),
   ];
 }

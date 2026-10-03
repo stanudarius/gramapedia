@@ -1,5 +1,6 @@
 node_modules/
 .next/
+next-env.d.ts
 out/
 .wrangler/
 tsconfig.tsbuildinfo
@@ -17,3 +18,12 @@ pnpm-debug.log*
 # AI agent instruction files (local only)
 AGENTS.md
 CLAUDE.md
+
+# Reports (generated locally)
+reports/
+
+# Browser test artifacts
+test-results/
+playwright-report/
+
+/.vscode/

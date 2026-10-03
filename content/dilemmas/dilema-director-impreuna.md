@@ -1,9 +1,10 @@
 ---
+seo_title: Directorul, împreună cu angajații, a semnat?
 category: Sintaxă
-prompt: Alege forma corectă după construcția «împreună cu».
+prompt: Alege forma corectă după construcția „împreună cu”.
 question_title: >-
-  «Directorul, împreună cu angajații săi, a semnat contractul» sau «Directorul,
-  împreună cu angajații săi, au semnat contractul»? Care este forma corectă
+  „Directorul, împreună cu angajații săi, a semnat contractul” sau „Directorul,
+  împreună cu angajații săi, au semnat contractul”? Care este forma corectă?
 wrong: 'Directorul, împreună cu angajații săi, au semnat contractul'
 correct: 'Directorul, împreună cu angajații săi, a semnat contractul'
 short_rule: 'Directorul, împreună cu angajații săi, a semnat contractul.'
@@ -19,4 +20,4 @@ related_ids:
   - dilema-conform-legii
   - dilema-contrar-asteptarilor
 ---
-Construcția «împreună cu angajații» este incidentă; subiectul propriu-zis rămâne «directorul», iar predicatul este la singular.
+Construcția „împreună cu angajații” este incidentă; subiectul propriu-zis rămâne „directorul”, iar predicatul este la singular.

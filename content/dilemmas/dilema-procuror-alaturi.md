@@ -1,10 +1,11 @@
 ---
+seo_title: Acordul în „procurorul, alături de doi polițiști”
 category: Sintaxă
-prompt: Alege forma corectă după construcția «alături de».
+prompt: Alege forma corectă după construcția „alături de”.
 question_title: >-
-  «Procurorul, alături de doi polițiști, a ajuns la fața locului» sau
-  «Procurorul, alături de doi polițiști, au ajuns la fața locului»? Care este
-  forma corectă
+  „Procurorul, alături de doi polițiști, a ajuns la fața locului” sau
+  „Procurorul, alături de doi polițiști, au ajuns la fața locului”? Care este
+  forma corectă?
 wrong: 'Procurorul, alături de doi polițiști, au ajuns la fața locului'
 correct: 'Procurorul, alături de doi polițiști, a ajuns la fața locului'
 short_rule: 'Procurorul, alături de doi polițiști, a ajuns la fața locului.'
@@ -20,4 +21,4 @@ related_ids:
   - dilema-conform-legii
   - dilema-contrar-asteptarilor
 ---
-«Alături de doi polițiști» nu formează subiectul; acordul se face cu «procurorul».
+„Alături de doi polițiști” nu formează subiectul; acordul se face cu „procurorul”.

@@ -1,9 +1,10 @@
 ---
+seo_title: Când folosim „ci” după o negație?
 category: Morfologie
 prompt: Alege conjuncția corectă după negație.
 question_title: >-
-  «Inculpatul nu a recunoscut fapta, ci a negat-o categoric» sau «Inculpatul nu
-  a recunoscut fapta, dar a negat-o categoric»? Care este forma corectă
+  „Inculpatul nu a recunoscut fapta, ci a negat-o categoric” sau „Inculpatul nu
+  a recunoscut fapta, dar a negat-o categoric”? Care este forma corectă?
 wrong: 'Inculpatul nu a recunoscut fapta, dar a negat-o categoric'
 correct: 'Inculpatul nu a recunoscut fapta, ci a negat-o categoric'
 short_rule: 'Inculpatul nu a recunoscut fapta, ci a negat-o categoric.'
@@ -19,4 +20,4 @@ related_ids:
   - dilema-a-carei-masina
   - dilema-a-caror-vina
 ---
-În opoziția totală exprimată după o negație se folosește «ci», nu «dar».
+În opoziția totală exprimată după o negație se folosește „ci”, nu „dar”.

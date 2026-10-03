@@ -1,10 +1,11 @@
 ---
+seo_title: Suspectul a cărui mașină a fost confiscată
 category: Morfologie
-prompt: Alege forma corectă pentru «al cărui / a cărui».
+prompt: Alege forma corectă pentru „al cărui / a cărui”.
 question_title: >-
-  «Suspectul, a cărui mașină a fost confiscată, a fost audiat din nou» sau
-  «Suspectul, al cărui mașină a fost confiscată, a fost audiat din nou»? Care
-  este forma corectă
+  „Suspectul, a cărui mașină a fost confiscată, a fost audiat din nou” sau
+  „Suspectul, al cărui mașină a fost confiscată, a fost audiat din nou”? Care
+  este forma corectă?
 wrong: 'Suspectul, al cărui mașină a fost confiscată, a fost audiat din nou'
 correct: 'Suspectul, a cărui mașină a fost confiscată, a fost audiat din nou'
 short_rule: 'Suspectul, a cărui mașină a fost confiscată, a fost audiat din nou.'
@@ -20,4 +21,4 @@ related_ids:
   - dilema-a-caror-vina
   - dilema-a-instantei
 ---
-«A» se acordă cu obiectul posedat «mașină», feminin singular, iar «căruia» se raportează la antecedentul masculin «suspectul».
+„A” se acordă cu obiectul posedat „mașină”, feminin singular, iar „cărui” se raportează la antecedentul masculin „suspectul”.

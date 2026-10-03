@@ -1,7 +1,7 @@
 ---
 category: Punctuație
-prompt: '«Maria, vino aici!» sau «Maria vino aici!»?'
-question_title: Se pune virgulă la vocativ? Care este regula corectă
+prompt: '„Maria, vino aici!” sau „Maria vino aici!”?'
+question_title: Se pune virgulă la vocativ? Care este regula corectă?
 wrong: Maria vino aici!
 correct: 'Maria, vino aici!'
 short_rule: 'Maria, vino aici!'

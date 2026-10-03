@@ -1,7 +1,7 @@
 ---
 category: Lexicosemantică
-prompt: «La maxim» sau «la maximum»?
-question_title: «La maximum» sau «la maxim»? Care este forma corectă
+prompt: „La maxim” sau „la maximum”?
+question_title: „La maximum” sau „la maxim”? Care este forma corectă?
 wrong: la maxim
 correct: la maximum
 short_rule: la maximum
@@ -19,4 +19,4 @@ related_ids:
   - concentreaza
   - decat-doar
 ---
-În locuțiunea adverbială care exprimă limita superioară, forma recomandată este «la maximum».
+În locuțiunea adverbială care exprimă limita superioară, forma recomandată este „la maximum”.

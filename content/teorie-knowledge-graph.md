@@ -68,34 +68,75 @@
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Alfabetul limbii române este totalitatea literelor așezate într-o ordine convențională consacrată, utilizate pentru redarea în scris a sunetelor limbii române.
-- **Componență:** Alfabetul românesc conține **31 de litere** (dintre care 5 conțin semne diacritice: *ă, â, î, ș, ț*) și redă **34 de sunete**.
+- **Definiție:** Alfabetul limbii române este totalitatea literelor folosite pentru a reda în scris sunetele limbii române, așezate într-o ordine stabilită prin convenție.
+- **Componență:** Are **31 de litere**, dintre care 5 au semne diacritice: *ă, â, î, ș, ț*.
 
 ---
 
-### A. LITERELE ALFABETULUI LIMBII ROMÂNE
+### A. LITERELE ALFABETULUI
 
-1. Litere mari și mici: *A a*, *Ă ă*, *Â â*, *B b*, *C c*, *D d*, *E e*, *F f*, *G g*, *H h*, *I i*, *Î î*, *J j*, *K k*, *L l*, *M m*, *N n*, *O o*, *P p*, *Q q*, *R r*, *S s*, *Ș ș*, *T t*, *Ț ț*, *U u*, *V v*, *W w*, *X x*, *Y y*, *Z z*.
-2. Litere specifice neologismelor și împrumuturilor: *k, q, w, y* (*kilogram*, *quasar*, *watt*, *yoga*).
+*A a, Ă ă, Â â, B b, C c, D d, E e, F f, G g, H h, I i, Î î, J j, K k, L l, M m, N n, O o, P p, Q q, R r, S s, Ș ș, T t, Ț ț, U u, V v, W w, X x, Y y, Z z*
 
----
-
-### B. DIACRITICELE STANDARD
-
-În grafia oficială a limbii române se utilizează **virgula dedesubt** pentru *ș* și *ț* (nu cedila):
-- *Ș* (S cu virgulă dedesubt, U+0218 / U+0219);
-- *Ț* (T cu virgulă dedesubt, U+021A / U+021B).
+- Litera cu diacritice urmează imediat după litera de bază: *a, ă, â*; *i, î*; *s, ș*; *t, ț*. Această ordine se respectă în dicționar.
+- Literele *k, q, w, y* apar mai ales în împrumuturi și în nume proprii: *kilogram*, *quasar*, *watt*, *yoga*.
+- La *ș* și *ț*, semnul de sub literă este o **virgulă**, nu o sedilă.
+- Diacriticele schimbă cuvântul: *fata* / *fața*, *sură* / *șură*, *peste* / *pește*.
 
 ---
 
-### C. REGULA DE UTILIZARE A LUI *Î* ȘI *Â*
+### B. LITERĂ ȘI SUNET
 
-- **Î** se scrie obligatoriu:
-  - La începutul cuvintelor: *început*, *înger*, *înțelept*;
-  - La sfârșitul cuvintelor: *a hotărî*, *a coborî*;
-  - În interiorul cuvintelor derivate cu prefixe de la cuvinte care încep cu *î*: *neîntrerupt*, *reîncepe*, *preîntâmpina*;
-  - În cuvinte compuse: *bineînțeles*.
-- **Â** se scrie în interiorul cuvintelor nesupuse regulilor de mai sus: *român*, *cântar*, *pâine*, *vânt*, *adânc*.
+**Sunetul** se aude și se rostește. **Litera** se vede și se scrie. De cele mai multe ori, unei litere îi corespunde un sunet: *carte* are 5 litere și 5 sunete. Excepții:
+
+1. **O literă, două sunete:** *x* se citește [cs] în *taxi* sau [gz] în *examen*.
+2. **Același sunet, litere diferite:**
+   - *î* și *â* notează același sunet: *înger*, *pâine*;
+   - sunetul [c] din *cal* se scrie cu *k* în *karate* și cu *q* în *quasar*.
+3. **O literă, sunete diferite:** *w* se citește [v] în *watt* și [u] în *weekend*.
+
+---
+
+### C. GRUPURILE DE LITERE
+
+Grupurile *ce, ci, ge, gi, che, chi, ghe, ghi* se citesc în două feluri:
+
+| Situația | Ce notează grupul | Exemple |
+| --- | --- | --- |
+| *e* sau *i* este vocala silabei | consoană + vocală | *cer*, *cină*, *ger*, *chin*, *ghem* |
+| în silabă există altă vocală | numai consoana; *e*, *i* sunt litere ajutătoare | *ceas*, *ciorbă*, *geam*, *chior*, *gheață* |
+| *i* la sfârșit de cuvânt, neaccentuat | numai consoana | *maci*, *dragi*, *ochi*, *unghi* |
+
+Litera *h* din *che, chi, ghe, ghi* este mereu literă ajutătoare.
+
+---
+
+### D. SCRIEREA CU *Î* ȘI CU *Â*
+
+- **Se scrie *î*:**
+  - la începutul cuvântului: *început*, *înger*;
+  - la sfârșitul cuvântului: *a hotărî*, *a coborî*;
+  - după un prefix, când cuvântul de bază începe cu *î*: *neîntrerupt*, *reîncepe*, *preîntâmpina*;
+  - în compuse, când al doilea termen începe cu *î*: *bineînțeles*, *semiîntuneric*.
+- **Se scrie *â*** în interiorul celorlalte cuvinte: *român*, *pâine*, *vânt*, *adânc*.
+
+**Greșeală frecventă:** când adăugăm o terminație la *a hotărî*, *a coborî*, litera *î* ajunge în interiorul cuvântului și se scrie *â*.
+- Greșit: *hotărît*, *coborît* / Corect: *hotărât*, *coborât*
+
+---
+
+### E. EXERCIȚIU REZOLVAT
+
+**1. Ordonează alfabetic:** *țânțar, sanie, înger, tânăr, șal, inel*.
+- Răspuns: *inel, înger, sanie, șal, tânăr, țânțar*. Litera *i* stă înainte de *î*, *s* înainte de *ș*, iar *t* înainte de *ț*.
+
+**2. Câte litere și câte sunete au cuvintele?**
+
+| Cuvântul | Litere | Sunete | Explicația |
+| --- | --- | --- | --- |
+| *taxi* | 4 | 5 | *x* = [cs] |
+| *ghiozdan* | 8 | 6 | *h* și *i* sunt litere ajutătoare |
+| *cine* | 4 | 4 | *i* este vocală |
+| *unchi* | 5 | 3 | *h* și *i* sunt litere ajutătoare |
 
 #### `LES-S1-02` — Tipuri de sunete. Valorile literelor
 
@@ -170,11 +211,11 @@ Numărul de sunete se stabilește în funcție de prezența unei alte vocale în
    - *cior-bă* [č o r b ă] = 6 litere, 5 sunete (*i* = literă ajutătoare);
    - *geam* [ğ a m] = 4 litere, 3 sunete (*e* = literă ajutătoare);
    - *chior* [k' o r] = 5 litere, 3 sunete (*h, i* = litere ajutătoare);
-   - *ghem* [g' e m] = 4 litere, 3 sunete (*h* = literă ajutătoare, *e* = vocală).
 2. **Dacă în silabă nu există altă vocală:** litera *e* sau *i* este **vocală deplină**:
    - *ce-re* [č e r e] = 4 litere, 4 sunete;
    - *ci-ne* [č i n e] = 4 litere, 4 sunete;
    - *chin* [k' i n] = 4 litere, 3 sunete (*h* = literă ajutătoare, *i* = vocală);
+   - *ghem* [g' e m] = 4 litere, 3 sunete (*h* = literă ajutătoare, *e* = vocală);
    - *ghid* [g' i d] = 4 litere, 3 sunete (*h* = literă ajutătoare, *i* = vocală).
 3. **La final de cuvânt neaccentuat:** litera *i* este literă ajutătoare:
    - *maci* [m a č] = 4 litere, 3 sunete;
@@ -210,7 +251,7 @@ Grup de două sunete (o vocală și o semivocală) pronunțate în aceeași sila
 
 Grup de trei sunete (o vocală și două semivocale) pronunțate în aceeași silabă:
 1. **Triftong ascendent:** semivocală + semivocală + vocală (*a-ri-pioa-ră* [i-o-a], *cre-ioa-ne* [i-o-a]).
-2. **Triftong centrat:** semivocală + vocală + semivocală (*le-oai-că* [e-a-i], *tră-iau* [i-a-u], *ve-neau* [e-a-u], *lu-poai-că* [o-a-i]).
+2. **Triftong centrat:** semivocală + vocală + semivocală (*le-oai-că* [o-a-i], *tră-iau* [i-a-u], *ve-neau* [e-a-u], *lu-poai-că* [o-a-i]).
 3. **Triftong de joncțiune:** *mi-ai*, *i-au*, *ți-ai*.
 
 ---
@@ -219,7 +260,7 @@ Grup de trei sunete (o vocală și două semivocale) pronunțate în aceeași si
 
 Întâlnirea a două vocale alăturate care fac parte din silabe diferite:
 1. **Hiat cu vocale identice:** *a-a* (*con-tra-ar-gu-ment*), *e-e* (*a-le-e*, *li-ce-e*), *i-i* (*fi-in-ță*, *ști-in-ță*), *o-o* (*al-co-ol*, *co-o-pe-ra-tiv*), *u-u* (*va-cu-um*, *a-si-du-u*).
-   - Atenție: *fii-că* conține diftong descendent [i-i], nu hiat.
+   - Pentru *fiică*, DOOM³ indică *fii-că*. Îndreptarul ortografic, ortoepic și de punctuație, ediția a VI-a, admite și *fi-i-că*. În *ființă*, despărțirea este *fi-in-ță*.
 2. **Hiat cu vocale diferite:** *u-e* (*a-flu-ent*, *si-lu-e-tă*), *i-e* (*ro-chi-e*, *po-e-zi-e*), *o-e* (*bo-em*, *po-et*), *e-a* (*a-li-ne-at*, *re-al*), *o-a* (*cro-at*), *a-e* (*a-er*, *ma-es-tru*).
 3. **Hiat sintactic:** Apare la granița dintre două cuvinte: *pe unde*, *de acolo*.
 
@@ -253,9 +294,9 @@ Grup de trei sunete (o vocală și două semivocale) pronunțate în aceeași si
 2. **Două consoane între două vocale (VC - CV):** Se despart între ele:
    - *car-te*, *mun-te*, *mun-că*, *ar-mă*, *cos-tum*, *ac-tiv*.
    - **Excepție (ocluzivă/fricativă + l/r):** Când a doua consoană este *l* sau *r*, iar prima este *b, c, d, f, g, h, p, t, v*, ambele consoane trec în silaba următoare: *ta-blă*, *o-blig*, *co-dru*, *a-fla*, *li-tru*, *pe-hli-van*, *a-tlet*, *co-vrig*.
-3. **Trei sau mai multe consoane între două vocale:**
-   - **Caz general (VC - CCV):** *as-tru*, *mon-stru*, *om-let*, *lin-gvist*.
-   - **Excepție (VCC - CV):** La grupurile *l-p-t, m-p-t, m-p-ț, n-c-t, n-d-v, r-c-t, r-t-f, s-t-m*, despărțirea se face după a doua consoană: *sculp-tor*, *somp-tu-os*, *redemp-ți-u-ne*, *punc-taj*, *func-ți-e*, *sand-viș*, *arc-tic*, *jert-fă*, *ast-matic*.
+3. **Trei consoane între două vocale:**
+   - **Caz general (VC - CCV):** *as-tru*, *con-tra*, *cin-ste*, *lin-gvist*.
+   - **Excepție (VCC - CV):** La grupurile *l-p-t, m-p-t, m-p-ț, n-c-t, n-c-ț, n-c-ș, n-d-v, r-c-t, r-t-f, s-t-m*, despărțirea se face după a doua consoană: *sculp-tor*, *somp-tu-os*, *redemp-ți-u-ne*, *punc-taj*, *func-ți-e*, *sand-vici*, *arc-tic*, *jert-fă*, *ast-ma-tic*.
 
 ---
 
@@ -268,7 +309,7 @@ Două vocale alăturate se despart întotdeauna: *a-er*, *po-et*, *li-ce-e*, *va
 ### C. INTERDICȚII LA CAPĂT DE RÂND
 
 - Nu se lasă o singură literă la sfârșit sau început de rând (*a-ce-ea* se desparte *ace-ea*).
-- Nu se despart numele proprii de persoană (*Mihai Eminescu*), siglele (*UNESCO*, *C.F.R.*) și numeralele de substantivul determinat (*10 kg*, *25 de elevi*).
+- Nu se despart numele proprii de persoană (*Mihai Eminescu*), siglele (*UNESCO*, *CFR*) și numeralele de substantivul determinat (*10 kg*, *25 de elevi*).
 
 #### `LES-S2-02` — Accentul. Utilizarea corectă a accentului
 
@@ -279,36 +320,74 @@ Două vocale alăturate se despart întotdeauna: *a-er*, *po-et*, *li-ce-e*, *va
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Accentul reprezintă pronunțarea cu o intensitate acustică sporită a vocalei dintr-o silabă a unui cuvânt.
-- **Tipul accentului:** În limba română accentul este **liber** și **mobil**, nefiind fixat pe o anumită silabă (*pái-spre-ze-ce*, *u-zí-nă*, *în-flă-că-rát*).
+- **Definiție:** Accentul este rostirea mai intensă a unei silabe dintr-un cuvânt, mai exact a vocalei din acea silabă.
+- **Tipul accentului:** În limba română, accentul este **liber** (poate sta pe silabe diferite) și **mobil** (se poate muta când cuvântul își schimbă forma).
 
 ---
 
-### A. ROLUL DISTINCTIV AL ACCENTULUI
+### A. LOCUL ACCENTULUI
 
-1. **Diferențiază timpul verbal:**
-   - *el adúnă* (prezent) vs. *el adunắ* (perfect simplu);
-   - *el ádmiră* (prezent) vs. *el admirắ* (perfect simplu);
-   - *el áflă* (prezent) vs. *el aflắ* (perfect simplu).
-2. **Diferențiază persoana și timpul:**
-   - *tu aúzi* (prezent pers. a II-a) vs. *el auzí* (perfect simplu pers. a III-a);
-   - *tu iéși* vs. *el ieșí*.
-3. **Diferențiază clasa gramaticală:**
-   - *véselă* (adjectiv) vs. *vesélă* (substantiv);
-   - *áltoi* (substantiv) vs. *altói* (verb);
-   - *báră* (substantiv) vs. *barắ* (verb).
-4. **Diferențiază sensul lexical:**
-   - *țárină* (ogor) vs. *țarínă* (soția țarului);
-   - *tórturi* (dulciuri) vs. *tortúri* (chinuri);
-   - *modéle* (manechine, tipare) vs. *módele* (obiceiuri);
-   - *cúrele* (tratamente) vs. *curéle* (curele de piele).
+- **Accent liber:** *pái-spre-ze-ce* (prima silabă), *u-zí-nă* (a doua), *în-flă-că-rát* (ultima).
+- **Accent mobil:** *nóră – nuróri*, *zéro – zeróuri*, *rádio – radióuri*.
+- **Cuvinte fără accent propriu:** prepozițiile și conjuncțiile scurte, articolele, formele neaccentuate ale pronumelor. Ele se rostesc împreună cu un cuvânt vecin: *la-múnte*, *îl-văd*.
 
 ---
 
-### B. ACCENTUĂRI FRECVENTE CONFORM DOOM
+### B. ROLUL DISTINCTIV AL ACCENTULUI
 
-- **Pe prima silabă:** *dóctoriță*, *férfeniță*, *bívoliță*, *lápoviță*, *prépeliță*, *chécheriță*, *șlíboviță*, *gắrgăriță*, *mắgăriță*, *ámforă*, *áripă*.
-- **Cuvinte cu accent unic corect:** *anost*, *caracter*, *fenomen*, *furie*, *regizor*, *subterfugiu*, *unic*.
+Cuvintele scrise la fel, dar accentuate diferit și cu sensuri diferite, se numesc **omografe**.
+
+1. **Timpul verbului:** *el adúnă* (prezent) / *el adunắ* (perfect simplu); *el admíră* / *el admirắ*; *el áflă* / *el aflắ*.
+2. **Persoana și timpul:** *tu aúzi* (prezent) / *el auzí* (perfect simplu); *tu iéși* / *el ieșí*.
+3. **Partea de vorbire:**
+   - *véselă* (adjectiv) / *vesélă* (substantiv: farfurii, castroane);
+   - *altói* (substantiv) / *a altoí* (verb);
+   - *báră* (substantiv) / *el barắ* (verb, perfect simplu).
+4. **Sensul cuvântului:**
+
+| Accentuat astfel | Înseamnă | Accentuat altfel | Înseamnă |
+| --- | --- | --- | --- |
+| *cópii* | reproduceri | *copíi* | băieți și fete |
+| *tórturi* | prăjituri | *tortúri* | chinuri |
+| *cúrele* | tratamentele | *curéle* | fâșii de piele |
+| *țárină* | ogor | *țarínă* | soția țarului |
+| *háină* | veșmânt | *haínă* | rea la suflet |
+| *compánie* | unitate militară | *companíe* | societate, tovărășie |
+| *coréctor* | persoană | *corectór* | aparat |
+
+---
+
+### C. NORMA: ACCENTUĂRI CORECTE
+
+Forme recomandate de DOOM 3:
+
+1. **Pe ultima silabă:** *anóst, caractér, dușmán, fenomén, firáv, gingáș, jiláv, simból, trapéz, vatmán*.
+2. **Pe penultima silabă:** *ántic, íntim, manáger, míjloc, profésor, rádar, regízor, repórter, tráfic, únic, asfixíe, epilepsíe*.
+3. **Pe antepenultima silabă:** *ámforă, áripă, butélie, fúrie, penúrie, póliță, dumínică*.
+4. **Pe prima silabă, la cuvinte în *-iță*:** *dóctoriță, férfeniță, bívoliță, lápoviță, prépeliță, véveriță, gắrgăriță, mắgăriță*. Regula nu este generală: *fetíță*, *portíță*.
+
+La unele cuvinte, ediția anterioară a dicționarului admitea două accentuări. DOOM 3 păstrează una singură la *ántic, íntim, jiláv, manáger, penúrie, profésor, tráfic*.
+
+---
+
+### D. CÂND SE SCRIE ACCENTUL
+
+- În scrierea obișnuită, accentul **nu se notează**.
+- Se poate marca atunci când ajută la deosebirea omografelor: *Am cumpărat o vesélă nouă.*
+- Apare în dicționare și în manuale, pentru a arăta rostirea.
+- Se păstrează în unele împrumuturi neadaptate: *à la*, *déjà-vu*.
+
+---
+
+### E. EXERCIȚIU REZOLVAT
+
+**Unde cade accentul?** *Vesela gazdă a cumpărat o veselă pentru copii.*
+
+1. ***Vesela** gazdă*: adjectiv, *ce fel de gazdă?* → *vésela*.
+2. *o **veselă***: substantiv, are articolul *o* → *vesélă*.
+3. *pentru **copii***: este vorba despre băieți și fete, nu despre reproduceri → *copíi*.
+
+**Testul:** stabilește întâi partea de vorbire și sensul din context, apoi pune accentul.
 
 #### `LES-S2-03` — Scrierea și pronunția cuvintelor de origine străină
 
@@ -319,25 +398,80 @@ Două vocale alăturate se despart întotdeauna: *a-er*, *po-et*, *li-ce-e*, *va
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Cuvintele de origine străină (neologisme, xenisme, împrumuturi recente) prezintă particularități de ortografie și ortoepie determinate de gradul lor de adaptare la sistemul limbii române.
+- **Definiție:** Cuvintele de origine străină sunt cuvinte preluate din alte limbi. Unele s-au adaptat la limba română, altele păstrează scrierea și rostirea din limba de origine.
 
 ---
 
-### A. CUVINTE COMPLET ADAPTATE
+### A. CUVINTE ADAPTATE
 
-Se scriu și se pronunță conform normelor generale ale limbii române:
-- *lider* (din engl. *leader*), *meci* (din engl. *match*), *gol* (din engl. *goal*), *șut* (din engl. *shoot*), *blugi* (din engl. *blue jeans*).
+Se scriu cum se rostesc și se comportă ca orice cuvânt românesc:
+- *lider* (engl. *leader*), *meci* (engl. *match*), *gol* (engl. *goal*), *șut* (engl. *shoot*), *blugi* (engl. *blue jeans*).
+- Forme: *liderul – lideri*, *meciul – meciuri*, *golul – goluri*.
 
 ---
 
 ### B. CUVINTE NEADAPTATE SAU PARȚIAL ADAPTATE
 
-Păstrează grafia și pronunția din limba de origine:
-1. **Păstrarea grafiei originale:**
-   - *business*, *cowboy*, *design*, *hobby*, *management*, *marketing*, *mall*, *pizza*, *show*, *site*, *weekend*.
-2. **Atașarea articolului hotărât enclitic:**
-   - Dacă termenul se termină într-o literă care se pronunță la fel ca în limba română, articolul se leagă **fără cratimă**: *boardul*, *clickul*, *gadgetul*, *trendul*.
-   - Dacă termenul se termină într-o literă care nu se pronunță sau se pronunță diferit de scriere, articolul se atașează **prin cratimă**: *show-ul*, *site-ul*, *mouse-ul*, *bleu-ul*, *cowboy-ul*, *dandy-ul*.
+Păstrează scrierea din limba de origine. Rostirea se învață odată cu scrierea:
+
+| Se scrie | Se rostește aproximativ | Se scrie | Se rostește aproximativ |
+| --- | --- | --- | --- |
+| *weekend* | uíkend | *site* | sait |
+| *design* | dizáin | *mouse* | maus |
+| *mall* | mol | *show* | șou |
+| *laptop* | léptop | *puzzle* | pázăl |
+| *camping* | kémping | *pizza* | píța |
+
+Unele cuvinte au două forme admise: *sendviș / sandvici*, *cocktail / cocteil*, *rugbi / rugby*, *pizza / pizză*.
+
+---
+
+### C. ARTICOLUL ȘI PLURALUL: CU SAU FĂRĂ CRATIMĂ
+
+Ne uităm la **sfârșitul** cuvântului.
+
+1. **Fără cratimă**, când finalul se citește ca în română:
+   - *clickul – clickuri*, *linkul – linkuri*, *jobul – joburi*, *mallul – malluri*, *weekendul – weekenduri*, *laptopul – laptopuri*.
+2. **Fără cratimă** și la cuvintele terminate în *-y*, potrivit DOOM 3:
+   - *hobbyul – hobbyuri*, *storyul – storyuri*, *cowboyul*, *dandyul*.
+3. **Cu cratimă**, când finalul se scrie altfel decât se rostește:
+   - *site-ul – site-uri*, *mouse-ul – mouse-uri*, *show-ul – show-uri*, *puzzle-ul – puzzle-uri*, *bleu-ul*.
+
+**Atenție:** contează numai finalul. *Designul* se scrie fără cratimă, deși *i* se citește [ai], fiindcă *n* de la sfârșit se rostește ca în română.
+
+---
+
+### D. PLURALUL
+
+- **Neutre:** de obicei *-uri*: *bloguri*, *branduri*, *trenduri*. Unele au *-e*: *bannere*, *bestsellere*, *thrillere*.
+- **Masculine:** *-i*: *designeri*, *fani*, *hackeri*, *manageri*.
+- **Feminine:** *pizza – pizze*.
+- **Invariabile:** *un cowboy – doi cowboy*.
+- În română nu se adaugă *-s* din engleză. *Chips* îl are deja în forma de bază, iar pluralul este *chipsuri*.
+
+---
+
+### E. GREȘELI FRECVENTE
+
+- Greșit: *week-end* / Corect: *weekend*
+- Greșit: *job-uri*, *link-uri*, *mall-ul* / Corect: *joburi*, *linkuri*, *mallul*
+- Greșit: *siteul*, *mouseul* / Corect: *site-ul*, *mouse-ul*
+- Greșit: *hobby-uri* / Corect: *hobbyuri*
+- Greșit: *lideruri* / Corect: *lideri* (masculin: *un lider, doi lideri*)
+- Accentul: *manáger*, nu *mánager*.
+
+Când există un cuvânt românesc potrivit, îl putem prefera: *legătură* pentru *link*, *sfârșit de săptămână* pentru *weekend*.
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+**Adaugă articolul hotărât:** *trend, smartphone, gadget, party*.
+
+1. *trend*: *d* se citește *d* → *trendul*.
+2. *smartphone*: *e* final nu se rostește → *smartphone-ul*.
+3. *gadget*: *t* se citește *t* → *gadgetul*.
+4. *party*: se termină în *-y* → *partyul*.
 
 ## `CUR-02` — 2. VOCABULAR
 
@@ -360,25 +494,68 @@ Păstrează grafia și pronunția din limba de origine:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Cuvântul este unitatea de bază a vocabularului, având o structură duală compusă din **formă** (înveliș sonor și grafic) și **sens** (conținut semantic).
-- **Semn lingvistic:** Asocierea arbitrară și convențională dintre semnificant (sunetele/literele cuvântului) și semnificat (conceptul sau noțiunea reflectată în minte).
+- **Definiție:** Cuvântul este unitatea de bază a vocabularului. El unește o **formă** (sunetele rostite, literele scrise) și un **sens** (înțelesul).
+- **Legătura dintre formă și sens** este, de regulă, convențională: nimic din sunetele cuvântului *masă* nu seamănă cu obiectul. De aceea, același obiect are alt nume în alte limbi.
 
 ---
 
 ### A. FORMA CUVÂNTULUI
 
-Reprezintă totalitatea fonemelor (sunetelor) sau a grafemelor (literelor) ordonate conform regulilor fonotactice ale limbii:
-- Un cuvânt poate avea o singură formă canonică (la părțile de vorbire neflexibile: *aici*, *ieri*, *destul*) sau o paradigmă flexională extinsă (la părțile flexibile: *băiat, băiatul, băieți, băieților*).
+1. **Forma sonoră și forma scrisă:** *chem* are 4 litere, dar numai 3 sunete.
+2. **Cuvinte cu mai multe forme** (părți de vorbire flexibile): *carte, cărți, cărții, cărților*. Sunt forme ale aceluiași cuvânt.
+3. **Cuvinte cu o singură formă** (părți de vorbire neflexibile): *aici*, *ieri*, *pentru*, *și*.
+
+În dicționar, cuvântul apare cu **forma-tip**: substantivul la singular, nearticulat (*carte*), adjectivul la masculin singular (*bun*), verbul la infinitiv (*a citi*).
 
 ---
 
-### B. SENSUL CUVÂNTULUI
+### B. SENS LEXICAL ȘI SENS GRAMATICAL
 
-1. **Sensul lexical:** Conținutul noțional de bază, reflectarea mentală a obiectului, acțiunii sau însușirii.
-2. **Sensul gramatical:** Semnificația conferită de categoriile morfologice (gen, număr, caz, mod, timp, persoană).
-3. **Sensul de bază (propriu):** Sensul primar, uzual al cuvântului (*picior* = membru inferior al omului).
-4. **Sensul secundar:** Sensul derivat din asemănare sau contiguitate (*piciorul mesei*, *piciorul podului*).
-5. **Sensul figurat:** Sensul conotativ, metaforic (*la picioarele tale*, *pe picior mare*).
+- **Sensul lexical** este înțelesul propriu-zis, explicat în dicționar.
+- **Sensul gramatical** este dat de formă: gen, număr, caz, persoană, mod, timp.
+
+La *cărților*, sensul lexical este „lucrare tipărită și legată”, iar cel gramatical: feminin, plural, genitiv sau dativ, articulat hotărât.
+
+---
+
+### C. SENS PROPRIU ȘI SENS FIGURAT
+
+| Sensul | Ce înseamnă | *picior* | *aripă* |
+|---|---|---|---|
+| **propriu de bază** | sensul principal, de obicei primul în dicționar | *M-am lovit la **picior**.* | ***aripa** păsării* |
+| **propriu secundar** | s-a dezvoltat din cel de bază, de obicei prin asemănare; este obișnuit pentru toți vorbitorii | ***piciorul** mesei* | ***aripa** avionului* |
+| **figurat** | folosire neobișnuită, expresivă | *a trăi pe **picior** mare* | ***aripile** imaginației* |
+
+Sensul propriu se numește și **denotativ**, iar cel figurat, **conotativ**.
+
+---
+
+### D. ROLUL CONTEXTULUI
+
+Enunțul arată ce sens are cuvântul sau, ca la omonimele *bancă* – *bancă*, despre care cuvânt este vorba:
+- *Banca era vopsită în verde.* → scaun lung
+- *Banca i-a acordat un credit.* → instituție
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Secundar sau figurat?** Întreabă-te dacă este numele obișnuit al lucrului.
+   - *gura sacului* → sens secundar: așa se numește, în mod curent, deschizătura
+   - *o inimă de piatră* → sens figurat: *de piatră* înseamnă aici „nemiloasă”
+2. **Formă nouă sau cuvânt nou?**
+   - *carte – cărți* → două forme ale aceluiași cuvânt
+   - *carte – cărticică* → două cuvinte: al doilea este derivat cu un sufix
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+*Precizați sensul cuvântului „rădăcină” în fiecare enunț.*
+
+1. *Stejarul are **rădăcini** adânci.* → sens propriu de bază: partea plantei care o fixează în pământ
+2. *Dentistul a tratat **rădăcina** dintelui.* → sens propriu secundar: partea dintelui fixată în os, asemănătoare ca poziție cu rădăcina plantei
+3. *Trebuie să găsim **rădăcina** răului.* → sens figurat: „originea, cauza”
 
 #### `LES-S3-02` — Categorii semantice
 
@@ -389,17 +566,69 @@ Reprezintă totalitatea fonemelor (sunetelor) sau a grafemelor (literelor) ordon
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Categoriile semantice desemnează tipurile de relații de sens care se stabilesc între cuvintele unei limbi: identitate sau asemănare de sens (sinonimie), opoziție (antonimie), identitate de formă (omonimie), proximitate sonoră (paronimie) și multiplicitate de sensuri (polisemantism).
+- **Definiție:** Categoriile semantice grupează cuvintele după relațiile dintre **formă** și **sens**: sinonime, antonime, omonime, paronime. Tot aici se studiază **polisemia**, adică existența mai multor sensuri la același cuvânt.
 
 ---
 
-### A. TIPURILE DE RELAȚII SEMANTICE
+### A. PRIVIRE DE ANSAMBLU
 
-1. **Sinonimia:** Raport de echivalență semantică între forme diferite (*timp* / *vreme*).
-2. **Antonimia:** Raport de polaritate, contrarietate sau opoziție semantică (*lumină* / *întuneric*).
-3. **Omonimia:** Coincidență a formei pentru cuvinte complet diferite ca origine și sens (*lac* [apă] / *lac* [vopsea]).
-4. **Paronimia:** Asemănare formală parțială între două cuvinte cu sensuri diferite (*eminent* / *iminent*).
-5. **Polisemantismul:** Capacitatea unui singur cuvânt de a dezvolta sensuri multiple conectate la un nucleu comun (*masă*, *ochi*).
+| Categoria | Forma | Sensul | Exemplu |
+|---|---|---|---|
+| **Sinonime** | diferită | identic sau apropiat | *timp – vreme* |
+| **Antonime** | diferită | opus | *lumină – întuneric* |
+| **Omonime** | identică | diferit, fără legătură | *lac* (apă) – *lac* (soluție pentru lemn) |
+| **Paronime** | foarte asemănătoare | diferit | *eminent* (remarcabil) – *iminent* (gata să se producă) |
+| **Cuvânt polisemantic** | un singur cuvânt | mai multe sensuri, legate între ele | *masă* (mobilă; mâncare) |
+| **Câmp lexical** | cuvinte diferite | aceeași temă | *ploaie, ninsoare, vânt, ger* |
+
+---
+
+### B. CÂTE CUVINTE COMPARĂM?
+
+- **Polisemia** privește **un singur cuvânt**.
+- **Sinonimia, antonimia, omonimia și paronimia** se stabilesc între **cel puțin două cuvinte**. Antonimele și paronimele se dau, de obicei, în perechi; sinonimele pot forma o serie: *a vorbi, a grăi, a cuvânta*.
+- **Câmpul lexical** cuprinde **un grup deschis** de cuvinte, la care se pot adăuga mereu altele.
+
+Sinonimele și antonimele trebuie să fie **aceeași parte de vorbire**: antonimul lui *a se bucura* este *a se întrista*, nu *tristețe*.
+
+---
+
+### C. CUM RECUNOȘTI CATEGORIA
+
+1. Cuvintele au **aceeași formă**?
+   - sensurile se leagă între ele → **cuvânt polisemantic**
+   - sensurile nu au legătură → **omonime**
+2. Formele sunt **aproape la fel**, iar sensurile diferă? → **paronime**
+3. Formele sunt **diferite**? Compară sensurile:
+   - se pot înlocui unul cu altul în enunț → **sinonime**
+   - se opun → **antonime**
+   - țin doar de aceeași temă → **câmp lexical**
+
+---
+
+### D. CONFUZII FRECVENTE
+
+1. **Paronime sau omonime?**
+   - *familial – familiar* → paronime: diferă printr-un sunet
+   - *liliac* (arbust) – *liliac* (animal) → omonime: formă identică
+2. **Antonime sau termeni din același câmp lexical?**
+   - *cald – rece* → antonime
+   - *roșu – albastru* → sunt diferite, dar nu opuse; aparțin câmpului lexical al culorilor
+3. **Familie lexicală sau câmp lexical?**
+   - *floare, floricică, florar* → familie lexicală: cuvinte formate de la același cuvânt de bază
+   - *lalea, trandafir, garoafă* → câmp lexical: toate denumesc flori, dar au rădăcini diferite
+
+---
+
+### E. EXERCIȚIU REZOLVAT
+
+*Stabiliți relația dintre cuvintele fiecărei perechi.*
+
+1. *primejdie – pericol* → **sinonime**: *A scăpat de primejdie. / A scăpat de pericol.*
+2. *a urca – a coborî* → **antonime**: două verbe cu sensuri opuse
+3. *original – originar* → **paronime**: „inedit, autentic” / „care provine din...”
+4. *cer* (în *cer senin*) – *cer* (în *Eu cer ajutor*) → **omonime**: un substantiv și un verb
+5. *gura copilului – gura peșterii* → **cuvânt polisemantic**: al doilea sens vine din primul, prin asemănare („deschizătură”)
 
 #### `LES-S3-03` — Sinonime
 
@@ -410,30 +639,83 @@ Reprezintă totalitatea fonemelor (sunetelor) sau a grafemelor (literelor) ordon
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Sinonimele sunt cuvintele cu formă diferită și sens identic sau foarte apropiat, care aparțin **aceleiași părți de vorbire**.
+- **Definiție:** Sinonimele sunt cuvinte sau grupuri stabile de cuvinte cu **formă diferită** și cu **sens identic ori foarte apropiat**. Ele aparțin **aceleiași părți de vorbire**.
 
 ---
 
-### A. CLASIFICAREA SINONIMELOR
+### A. DUPĂ GRADUL DE ASEMĂNARE A SENSULUI
 
-1. **Sinonime totale (absolute):** Identitate perfectă de sens, interschimbabile în orice context:
-   - *azot* = *nitrogen*;
-   - *stomatologie* = *dentistică*;
-   - *lexic* = *vocabular*;
-   - *lingvistică* = *glotologie*.
-2. **Sinonime parțiale (relative):** Se suprapun doar parțial în privința sferei semantice:
-   - *față* = *chip* = *obraz* = *figură* (dar nu se poate spune *chip de masă* în loc de *față de masă*);
-   - *cald* = *fierbinte* = *călduros*;
-   - *drum* = *cale* = *șosea* = *traseu*.
+1. **Sinonime totale** — au același sens și se pot înlocui unul cu altul. Sunt puține, mai ales termeni de specialitate:
+   - *azot = nitrogen*; *sodiu = natriu*;
+   - *stomatologie = dentistică*; *lexic = vocabular*.
+2. **Sinonime parțiale** — se suprapun numai la unele sensuri sau diferă prin nuanță:
+   - *față = chip = obraz = figură*, dar numai *față de masă*;
+   - *drum = cale*, dar *cale ferată*;
+   - *cald – fierbinte*: al doilea arată o intensitate mai mare.
 
 ---
 
-### B. SINONIMIA ÎNTRE CUVÂNT ȘI LOCUȚIUNE
+### B. DUPĂ ALCĂTUIRE
 
-- *a muri* = *a da ortul popii*, *a trece în neființă*;
-- *a fugi* = *a o lua la sănătoasa*;
-- *a se supăra* = *a-și ieși din fire*;
-- *aduce aminte* = *a aminti*.
+1. **Lexicale** (cuvânt – cuvânt): *a aminti = a pomeni*, *zăpadă = nea = omăt*.
+2. **Lexico-frazeologice** (cuvânt – locuțiune sau expresie):
+   - *a observa = a băga de seamă*;
+   - *a fugi = a o lua la sănătoasa*;
+   - *a se înfuria = a-și ieși din fire*.
+3. **Frazeologice** (locuțiune sau expresie – locuțiune sau expresie):
+   - *a-și lua tălpășița = a o lua la sănătoasa*;
+   - *cu judecată = cu scaun la cap*.
+
+---
+
+### C. REGISTRUL
+
+Sinonimele pot avea același sens, dar nu se potrivesc în orice situație.
+
+| Registrul | Exemplu |
+|---|---|
+| neutru | *a muri* |
+| oficial | *a deceda* |
+| solemn, atenuat | *a se stinge, a trece în neființă* |
+| familiar | *a da ortul popii* |
+
+La fel, *porumb* aparține limbii literare, iar *păpușoi* și *cucuruz* sunt regionale.
+
+---
+
+### D. ALEGEREA ÎN CONTEXT
+
+Un cuvânt cu mai multe sensuri are sinonime diferite pentru fiecare sens:
+- *țesătură **aspră*** → *zgrunțuroasă*
+- *profesor **aspru*** → *sever*
+- *iarnă **aspră*** → *geroasă*
+
+**Testul înlocuirii:** pune sinonimul în enunț. Sensul trebuie să rămână același, iar îmbinarea să fie firească.
+
+---
+
+### E. GREȘELI FRECVENTE
+
+1. **Altă parte de vorbire:** pentru *curajos* (adjectiv)
+   - Greșit: *curaj* / Corect: *viteaz, îndrăzneț*
+2. **Sinonim ales fără context:** pentru *proaspăt* din *o știre proaspătă*
+   - Greșit: *fraged* / Corect: *recentă, nouă*
+3. **Altă formă gramaticală:** pentru *a zărit*
+   - Greșit: *a observa* / Corect: *a observat* (același mod, timp, persoană și număr)
+4. **Repetarea aceleiași idei:**
+   - Greșit: *Am ajuns la timp și la vreme.* / Corect: *Am ajuns la timp.*
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+*Dați sinonime potrivite pentru cuvintele îngroșate: Bătrânul **a grăit** **domol** despre o întâmplare **veche**.*
+
+- **a grăit** → *a vorbit* (verb, perfect compus, persoana a III-a singular)
+- **domol** → *liniștit, încet* (adverb: *cum a grăit?*)
+- **veche** → *îndepărtată, de demult*; nu *bătrână*, care nu se potrivește cu *întâmplare*
+
+Rezultat: *Bătrânul a vorbit liniștit despre o întâmplare îndepărtată.*
 
 #### `LES-S3-04` — Sinonime neologice în limba română
 
@@ -444,63 +726,65 @@ Reprezintă totalitatea fonemelor (sunetelor) sau a grafemelor (literelor) ordon
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Sinonimele neologice sunt cuvinte moderne, împrumutate recent din limbi de cultură (franceză, engleză, latină), care au același sens sau un sens foarte apropiat cu termeni tradiționali, populari sau arhaici din fondul vechi al limbii române.
+- **Definiție:** Sinonimele neologice sunt cuvinte intrate în limbă în epoca modernă, cele mai multe împrumutate din franceză, latină, italiană sau engleză, care au același sens ori un sens apropiat cu un cuvânt mai vechi.
 
 ---
 
-### A. PERECHI SINONIMICE TRADIȚIONAL – NEOLOGIC
+### A. PERECHI: TERMEN VECHI – NEOLOGISM
 
-Utilizarea sinonimelor neologice îmbogățește exprimarea și asigură precizie terminologică în stilul științific, oficial și publicistic:
-- *amănunt* → **detaliu**;
-- *a îngădui* → **a tolera**, **a permite**;
-- *a bănui* → **a suspecta**, **a presupune**;
-- *fățărie* → **ipocrizie**, **duplicitate**;
-- *singuratic* → **solitar**;
-- *sfat* → **recomandare**, **consiliere**;
-- *izbândă* → **triumf**, **victorie**;
-- *adâncime* → **profunzime**;
-- *rugăminte* → **solicitare**, **petiție**;
-- *a se potrivi* → **a corespunde**, **a concorda**;
-- *neschimbat* → **invariabil**, **constant**;
-- *înțelegere* → **acord**, **consens**.
-
----
-
-### B. ATENȚIE LA NUANȚELE DE SENS ȘI STIL
-
-Deși denumesc aceeași noțiune de bază, sinonimele neologice nu se pot substitui oricând cu termenul popular fără a modifica registrul stilistic:
-- Termenul tradițional (*taină*) are valențe poetice și afective, în timp ce neologismul (*secret*) are caracter neutru sau administrativ.
-- Folosirea excesivă sau forțată a neologismelor duce la prețiozitate și stil artificial.
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S3`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Sinonimele neologice sunt cuvinte împrumutate recent din limbi moderne (franceză, engleză, latină savantă) care dublează termeni autohtoni sau mai vechi din limbă, oferind nuanțe stilistice mai elevate, precise sau specializate.
+| Termen vechi | Neologism | Neologismul în context |
+|---|---|---|
+| *amănunt* | **detaliu** | *A explicat fiecare detaliu.* |
+| *a îngădui* | **a permite** | *Regulamentul nu permite accesul.* |
+| *fățărnicie* | **ipocrizie** | *I-a reproșat ipocrizia.* |
+| *singuratic* | **solitar** | *Duce o viață solitară.* |
+| *izbândă* | **victorie** | *Echipa a obținut o victorie clară.* |
+| *primejdie* | **pericol** | *Alpiniștii erau în pericol.* |
+| *zadarnic* | **inutil** | *Efortul a fost inutil.* |
+| *prielnic* | **favorabil** | *Am avut vânt favorabil.* |
+| *trecător* | **efemer** | *Gloria poate fi efemeră.* |
+| *veșnic* | **etern** | *Orașul etern este Roma.* |
+| *a înștiința* | **a informa** | *Vă informăm că programul s-a schimbat.* |
+| *a se potrivi* | **a corespunde** | *Rezultatul corespunde așteptărilor.* |
 
 ---
 
-### A. PERECHI DE SINONIME AUTOHTON – NEOLOGIC
+### B. DIFERENȚA DE REGISTRU
 
-- *adânc* → *profund*;
-- *hotar* → *frontieră* / *limită*;
-- *fățărie* → *ipocrizie*;
-- *bănuială* → *suspiciune*;
-- *a cere* → *a solicita*;
-- *a dovedi* → *a demonstra*;
-- *îngăduință* → *toleranță*;
-- *singurătate* → *solitudine*;
-- *statornic* → *constant*;
-- *taină* → *mister*;
-- *urmaș* → *descendent*;
-- *vestit* → *celebru* / *notoriu*;
-- *leac* → *medicament* / *remediu*;
-- *pricină* → *cauză* / *motiv*.
+- **Termenul vechi** este adesea mai cald, popular sau poetic: *taina codrului*, *izbânda voinicului*.
+- **Neologismul** este, de regulă, neutru și precis. Se potrivește în stilul științific, oficial și publicistic: *secret de serviciu*, *victorie electorală*.
+
+---
+
+### C. DIFERENȚA DE SENS
+
+Cele mai multe perechi sunt sinonime **parțiale**:
+- *a bănui – a suspecta*: *Este suspectat de furt*, dar *Bănuiesc că va ploua* (nu *suspectez*).
+- *adâncime – profunzime*: *adâncimea lacului este de zece metri*, dar *profunzimea ideilor*.
+- *rugăminte – petiție*: petiția este numai o cerere scrisă, adresată unei autorități. Mai apropiat de *rugăminte* este *solicitare*.
+
+---
+
+### D. GREȘELI FRECVENTE
+
+1. **Neologism cu sens greșit:**
+   - *fortuit* înseamnă „întâmplător”, nu „forțat”. Corect: *Întâlnirea a fost fortuită; nu o plănuise nimeni.*
+   - *salutar* înseamnă „binefăcător, salvator”, nu „care salută”. Corect: *Ploaia a fost salutară pentru culturi.*
+2. **Formă greșită:** Greșit: *repercursiune* / Corect: *repercusiune* („urmare, consecință”)
+3. **Alăturarea celor două sinonime:** Greșit: *detalii amănunțite* / Corect: *detalii* sau *o prezentare amănunțită*
+4. **Registru nepotrivit:** într-o discuție obișnuită, *Am achiziționat o pâine* sună artificial. Firesc: *Am cumpărat o pâine.*
+
+---
+
+### E. EXERCIȚIU REZOLVAT
+
+*Înlocuiți cuvintele îngroșate cu sinonime neologice: I-am adresat directorului o **rugăminte** și am primit **îngăduința** de a folosi sala. **Amănuntele** sunt în anexă.*
+
+- **rugăminte** → *solicitare*
+- **îngăduința** → *permisiunea* (se păstrează articolul hotărât)
+- **amănuntele** → *detaliile* (se păstrează pluralul articulat)
+
+Rezultat: *I-am adresat directorului o solicitare și am primit permisiunea de a folosi sala. Detaliile sunt în anexă.* Textul a trecut în registrul oficial, potrivit pentru o cerere.
 
 #### `LES-S3-05` — Antonime
 
@@ -511,22 +795,77 @@ Deși denumesc aceeași noțiune de bază, sinonimele neologice nu se pot substi
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Antonimele sunt cuvinte cu sensuri direct opuse, care aparțin **aceleiași părți de vorbire** și se referă la aceeași axă noțională.
+- **Definiție:** Antonimele sunt cuvinte cu **sensuri opuse**, care aparțin **aceleiași părți de vorbire** și se referă la aceeași însușire, stare, acțiune sau relație: *cald – rece* (temperatura), *a urca – a coborî* (direcția).
 
 ---
 
 ### A. FORMAREA ANTONIMELOR
 
-1. **Cu rădăcini diferite (lexicale):**
-   - Substantive: *lumină* vs. *întuneric*, *prieten* vs. *dușman*, *tinerețe* vs. *bătrânețe*, *pace* vs. *război*.
-   - Adjective: *cald* vs. *rece*, *bun* vs. *rău*, *înalt* vs. *scund*, *frumos* vs. *urât*.
-   - Verbe: *a urca* vs. *a coborî*, *a veni* vs. *a pleca*, *a deschide* vs. *a închide*.
-   - Adverbe: *aproape* vs. *departe*, *repede* vs. *încet*, *sus* vs. *jos*.
-2. **Cu prefixe antonimice (morfologice):**
-   - Cu prefixul negativ *ne-*: *cinstit* vs. *necinstit*, *drept* vs. *nedrept*, *clar* vs. *neclar*.
-   - Cu prefixul *in- / i-*: *legal* vs. *ilegal*, *moral* vs. *imoral*, *cert* vs. *incert*.
-   - Cu prefixul privativ *des- / dez-*: *a face* vs. *a desface*, *a arma* vs. *a dezarma*, *a lipi* vs. *a dezlipi*.
-   - Cu prefixul *non-*: *conformist* vs. *nonconformist*, *sens* vs. *nonsens*.
+1. **Cu rădăcini diferite:**
+   - substantive: *lumină – întuneric*, *prieten – dușman*, *pace – război*
+   - adjective: *bun – rău*, *înalt – scund*, *frumos – urât*
+   - verbe: *a veni – a pleca*, *a deschide – a închide*
+   - adverbe: *aproape – departe*, *sus – jos*
+2. **Cu prefix negativ sau privativ:**
+   - *ne-*: *cinstit – necinstit*, *clar – neclar*
+   - *in-, im-, i-*: *cert – incert*, *posibil – imposibil*, *legal – ilegal*
+   - *des-, dez-*: *a coase – a descoase*, *a lega – a dezlega*, *a arma – a dezarma*
+   - *non-*: *conformist – nonconformist*, *violență – nonviolență*
+   - *a-*: *normal – anormal*
+3. **Cu prefixe opuse:** *a subestima – a supraestima*, *antebelic – postbelic*.
+
+---
+
+### B. ANTONIMIA DEPINDE DE SENS
+
+Un cuvânt cu mai multe sensuri poate avea antonime diferite, după context:
+
+| Cuvântul | În context | Antonimul |
+|---|---|---|
+| **drept** | *linie dreaptă* | *strâmbă, curbă* |
+| | *judecător drept* | *nedrept* |
+| | *mâna dreaptă* | *stângă* |
+| **tare** | *pâine tare* | *moale* |
+| | *cafea tare* | *slabă* |
+| | *vorbește tare* (adverb) | *încet* |
+| **slab** | *om slab* | *gras* |
+| | *elev slab* | *bun* |
+| | *lumină slabă* | *puternică* |
+
+**Antonime parțiale** sunt cele care se opun numai prin unele dintre sensuri: *dulce – amar* pentru gust (*migdale dulci – migdale amare*), dar *apă dulce – apă sărată*.
+
+---
+
+### C. OPOZIȚII CU SAU FĂRĂ TREPTE
+
+- **Cu trepte intermediare:** *cald – (călduț) – rece*. *Nu e cald* nu înseamnă neapărat *e rece*.
+- **Fără trepte:** *viu – mort*, *prezent – absent*. Dacă un elev nu este prezent, este absent.
+
+---
+
+### D. GREȘELI FRECVENTE
+
+1. **Altă parte de vorbire:** pentru *a se bucura*
+   - Greșit: *tristețe* / Corect: *a se întrista*
+2. **Negația în locul antonimului:** pentru *înalt*
+   - Greșit: *nu e înalt* / Corect: *scund*
+3. **Cuvinte diferite, dar nu opuse:** *mic – mediu* nu sunt antonime; corect: *mic – mare*.
+4. **Prefix negativ fără antonimie.** Nu orice cuvânt cu *ne-* sau *non-* este opusul cuvântului de bază:
+   - *nebun* nu este antonimul lui *bun*
+   - *netot* înseamnă „prost”, nu contrarul lui *tot*
+   - *nonsens* înseamnă „absurditate”, deci nu se opune sensurilor obișnuite ale lui *sens*: *sensul unui cuvânt*, *sens giratoriu*
+
+---
+
+### E. EXERCIȚIU REZOLVAT
+
+*Dați antonime potrivite pentru cuvintele îngroșate: Drumul **vechi** **urcă** **ușor** spre sat.*
+
+- **vechi** → *nou*; nu *tânăr*, care se opune lui *bătrân*
+- **urcă** → *coboară* (verb, prezent, persoana a III-a singular)
+- **ușor** → *abrupt, brusc*: aici *ușor* înseamnă „lin, treptat”, deci antonimul nu este *greu*
+
+Concluzie: stabilește întâi sensul din enunț, apoi caută antonimul.
 
 #### `LES-S3-06` — Omonime
 
@@ -537,27 +876,81 @@ Deși denumesc aceeași noțiune de bază, sinonimele neologice nu se pot substi
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Omonimele sunt cuvinte identice ca formă (scriere și pronunție), dar complet diferite ca sens, provenind din origini (etimoane) diferite și neavând nicio legătură semantică între ele.
+- **Definiție:** Omonimele sunt cuvinte cu **formă identică** (se scriu și se pronunță la fel), dar cu **sensuri complet diferite**, fără legătură între ele. De regulă, au și origini diferite.
 
 ---
 
-### A. CLASIFICAREA OMONIMELOR
+### A. OMONIME LEXICALE
 
-1. **Omonime lexicale totale:** Au aceeași parte de vorbire și toate formele din paradigmă (singular și plural) sunt identice:
-   - *lac* (apă stătătoare) — *lacuri* vs. *lac* (soluție pentru lemn) — *lacuri*;
-   - *bancă* (instituție) — *bănci* vs. *bancă* (scaun) — *bănci*;
-   - *broască* (animal) — *broaște* vs. *broască* (încuietoare) — *broaște*;
-   - *pană* (penaj) — *pene* vs. *pană* (defecțiune) — *pene*.
-2. **Omonime lexicale parțiale:** Au aceeași formă la singular, dar se diferențiază prin forme distincte de plural cu sensuri diferite:
-   - *bandă:* *benzi* (fâșii) vs. *bande* (grupuri răufăcătoare);
-   - *cot:* *coate* (articulații) vs. *coți* (unitate de măsură) vs. *coturi* (curbe ale râului);
-   - *car:* *care* (vehicule) vs. *cari* (insecte);
-   - *colț:* *colți* (dinți) vs. *colțuri* (unghiuri).
-3. **Omonime lexico-gramaticale:** Forme identice care aparțin unor părți de vorbire diferite:
-   - *cer* (substantiv) vs. *cer* (verb: *eu cer*);
-   - *mare* (substantiv: întindere de apă) vs. *mare* (adjectiv: de mari dimensiuni);
-   - *vie* (substantiv) vs. *vie* (adjectiv: *apă vie*);
-   - *de* (prepoziție) vs. *de* (conjuncție) vs. *de* (interjecție).
+Sunt **aceeași parte de vorbire**.
+
+1. **Totale** — toate formele sunt identice, și la singular, și la plural:
+   - *liliac* (arbust) – *liliac* (animal); plural: *lilieci*
+   - *lac* (apă) – *lac* (soluție pentru lemn); plural: *lacuri*
+   - *bancă* (scaun) – *bancă* (instituție); plural: *bănci*
+   - *pană* (de pasăre) – *pană* (defecțiune); plural: *pene*
+2. **Parțiale** — coincid numai unele forme, de obicei cele de singular:
+
+| Singular | Plural și sens |
+|---|---|
+| *masă* | *mese* (mobile) / *mase* (mulțimi) |
+| *bandă* | *benzi* (fâșii) / *bande* (grupuri de răufăcători) |
+| *car* | *care* (vehicule) / *cari* (insecte) |
+| *elan* | *elani* (animale) / *elanuri* (avânturi) |
+| *colț* | *colți* (dinți) / *colțuri* (unghiuri) |
+| *cot* | *coate* (ale brațului) / *coturi* (ale râului) / *coți* (unitate de măsură) |
+
+*Colț* și *cot* au la bază câte un singur cuvânt vechi, dar sensurile s-au îndepărtat, iar pluralele diferite le separă astăzi.
+
+---
+
+### B. OMONIME GRAMATICALE
+
+1. **Lexico-gramaticale** — sunt **părți de vorbire diferite**:
+   - *cer* (substantiv) – *cer* (verb: *eu cer*)
+   - *mare* (substantiv) – *mare* (adjectiv)
+   - *vie* (substantiv) – *vie* (adjectiv: *plantă vie*)
+   - *sare* (substantiv) – *sare* (verb: *el sare*)
+2. **Morfologice** — sunt forme identice ale **aceluiași cuvânt**:
+   - *(eu) citesc – (ei) citesc*
+   - *(niște) case – (unei) case*
+
+---
+
+### C. OMOFONE ȘI OMOGRAFE
+
+- **Omofone:** se pronunță la fel, dar se scriu diferit: *neam – ne-am*, *cei – ce-i*, *sau – s-au*.
+- **Omografe:** se scriu la fel, dar se pronunță diferit, de obicei prin accent: *véselă* (bucuroasă) – *vesélă* (farfurii, pahare), *cópii* (reproduceri) – *copíi* (persoane).
+
+---
+
+### D. OMONIMIE SAU POLISEMIE?
+
+Caută o legătură între sensuri.
+- *masă* (mobilă) – *masă* (mâncare) → **polisemie**: mâncarea se servește pe masă
+- *masă* (mobilă) – *masă* (mulțime) → **omonimie**: nicio legătură; și pluralul diferă
+
+Granița nu este mereu evidentă. Dicționarul te ajută: omonimele au, de regulă, articole separate, iar sensurile unui cuvânt polisemantic stau în același articol.
+
+---
+
+### E. GREȘELI FRECVENTE
+
+Pluralul greșit schimbă sensul:
+- Greșit: *benzi de hoți* / Corect: *bande de hoți*
+- Greșit: *colții camerei* / Corect: *colțurile camerei*
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+*Explicați valorile cuvântului „nouă”: **Nouă** ne place casa **nouă**, cu **nouă** ferestre.*
+
+- primul **nouă** → pronume personal, persoana I plural, dativ (*cui place?*)
+- al doilea **nouă** → adjectiv, feminin singular, de la *nou* (*ce fel de casă?*)
+- al treilea **nouă** → numeral cardinal (*câte ferestre?*)
+
+Sunt trei părți de vorbire diferite cu aceeași formă: **omonime lexico-gramaticale**.
 
 #### `LES-S3-07` — Cuvinte monosemantice și polisemantice
 
@@ -568,29 +961,71 @@ Deși denumesc aceeași noțiune de bază, sinonimele neologice nu se pot substi
 
 ### Conținut extras și normalizat
 
-- **Definiție:** În funcție de numărul de sensuri, cuvintele limbii române sunt monosemantice (au un singur sens) sau polisemantice (au două sau mai multe sensuri asociate).
+- **Definiție:** După numărul de sensuri, cuvintele sunt **monosemantice** (au un singur sens) sau **polisemantice** (au două ori mai multe sensuri, legate între ele).
 
 ---
 
-### A. CUVINTELE MONOSEMANTICE
+### A. CUVINTE MONOSEMANTICE
 
-Au o singură semnificație exactă și neschimbată, fiind caracteristice terminologiei tehnico-științifice:
-- *bioxid*, *clorofilă*, *hipotenuză*, *lingvistică*, *stetoscop*, *azot*, *paralelogram*.
+Sunt mai ales termeni tehnici și științifici, care trebuie să fie exacți: *clorofilă*, *hipotenuză*, *stetoscop*, *azot*, *paralelogram*, *carburator*.
 
 ---
 
-### B. CUVINTELE POLISEMANTICE
+### B. CUVINTE POLISEMANTICE
 
-Păstrează un nucleu de sens originar de la care se dezvoltă prin derivare semantică (metaforă sau metonimie) sensuri secundare și figurate:
-1. *masă:*
-   - Sens de bază: piesă de mobilier (*A așezat caietul pe masă*);
-   - Sens secundar: mâncare, hrană (*Masa este servită*);
-   - Sens figurat: ospăț, banchet (*Au dat o masă mare*).
-2. *ochi:*
-   - Sens de bază: organul vederii (*Ochii copilului*);
-   - Sens secundar: ochi de fereastră, ochi de aragaz, ochi de apă;
-   - Sens figurat: ochi de ou prăjit.
-- **Diferența esențială față de omonime:** La cuvintele polisemantice sensurile sunt înrudite semantic și derivă din aceeași rădăcină; la omonime sensurile nu au nicio legătură și provin din surse etimologice distincte.
+Sunt foarte numeroase, mai ales printre cuvintele vechi și des folosite. Sensurile pornesc de la un **sens de bază**.
+
+1. **masă**
+   - sens de bază: mobilă — *A pus caietul pe masă.*
+   - sens secundar: mâncare — *Masa este gata.*
+   - sens secundar: ospăț — *Au dat o masă mare.*
+2. **ochi**
+   - sens de bază: organul vederii — *Are ochi verzi.*
+   - sensuri secundare: *ochi de geam*, *ochi de apă*, *ochi de aragaz*
+3. **gură**
+   - sens de bază: cavitatea din partea de jos a feței — *A deschis gura.*
+   - sensuri secundare: *gura sacului*, *gura peșterii*, *gură de metrou*
+
+**Atenție la plural!** Un cuvânt polisemantic poate avea plurale diferite: *ochi* pentru organul vederii, dar *ochiuri* pentru cele de geam, de apă, de aragaz și pentru ouăle prăjite.
+
+---
+
+### C. CUM APAR SENSURILE NOI
+
+1. **Prin asemănare** (metaforă): *piciorul omului* → *piciorul mesei*, fiindcă și el susține.
+2. **Prin legătură logică** (metonimie): *masă* (mobila) → *masă* (mâncarea de pe ea); *A băut un **pahar*** = conținutul paharului.
+
+---
+
+### D. POLISEMIE SAU OMONIMIE?
+
+| | Polisemie | Omonimie |
+|---|---|---|
+| Câte cuvinte sunt? | unul singur | două sau mai multe |
+| Sensurile | au legătură între ele | nu au legătură |
+| În dicționar, de regulă | un singur articol | articole separate |
+| Exemplu | *gura copilului – gura peșterii* | *liliac* (arbust) – *liliac* (animal) |
+
+**Testul:** poți explica al doilea sens pornind de la primul? Dacă da, este polisemie. Dacă nu, este omonimie.
+
+---
+
+### E. GREȘELI FRECVENTE
+
+1. **Confuzia dintre sensuri și forme:** *masă, mese, mesei* sunt forme ale cuvântului, nu sensuri diferite.
+2. **Sensul stabilit fără context:** *foaie* poate fi de hârtie sau de plăcintă. Numai enunțul arată care: *Am scris pe o **foaie** albă.*
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+*Arătați dacă „limbă” este cuvânt polisemantic în enunțurile de mai jos.*
+
+1. *Și-a mușcat **limba**.* → sensul de bază: organ din cavitatea bucală
+2. ***Limba** română este o limbă romanică.* → mijloc de comunicare; legătura: organul participă la vorbire
+3. *S-a rupt **limba** ceasului.* → piesă lunguiață; legătura: asemănarea de formă
+
+Sensurile 2 și 3 se explică prin sensul 1, deci **limbă** este un singur cuvânt, **polisemantic**.
 
 #### `LES-S3-08` — Paronimele. Confuzii paronimice
 
@@ -601,24 +1036,66 @@ Păstrează un nucleu de sens originar de la care se dezvoltă prin derivare sem
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Paronimele sunt cuvinte cu formă sonoră foarte asemănătoare (diferite printr-unul sau două sunete), dar cu sensuri complet distincte. Confuzia între paronime conduce la eroarea numită **atracție paronimică**.
+- **Definiție:** Paronimele sunt cuvinte cu **formă foarte asemănătoare**, care diferă de obicei prin unul sau două sunete, dar au **sensuri diferite**.
+- **Atracția paronimică** este greșeala prin care un cuvânt, de regulă mai puțin cunoscut, este înlocuit cu paronimul lui.
 
 ---
 
-### A. PERECHI PARONIMICE FRECVENTE LA EXAMENE
+### A. PERECHI FRECVENTE
 
-- *eminent* (excepțional, remarcabil) vs. *iminent* (inevitabil, care se va întâmpla curând);
-- *a enerva* (a irita, a supăra) vs. *a inerva* (a transmite impulsuri nervoase către un organ);
-- *complement* (funcție sintactică) vs. *compliment* (laudă, măgulire);
-- *familial* (legat de familie: *mediu familial*) vs. *familiar* (cunoscut, intim: *ton familiar*);
-- *solidar* (unit prin sentimente comune) vs. *solitar* (singuratic, izolat);
-- *aliniat* (așezat în linie) vs. *alineat* (rând retras într-un text);
-- *a emigra* (a părăsi patria definitiv) vs. *a imigra* (a se stabili într-o țară străină);
-- *a apropia* (a micșora distanța) vs. *a apropria* (a-și însuși un bun străin);
-- *original* (autentic, inedit) vs. *originar* (provenit dintr-un loc anume);
-- *literal* (cuvânt cu cuvânt, literă cu literă) vs. *literar* (privitor la literatură);
-- *spețe* (cazuri juridice, specii) vs. *speze* (cheltuieli financiare);
-- *temporal* (legat de timp) vs. *temporar* (de scurtă durată, provizoriu).
+| Paronime | Sensuri |
+|---|---|
+| *eminent – iminent* | remarcabil – gata să se producă, de neevitat |
+| *familial – familiar* | de familie – cunoscut, obișnuit; simplu, prietenos |
+| *original – originar* | inedit, autentic – care provine din...; inițial |
+| *temporal – temporar* | referitor la timp – de scurtă durată, provizoriu |
+| *literal – literar* | cuvânt cu cuvânt – referitor la literatură |
+| *solidar – solitar* | unit cu alții – singuratic, izolat |
+| *petrolier – petrolifer* | referitor la petrol – care conține petrol |
+| *virtuos – virtuoz* | cu multe virtuți – artist cu tehnică desăvârșită |
+| *complement – compliment* | parte de propoziție – laudă |
+| *alineat – aliniat* | rând nou, retras, într-un text – așezat în linie |
+| *speță – speze* | caz judecat; specie – cheltuieli |
+| *conjunctură – conjectură* | împrejurări – presupunere |
+| *numeral – numerar* | parte de vorbire – bani lichizi |
+| *a emigra – a imigra* | a pleca din țara sa – a se stabili într-o țară străină |
+| *a evoca – a invoca* | a aduce în minte trecutul – a chema în ajutor; a aduce ca argument |
+| *a enerva – a inerva* | a irita – a stimula un organ (despre nervi) |
+| *a apropia – a apropria* | a pune mai aproape – a-și însuși |
+
+---
+
+### B. GREȘELI FRECVENTE
+
+- Greșit: *Pericolul este eminent.* / Corect: *Pericolul este **iminent**.*
+- Greșit: *El este original din Cluj.* / Corect: *El este **originar** din Cluj.*
+- Greșit: *Are un loc de muncă temporal.* / Corect: *Are un loc de muncă **temporar**.*
+- Greșit: *Mi-a făcut un complement.* / Corect: *Mi-a făcut un **compliment**.*
+- Greșit: *Începe un nou aliniat.* / Corect: *Începe un nou **alineat**.*
+- Greșit: *platformă petroliferă* / Corect: *platformă **petrolieră***, dar *zonă **petroliferă***
+
+Ambele forme pot fi corecte, cu sensuri diferite: *atmosferă **familială*** (din familie), *atmosferă **familiară*** (cunoscută, prietenoasă).
+
+---
+
+### C. CUM EVIȚI CONFUZIA
+
+1. **Înlocuiește cu un sinonim:** *măsură provizorie* → *măsură **temporară***.
+2. **Leagă-l de familia lui:** *familial* – *familie*; *solidar* – *solidaritate*; *solitar* – *solitudine*.
+3. **Reține un reper:** ***e**migrant* = **e**xit, iese din țară; ***i**migrant* = **i**ntră într-o țară.
+
+**Paronime sau omonime?** Omonimele au formă identică (*lac – lac*). Paronimele au forme apropiate, dar diferite (*numeral – numerar*).
+
+---
+
+### D. EXERCIȚIU REZOLVAT
+
+*Alegeți forma corectă: Bunicul **a evocat / a invocat** anii de școală, iar avocatul **a evocat / a invocat** un articol de lege.*
+
+- **a evocat** anii de școală → a adus în minte fapte trecute
+- **a invocat** un articol de lege → l-a folosit ca argument
+
+Verificare: *și-a amintit de anii de școală*, *s-a sprijinit pe un articol de lege*. Sensurile se potrivesc.
 
 #### `LES-S3-09` — Pleonasmul
 
@@ -629,28 +1106,70 @@ Păstrează un nucleu de sens originar de la care se dezvoltă prin derivare sem
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Pleonasmul este o eroare de exprimare constând în alăturarea a două sau mai multe cuvinte, expresii sau morfeme care repetă inutil aceeași idee sau același sens.
+- **Definiție:** Pleonasmul este o greșeală de exprimare care constă în alăturarea unor cuvinte sau construcții ce repetă inutil aceeași idee.
+- **Exemplu:** în *a coborî jos*, verbul *a coborî* înseamnă deja „a merge în jos”. Cuvântul *jos* nu adaugă nimic, deci este de prisos.
 
 ---
 
-### A. TIPURI DE PLEONASME
+### A. TESTUL PLEONASMULUI
 
-1. **Pleonasme lexicale directe (alăturare de cuvinte):**
-   - *a coborî jos* (coborârea implică deplasarea în jos);
-   - *a urca sus* (urcarea implică deplasarea în sus);
-   - *a avansa înainte*;
-   - *a reveni din nou* / *a repeta din nou*;
-   - *babă bătrână*;
-   - *protagonist principal* (*protagonist* înseamnă deja primul actor / personaj principal);
-   - *perioadă de timp*;
-   - *hemoragie de sânge*;
-   - *scurtă alocuțiune* (*alocuțiune* = discurs scurt);
-   - *caligrafie frumoasă* (*caligrafie* = scriere frumoasă);
-   - *a preconiza pentru viitor*.
-2. **Pleonasme la numerale și aproximare:**
-   - *în jur de vreo zece*;
-   - *circa aproximativ douăzeci*.
-3. **Pleonasme tolerate stilistic:** Repetiții intenționate în folclor sau literatură pentru întărire expresivă: *am văzut cu ochii mei*, *am auzit cu urechile mele*.
+1. **Află sensul exact** al fiecărui cuvânt, la nevoie din dicționar.
+2. **Elimină** cuvântul bănuit că este de prisos.
+3. **Compară:** dacă înțelesul rămâne același, construcția este pleonastică. Dacă se pierde o informație, nu este pleonasm.
+
+---
+
+### B. PLEONASME FRECVENTE
+
+| Greșit | De ce | Corect |
+| --- | --- | --- |
+| *a urca sus*, *a coborî jos* | verbul arată deja direcția | *a urca*, *a coborî* |
+| *a ieși afară* | a ieși = a merge afară | *a ieși* |
+| *a avansa înainte* | a avansa = a merge înainte | *a avansa* |
+| *a repeta din nou* | a repeta = a spune sau a face din nou | *a repeta* |
+| *a conviețui împreună* | a conviețui = a trăi împreună | *a conviețui* |
+| *a prefera mai bine* | a prefera = a considera mai bun | *a prefera* |
+| *protagonist principal* | protagonistul are rolul principal | *protagonist* |
+| *hemoragie de sânge* | hemoragie = scurgere de sânge | *hemoragie* |
+| *scurtă alocuțiune* | alocuțiune = cuvântare scurtă | *alocuțiune* |
+| *dureri nevralgice* | nevralgie = durere pe traiectul unui nerv | *nevralgii* |
+| *mujdei de usturoi* | mujdeiul se face din usturoi | *mujdei* |
+| *monopol exclusiv* | monopol = drept exclusiv | *monopol* |
+| *babă bătrână* | babă = femeie bătrână | *babă* |
+
+**Pleonasme gramaticale** (se repetă cuvinte cu același rol):
+- două conjuncții adversative: Greșit: *dar însă* / Corect: *dar* sau *însă*;
+- două cuvinte de aproximare: Greșit: *în jur de vreo zece*, *circa aproximativ douăzeci* / Corect: *în jur de zece*, *vreo zece*, *circa douăzeci*.
+
+---
+
+### C. PLEONASM SAU REPETIȚIE INTENȚIONATĂ?
+
+- **Pleonasmul** apare din neatenție sau pentru că vorbitorul nu cunoaște sensul unui cuvânt.
+- **Repetiția expresivă** este voită și întărește ideea: *Am văzut cu ochii mei.* / *Am auzit cu urechile mele.* / *Mergea departe, departe.*
+
+---
+
+### D. CONSTRUCȚII CARE NU SUNT PLEONASME
+
+1. **Determinantul aduce o informație nouă:**
+   - *A repetat de trei ori.* (arată numărul)
+   - *hemoragie internă* (arată felul)
+   - *A urcat la etaj.* (arată locul)
+2. **Complementul are aceeași idee ca verbul, dar este însoțit de o precizare:** *A trăit o viață liniștită.* (*liniștită* aduce informația nouă)
+3. **Dublarea complementului cerută de gramatică:** ***O** ajut **pe mama**.* / ***Le**-am dat **copiilor** cărți.*
+
+---
+
+### E. EXERCIȚIU REZOLVAT
+
+*Corectează enunțul: Protagonistul principal a ieșit afară și a repetat din nou replica de două ori.*
+
+- **protagonistul principal** — pleonasm: protagonistul este personajul principal. Se elimină *principal*.
+- **a ieșit afară** — pleonasm: verbul arată direcția. Se elimină *afară*.
+- **a repetat din nou** — pleonasm: verbul arată reluarea. Se elimină *din nou*.
+- **de două ori** — nu este pleonasm: arată numărul repetărilor.
+- **Corect:** *Protagonistul a ieșit și a repetat replica de două ori.*
 
 #### `LES-S3-10` — Câmpul lexical
 
@@ -661,17 +1180,63 @@ Păstrează un nucleu de sens originar de la care se dezvoltă prin derivare sem
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Câmpul lexical cuprinde totalitatea cuvintelor care aparțin aceleiași sfere de semnificație și care denumesc aspecte, componente sau asocieri ale unei anumite realități noționale.
+- **Definiție:** Câmpul lexical este un grup de cuvinte înrudite ca sens, care denumesc elemente din același domeniu al realității.
+- **Exemplu:** *mamă, tată, frate, soră, unchi, mătușă, cumnat* formează câmpul lexical al rudeniei. Sensul lor comun este „persoană din familie”.
 
 ---
 
-### A. CÂMPUL LEXICAL VS. FAMILIA LEXICALĂ
+### A. CUM RECUNOȘTI UN CÂMP LEXICAL
 
-- **Familia lexicală:** Reunește cuvinte înrudite **genetic** (care au aceeași rădăcină etimologică, formate prin derivare, compunere, conversiune): *floare*, *floricică*, *înflorit*, *înflorire*, *florărie*, *florar*.
-- **Câmpul lexical:** Reunește cuvinte înrudite **tematic / semantic**, chiar dacă au rădăcini complet diferite:
-  - Câmpul lexical al *școlii:* *elev, profesor, bancă, catalog, manual, tablă, recreație, temă, notă, examen, sală de clasă*.
-  - Câmpul lexical al *vremii:* *ploaie, ninsoare, viscol, soare, nori, temperatură, ger, arșiță, vânt*.
-  - Câmpul lexical al *culorilor:* *roșu, albastru, galben, verde, purpuriu, azuriu, plumburiu*.
+1. **Sens comun:** toate cuvintele au o trăsătură de înțeles pe care o poți numi: „culoare”, „rudă”, „fenomen al vremii”.
+2. **Aceeași parte de vorbire**, de regulă: numai substantive, numai adjective sau numai verbe.
+3. **Forma nu contează:** cuvintele pot avea rădăcini complet diferite.
+
+---
+
+### B. EXEMPLE
+
+- **Școala** (substantive): *elev, profesor, clasă, catalog, manual, tablă, recreație, temă, notă, examen*.
+- **Vremea** (substantive): *ploaie, ninsoare, viscol, vânt, ger, arșiță, ceață, furtună*.
+- **Culorile** (adjective): *roșu, albastru, galben, verde, purpuriu, azuriu, plumburiu*.
+- **Mișcarea** (verbe): *a merge, a alerga, a păși, a fugi, a sări, a înainta*.
+- **Sentimentele** (substantive): *bucurie, tristețe, teamă, furie, mirare, dor*.
+
+---
+
+### C. CE AU ÎN COMUN ȘI PRIN CE SE DEOSEBESC
+
+Cuvintele din același câmp au o trăsătură comună, dar se deosebesc prin altele. Exemplu: mobilă pe care se stă.
+
+| Cuvânt | Pentru câte persoane | Spătar | Brațe |
+| --- | --- | --- | --- |
+| *taburet* | una | nu | nu |
+| *fotoliu* | una | da | da |
+| *canapea* | mai multe | da | de regulă |
+
+---
+
+### D. CONFUZII FRECVENTE
+
+1. **Câmp lexical sau familie lexicală?** Testul: caută **rădăcina**.
+   - *floare, floricică, florar, florărie, a înflori* → familie lexicală (aceeași rădăcină; pot fi părți de vorbire diferite)
+   - *lalea, trandafir, crin, garoafă, ghiocel* → câmp lexical al florilor (sens comun, rădăcini diferite)
+2. **Câmp lexical sau sinonime?** Testul: **înlocuiește** un cuvânt cu altul.
+   - *zăpadă* și *omăt* → sinonime: denumesc același lucru
+   - *zăpadă* și *ploaie* → nu sunt sinonime, dar fac parte din același câmp
+   - Sinonimele pot intra împreună într-un câmp: *drum, cale, șosea, potecă, stradă*.
+3. **Un cuvânt cu mai multe sensuri** poate intra în mai multe câmpuri lexicale. *Rădăcină* stă alături de:
+   - *tulpină, frunză, floare* (părțile plantei);
+   - *putere, fracție, ecuație* (matematică).
+
+---
+
+### E. EXERCIȚIU REZOLVAT
+
+*Găsește intrusul și numește câmpul lexical: stejar, fag, brad, pădurar, tei, salcie.*
+
+- **Sensul comun:** *stejar, fag, brad, tei, salcie* denumesc specii de arbori.
+- **Intrusul:** *pădurar* denumește o persoană, omul care păzește pădurea.
+- **Răspuns:** câmpul lexical al arborilor. *Pădurar* face parte din familia lexicală a cuvântului *pădure* și din câmpul lexical al meseriilor.
 
 #### `LES-S3-11` — Îmbinări libere de cuvinte. Locuțiuni
 
@@ -682,21 +1247,65 @@ Păstrează un nucleu de sens originar de la care se dezvoltă prin derivare sem
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Îmbinările libere de cuvinte sunt asocieri sintactice temporare, create ad-hoc în vorbire, în timp ce locuțiunile sunt grupuri stabile de cuvinte cu sens unitar, care funcționează ca o singură parte de vorbire.
+- **Definiție:** Îmbinarea liberă este o grupare de cuvinte făcută pe moment, în care fiecare cuvânt își păstrează sensul. Locuțiunea este un grup stabil de cuvinte, cu sens unitar, care se comportă ca o singură parte de vorbire.
+- **Exemplu:** *Ține **cartea** în mână.* (îmbinare liberă) / ***Ține minte** numărul.* (locuțiune: *reține*)
 
 ---
 
-### A. TRĂSĂTURILE LOCUȚIUNILOR
+### A. TESTE DE DEOSEBIRE
 
-1. **Sens unitar:** Grupul de cuvinte este echivalent cu un singur cuvânt (*a băga de seamă* = *a observa*).
-2. **Comportament sintactic unitar:** Se analizează ca o singură unitate sintactică (nu se analizează separat fiecare cuvânt din interiorul locuțiunii).
-3. **Prezența obligatorie a unei părți de vorbire de bază:**
-   - Locuțiuni verbale: *a-și bate joc* (= a batjocori), *a da ortul popii* (= a muri);
-   - Locuțiuni substantivale: *băgare de seamă* (= atenție), *ținere de minte* (= memorie);
-   - Locuțiuni adjectivale: *cu dare de mână* (= generos, bogat), *de treabă* (= cumsecade);
-   - Locuțiuni adverbiale: *din când în când* (= uneori), *fără doar și poate* (= sigur);
-   - Locuțiuni prepoziționale: *în fața*, *în spatele*, *în ciuda*, *din cauza*;
-   - Locuțiuni conjuncționale: *măcar că*, *pentru că*, *în timp ce*, *cu toate că*.
+1. **Înlocuirea:** locuțiunea are, de regulă, un echivalent dintr-un singur cuvânt: *a băga de seamă* = *a observa*.
+2. **Schimbarea unui termen:** în îmbinarea liberă poți pune alt cuvânt: *ține cartea / caietul / mingea*. În locuțiune nu poți: *ține minte*, dar nu „ține creier”.
+3. **Adăugarea unui determinant:** *ține cartea **nouă***, dar *minte*, din *ține minte*, nu primește, de regulă, un atribut.
+4. **Ordinea:** cele mai multe locuțiuni au ordine fixă: *din când în când*, *fără doar și poate*.
+
+Locuțiunile verbale permit totuși mici intercalări: *Ține **bine** minte.* / *Și-a adus **imediat** aminte.*
+
+---
+
+### B. TIPURI DE LOCUȚIUNI
+
+Tipul este dat de partea de vorbire cu care este echivalentă locuțiunea.
+
+| Tip | Exemple |
+| --- | --- |
+| verbală | *a-și aduce aminte* (= a-și aminti), *a băga de seamă* (= a observa), *a-și bate joc* (= a batjocori) |
+| substantivală | *ținere de minte* (= memorie), *părere de rău* (= regret), *băgare de seamă* (= atenție) |
+| adjectivală | *de treabă* (= cumsecade), *cu scaun la cap* (= chibzuit), *cu dare de mână* (= bogat) |
+| adverbială | *din când în când* (= uneori), *pe neașteptate* (= brusc), *fără doar și poate* (= sigur) |
+| prepozițională | *în fața*, *în spatele*, *în ciuda*, *din cauza*, *față de* |
+| conjuncțională | *pentru că*, *în timp ce*, *cu toate că*, *măcar că* |
+| pronominală, interjecțională | *Excelența Sa*; *vai de mine!* |
+
+- Locuțiunea se analizează **ca un întreg**. În *Și-a bătut joc de noi*, *joc* nu este complement direct: predicatul este *și-a bătut joc*.
+- Unele locuțiuni adverbiale pot fi predicat când sunt urmate de *că*: *Fără doar și poate / că va reuși./* Locuțiunea adverbială *într-adevăr* nu este predicativă: *Într-adevăr, a reușit.*
+
+---
+
+### C. LOCUȚIUNI ȘI EXPRESII
+
+- **Expresia** este tot un grup stabil, dar are un sens figurat, plastic: *a bate apa în piuă* (a vorbi mult și fără rost), *a-și lua inima în dinți* (a prinde curaj), *a da ortul popii* (a muri).
+- Granița dintre ele nu este mereu strictă.
+
+---
+
+### D. CONFUZII FRECVENTE
+
+1. *Este un om **de treabă**.* → locuțiune adjectivală (= cumsecade) / *S-a apucat **de treabă**.* → îmbinare liberă (*treabă* = muncă)
+2. ***În fața** casei e un nuc.* → locuțiune prepozițională (= înaintea) / ***Pe fața** ta sunt lacrimi.* → prepoziție + substantiv (*fața* = chipul)
+3. *Stă **în spate**.* → locuțiune adverbială / *Stă **în spatele** casei.* → locuțiune prepozițională (cere genitivul)
+4. *în momentul când*, *în locul unde* → nu sunt locuțiuni: *momentul* și *locul* își păstrează sensul și sunt determinate de o propoziție.
+
+---
+
+### E. EXERCIȚIU REZOLVAT
+
+*Din când în când, omul acela de treabă își aducea aminte de casa bunicilor.*
+
+- **din când în când** — locuțiune adverbială de timp (= uneori)
+- **de treabă** — locuțiune adjectivală (= cumsecade), determină *omul*
+- **își aducea aminte** — locuțiune verbală (= își amintea), predicat verbal
+- **casa bunicilor** — îmbinare liberă: se poate spune și *casa vecinilor*, *grădina bunicilor*
 
 ### `SES-S4` — S4 — Mijloace de îmbogățire a vocabularului
 
@@ -715,35 +1324,72 @@ Păstrează un nucleu de sens originar de la care se dezvoltă prin derivare sem
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Mijloacele interne de îmbogățire a vocabularului sunt procedeele prin care o limbă își creează cuvinte noi folosind propriul material lexical și morfologic: **derivarea**, **compunerea** și **conversiunea**.
+- **Definiție:** Mijloacele interne de îmbogățire a vocabularului sunt procedeele prin care limba formează cuvinte noi din cuvinte pe care le are deja: **derivarea**, **compunerea** și **conversiunea**.
 
 ---
 
 ### A. DERIVAREA
 
-Formarea cuvintelor noi prin atașarea de sufixe și/sau prefixe la o rădăcină sau la un cuvânt de bază:
-- **Cu prefixe:** *ne-om*, *re-scrie*, *stră-vechi*, *arhi-plin*, *des-face*.
-- **Cu sufixe:** *scrii-tor*, *băieț-el*, *tiner-esc*, *prieten-ește*.
-- **Parasintetică (simultan prefix + sufix):** *în-frunz-i*, *des-zăpez-i*, *îm-bogăț-i*.
+Se formează un cuvânt nou cu ajutorul **sufixelor** (după rădăcină) și al **prefixelor** (înaintea ei).
+- **Rădăcina** este partea comună tuturor cuvintelor din aceeași familie: *verz-ui*, *verd-eață*, *în-verz-i*.
+- **Cuvântul de bază** este cuvântul de la care se formează direct altul: *pădure* → *pădurar*.
+
+1. **Cu sufixe:** *scriitor*, *băiețel*, *tineresc*, *prietenește*.
+2. **Cu prefixe:** *neom*, *a reciti*, *străvechi*, *a desface*, *arhiplin*.
+3. **Parasintetică** (prefix și sufix adăugate simultan): *frunză* → *a înfrunzi*; *bătrân* → *a îmbătrâni*; *pădure* → *a împăduri*.
+4. **Regresivă** (cuvântul se scurtează): *a blestema* → *blestem*; *a câștiga* → *câștig*; *a păzi* → *pază*; *mandarină* → *mandarin*.
 
 ---
 
 ### B. COMPUNEREA
 
-Unirea a două sau mai multe cuvinte independente pentru a crea o nouă unitate lexicală:
-- **Prin sudare:** *bunăvoință*, *untdelemn*, *altceva*, *doisprezece*.
-- **Prin alăturare:** *câine-lup*, *floarea-soarelui*, *prim-ministru*, *Baia Mare*.
-- **Prin abreviere:** *C.F.R.*, *UNESCO*, *TAROM*, *Plafar*.
-- **Compunere savantă:** *biologie*, *televiziune*, *geografie*.
+Se unesc două sau mai multe cuvinte, care formează unul nou.
+1. **Prin contopire (sudare):** *bunăvoință*, *untdelemn*, *altceva*, *doisprezece*.
+2. **Prin alăturare:** cu cratimă (*câine-lup*, *floarea-soarelui*, *prim-ministru*) sau fără (*Baia Mare*).
+3. **Prin abreviere:** *CFR*, *ONU*, *TAROM*.
+4. **Cu elemente savante** (*tele-*, *bio-*, *-logie*): *biologie*, *televiziune*. Multe asemenea cuvinte au fost preluate gata formate din alte limbi.
 
 ---
 
 ### C. CONVERSIUNEA
 
-Schimbarea clasei morfologice fără modificarea formei de bază a cuvântului:
-- Substantivizare: *Frumosul* din viață; *un rănit*; *cititul*; *binele*.
-- Adjectivizare: carte *citită*; mână *tremurândă*; haine *gata*.
-- Adverbializare: vorbește *frumos*; pleacă *dimineața*; frumoasă *foc*.
+Cuvântul trece la altă parte de vorbire, fără prefixe sau sufixe.
+1. **Devine substantiv:** ***Frumosul** ne încântă.* / ***Rănitul** a fost salvat.* / ***Binele** făcut nu se uită.*
+2. **Devine adjectiv:** *carte **citită***, *mână **tremurândă***, *haine **gata***.
+3. **Devine adverb:** *Vorbește **frumos**.* / ***Dimineața** aleargă în parc.* / *frumoasă **foc***.
+
+---
+
+### D. PAȘII ANALIZEI
+
+1. Găsește cuvântul din care provine **direct** cuvântul analizat.
+2. Compară-le: ce s-a adăugat sau ce s-a pierdut?
+3. Numește procedeul:
+   - s-a adăugat un sufix sau un prefix → derivare; s-a pierdut finalul → derivare regresivă;
+   - s-au unit două cuvinte → compunere;
+   - forma a rămas, dar s-a schimbat partea de vorbire → conversiune.
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Prefix adevărat sau fals?** Înlătură prefixul presupus: trebuie să rămână un cuvânt românesc cu sens apropiat.
+   - *a reciti* → *a citi* (derivat) / *a repeta* → „a peta” nu există (împrumut)
+   - *a se răzgândi* → *a gândi* (derivat) / *război* → *boi* nu are legătură de sens (nu este derivat)
+2. **Sufix adevărat sau fals?** *băiețel* vine de la *băiat*. *Inel* și *purcel* sunt moștenite din latină, nu formate în română.
+3. **Sufix sau desinență?** Sufixul formează un cuvânt nou: *pădure* → *pădurice*. Desinența schimbă doar forma aceluiași cuvânt: *pădure* → *păduri*.
+4. **Parasintetic sau derivat în etape?** *A împăduri* este parasintetic: nu există „a păduri”. *Nedreptate* s-a format în etape: *drept* → *dreptate* → *nedreptate*.
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+*Cum s-a format cuvântul „reîmpădurire”?*
+
+- **pădure** — cuvântul de bază
+- **a împăduri** — derivat parasintetic: *îm-* + *pădur-* + *-i*
+- **a reîmpăduri** — derivat cu prefixul *re-* („din nou”)
+- **reîmpădurire** — derivat cu sufixul *-re*; substantiv care denumește acțiunea
 
 #### `LES-S4-02` — Mijloace EXTERNE de îmbogățire a vocabularului: Împrumuturi Lexicale
 
@@ -754,29 +1400,75 @@ Schimbarea clasei morfologice fără modificarea formei de bază a cuvântului:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Mijloacele externe de îmbogățire a vocabularului reprezintă modalitățile prin care o limbă preia cuvinte și structuri din alte limbi prin **împrumuturi lexicale** și **calcuri lingvistice**.
+- **Definiție:** Mijloacele externe de îmbogățire a vocabularului sunt **împrumuturile lexicale** (cuvinte preluate din alte limbi) și **calcurile lingvistice** (cuvinte și sensuri create în română după un model străin).
 
 ---
 
-### A. STRATURILE ISTORICE DE ÎMPRUMUTURI
+### A. ÎMPRUMUTURI VECHI
 
-1. **Împrumuturi slave:** *duh*, *cinstit*, *slugă*, *dragoste*, *ceas*, *izvor*, *prieten*.
-2. **Împrumuturi maghiare:** *gând*, *chip*, *oraș*, *gazdă*, *fel*, *marfă*, *neam*.
-3. **Împrumuturi turcești:** *cafea*, *ciorbă*, *dușman*, *ciorap*, *cutie*, *tavan*.
-4. **Împrumuturi grecești:** *icoană*, *folos*, *condiție*, *patimă*, *drum*, *pedepsi*.
-5. **Împrumuturi neologice (din sec. XIX până în prezent):**
-   - Din franceză: *afacere*, *bulevard*, *parfum*, *restaurant*, *spectacol*;
-   - Din latină savantă: *fraternitate*, *inteligență*, *literatură*, *republică*;
-   - Din germană: *creion*, *ghiozdan*, *șurub*, *maistru*, *halbă*;
-   - Din engleză (anglicisme moderne): *management*, *marketing*, *site*, *computer*, *trend*.
+Au intrat în limbă mai ales pe cale orală, prin contactul dintre vorbitori. Astăzi nu mai par străine.
+
+| Origine | Exemple |
+| --- | --- |
+| slavă | *duh*, *slugă*, *dragoste*, *ceas*, *izvor*, *prieten*, *plug* |
+| maghiară | *gând*, *chip*, *oraș*, *gazdă*, *marfă*, *neam*, *hotar* |
+| turcă | *ciorbă*, *dușman*, *ciorap*, *tavan*, *ghiozdan*, *musafir* |
+| greacă | *folos*, *patimă*, *a pedepsi*, *ieftin*, *proaspăt*, *buzunar* |
 
 ---
 
-### B. CALCURILE LINGVISTICE
+### B. ÎMPRUMUTURI NOI (NEOLOGISME)
 
-Traducerea termen cu termen sau împrumutul sensului unei structuri străine:
-- **Calc lexical de structură:** *întreprindere* (după fr. *entreprise*), *bunăstare* (după germ. *Wohlstand*).
-- **Calc semantic:** Îmbogățirea cuvântului românesc *cerc* cu sensul de asociație / grup intelectual (după fr. *cercle*).
+Au intrat în limbă mai ales din secolul al XIX-lea încoace, de regulă prin scris, școală, știință și presă.
+- **Din franceză:** *creion*, *condiție*, *bulevard*, *parfum*, *restaurant*, *fotoliu*.
+- **Din franceză și latina cultă:** *literatură*, *spectacol*, *fraternitate*.
+- **Din germană:** *șurub*, *maistru*, *halbă*, *cartof*, *chelner*.
+- **Din engleză:** *management*, *marketing*, *site*, *computer*, *trend*.
+
+Unele s-au adaptat la scrierea românească: *lider*, *meci*, *fotbal*. Altele își păstrează forma străină: *site*, *show*, *weekend*.
+
+---
+
+### C. DUBLETE ETIMOLOGICE
+
+Uneori, același cuvânt latinesc a ajuns în română pe două căi: o dată **moștenit** din latina populară, a doua oară **împrumutat** ca neologism. De regulă, cele două forme au sensuri diferite.
+
+| Moștenit | Neologism | Cuvântul latinesc |
+| --- | --- | --- |
+| *des* | *dens* | *densus* |
+| *drept* | *direct* | *directus* |
+| *bătrân* | *veteran* | *veteranus* |
+| *rece* | *recent* | *recens* |
+
+---
+
+### D. CALCUL LINGVISTIC
+
+Se copiază modelul străin, dar cu material românesc.
+1. **Calc de structură** (se traduc părțile cuvântului): *bunăstare* (după germ. *Wohlstand*), *a întreprinde* (după fr. *entreprendre*), *zgârie-nori* (după fr. *gratte-ciel*).
+2. **Calc semantic** (un cuvânt existent primește un sens nou): *cerc*, cu sensul „grup de oameni cu preocupări comune” (după fr. *cercle*).
+3. **Calc frazeologic** (se traduce o expresie): *a face act de prezență* (după fr. *faire acte de présence*).
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Moștenit sau împrumutat?** *Apă*, *casă*, *frunte*, *soacră* sunt moștenite din latină. Nu sunt împrumuturi: au existat în limbă de la formarea ei.
+2. **Împrumut sau calc?** La împrumut se preia forma străină: *weekend*. La calc, cuvintele sunt românești: *zgârie-nori*.
+3. **Împrumut sau derivat?** *Floricică* s-a format în română, de la *floare*. *Inflorescență* a fost împrumutat din franceză.
+4. **Necesar sau de prisos?** *Software* numește o realitate nouă. *Meeting* poate fi înlocuit cu *ședință* sau *întâlnire*.
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+*Precizează cum au ajuns în limbă cuvintele: oraș, frunte, bulevard, bunăstare, computer.*
+
+- **oraș** — împrumut vechi, din maghiară
+- **frunte** — moștenit din latină, deci nu este împrumut
+- **bulevard** — neologism, din franceză
+- **bunăstare** — calc de structură, după un model german
+- **computer** — neologism, din engleză
 
 #### `LES-S4-03` — Familia Lexicală
 
@@ -787,31 +1479,73 @@ Traducerea termen cu termen sau împrumutul sensului unei structuri străine:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Familia lexicală (familia de cuvinte) reprezintă totalitatea cuvintelor formate de la aceeași rădăcină (sau de la același cuvânt de bază) prin procedee de derivare, compunere și conversiune.
+- **Definiție:** Familia lexicală (familia de cuvinte) cuprinde toate cuvintele formate de la aceeași rădăcină prin derivare, compunere și conversiune.
+- **Rădăcina** este partea comună, care poartă sensul de bază: ***verd**e*, ***verd**eață*, ***verz**ui*, *a în**verz**i*.
 
 ---
 
-### A. STRUCTURA FAMILIEI LEXICALE
+### A. CONDIȚIILE UNEI FAMILII LEXICALE
 
-1. **Rădăcina:** Punctul de plecare comun ireductibil.
-2. **Derivatele:** Cu sufixe, prefixe și parasintetice.
-3. **Compusele:** Care conțin termenul respectiv.
-4. **Cuvintele formate prin conversiune.**
+1. **Aceeași rădăcină**, chiar dacă unele sunete ale ei se schimbă.
+2. **Legătură de sens** cu cuvântul de bază.
+3. **Părțile de vorbire pot fi diferite:** *verde* (adjectiv), *verdeață* (substantiv), *a înverzi* (verb).
 
 ---
 
-### B. EXEMPLU DE FAMILIE LEXICALĂ (RĂDĂCINA *BUN*)
+### B. EXEMPLU: FAMILIA CUVÂNTULUI *BUN*
 
-- *bun* (adjectiv);
-- *bunătate* (substantiv derivat cu sufix);
-- *bunic*, *bunică*, *bunicel*, *bunicuță*;
-- *străbun*, *străbunic*, *străbunică* (derivate cu prefix);
-- *a îmbuna* (verb derivat parasintetic: *în- + bun + -a*);
-- *îmbunare*, *îmbunător*;
-- *a îmbunătăți* (verb format de la *bunătate*);
-- *îmbunătățire*, *îmbunătățit*;
-- *bunăvoință*, *binevoitor* (cuvinte compuse);
-- *bunul* (substantiv provenit prin conversiune din adjectiv).
+| Procedeu | Cuvinte |
+| --- | --- |
+| cu sufixe | *bunic*, *bunicuță*, *bunătate* (moștenit din latină, dar simțit în română ca *bun* + *-ătate*) |
+| cu prefixe | *străbun*, *străbunic* |
+| parasintetic | *a îmbuna* (de la *bun*), *a îmbunătăți* (de la *bunătate*) |
+| compunere | *bunăvoință*, *bunăstare*, *bun-simț* |
+| conversiune | *un bun* (substantiv: lucru de valoare) |
+
+Familia crește în etape: *bunătate* → *a îmbunătăți* → *îmbunătățire*.
+
+---
+
+### C. SCHIMBĂRI DE SUNETE ÎN RĂDĂCINĂ
+
+Alternanțele fonetice nu scot cuvântul din familie:
+- *o / oa*: *floare* – *floricică*, *florar*
+- *d / z*: *verde* – *verzui*, *a înverzi*
+- *a / ă* și *t / ț*: *frate* – *frățesc*, *a înfrăți*
+- *ia / ie* și *t / ț*: *băiat* – *băiețel*
+- *â / ă*: *mână* – *mănușă*
+
+---
+
+### D. CE NU INTRĂ ÎN FAMILIA LEXICALĂ
+
+1. **Formele aceluiași cuvânt:** *flori*, *florile*, *florilor* sunt forme ale lui *floare*, nu cuvinte noi.
+2. **Cuvintele care doar seamănă:** *omidă* și *omletă* nu au legătură cu *om*. Din familia lui *om* fac parte *omenesc*, *omenie*, *neom*.
+3. **Sinonimele:** *codru* are sens apropiat de *pădure*, dar altă rădăcină.
+4. **Împrumuturile cu origine înrudită:** *inflorescență* și *fraternitate* nu s-au format în română de la *floare* și *frate*, ci au fost împrumutate gata formate.
+
+---
+
+### E. FAMILIE LEXICALĂ SAU CÂMP LEXICAL?
+
+- **Familia lexicală** are aceeași rădăcină: *pădure, pădurar, pădurice, păduros, a împăduri*.
+- **Câmpul lexical** are un sens comun, dar rădăcini diferite: *pădure, crâng, codru, dumbravă*.
+- **Testul:** scrie cuvintele unul sub altul și subliniază partea comună. Dacă o găsești și sensul se leagă, ai o familie lexicală.
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+*Alege cuvintele din familia lexicală a lui „frate”: frățior, soră, frăție, fraților, a înfrăți, fraternitate, frățește, înfrățire.*
+
+- **Fac parte:**
+  - *frățior*, *frăție*, *frățește* — derivate cu sufixe;
+  - *a înfrăți* — derivat parasintetic: *în-* + *frăț-* + *-i*;
+  - *înfrățire* — derivat de la *a înfrăți*, cu sufixul *-re*.
+- **Nu fac parte:**
+  - *soră* — altă rădăcină; este în același câmp lexical, al rudeniei;
+  - *fraților* — formă a cuvântului *frate* (plural, genitiv-dativ sau vocativ);
+  - *fraternitate* — împrumut, nu cuvânt format în română.
 
 ## `CUR-03` — 3. MORFOLOGIE — PĂRȚI DE VORBIRE FLEXIBILE
 
@@ -834,21 +1568,76 @@ Traducerea termen cu termen sau împrumutul sensului unei structuri străine:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Verbul este partea de vorbire flexibilă care exprimă acțiuni, stări sau existența ființelor și a lucrurilor. Este centrul de organizare a comunicării la nivel de propoziție.
-- **Locuțiunea verbală:** Grupul stabil de cuvinte care conține obligatoriu un verb și este echivalent semantic cu un singur verb (*a băga de seamă* = *a observa*; *a lua la fugă* = *a fugi*; *a aduce aminte* = *a aminti*).
+- **Definiție:** Verbul este partea de vorbire flexibilă care exprimă o acțiune (*a citi*), o stare (*a dormi*) sau existența (*a fi*, *a exista*). Își schimbă forma după diateză, mod, timp, persoană și număr și este centrul de organizare al propoziției.
 
 ---
 
-### A. CLASIFICAREA VERBELOR
+### A. VERBE PREDICATIVE, COPULATIVE ȘI AUXILIARE
 
-1. **După capacitatea de a forma predicat:**
-   - **Predicative:** Pot forma singure predicat verbal la moduri personale (*El citește o carte*).
-   - **Nepredicative:** Nu pot forma singure predicat; se împart în:
-     - **Copulative:** Fac legătura dintre subiect și numele predicativ pentru a alcătui un predicat nominal (*a fi*, *a deveni* [întotdeauna copulativ], *a ajunge*, *a ieși*, *a se face*, *a părea*, *a însemna*, *a rămâne*).
-     - **Auxiliare:** Ajută la formarea timpurilor și modurilor compuse: *a fi* (*a fost citit*, *să fi știut*), *a avea* (*am citit*, *aș citi*), *a vrea* (*voi citi*, *o să citesc*).
-2. **După tranzitivitate:**
-   - **Tranzitive:** Pot primi un complement direct în Acuzativ fără prepoziție (*El scrie o scrisoare*).
-   - **Intranzitive:** Nu pot primi un complement direct (*El merge la școală*; *Copilul doarme*).
+1. **Predicative:** au înțeles de sine stătător și formează singure predicatul verbal, la un mod personal: *El **citește** o carte.*
+2. **Copulative:** leagă subiectul de numele predicativ și formează împreună cu acesta predicatul nominal: *Ana **este** elevă.* Cele mai folosite sunt *a fi*, *a deveni* (întotdeauna copulativ), *a ajunge*, *a ieși*, *a se face*, *a părea*, *a rămâne*, *a însemna*, *a se numi*.
+3. **Auxiliare:** ajută la formarea modurilor și a timpurilor compuse sau a pasivului: *a avea*, *a vrea*, *a fi*. Se analizează împreună cu verbul pe care îl însoțesc.
+
+Același verb poate avea valori diferite:
+
+| Verbul | Auxiliar | Copulativ | Predicativ |
+| --- | --- | --- | --- |
+| *a fi* | *Va **fi** plecat.* | *Ana **este** veselă.* | *Ana **este** acasă.* (se află) |
+| *a avea* | ***Am** citit.* | – | ***Am** un câine.* |
+| *a vrea* | ***Voi** citi.* | – | ***Vreau** o carte.* |
+| *a ajunge* | – | *A **ajuns** medic.* | *A **ajuns** acasă.* |
+| *a ieși* | – | *A **ieșit** campion.* | *A **ieșit** din casă.* |
+| *a rămâne* | – | *A **rămas** uimit.* | *A **rămas** acasă.* |
+
+---
+
+### B. ALTE CLASIFICĂRI
+
+1. **După complementul direct:**
+   - **Tranzitive:** pot primi un complement direct: *Scrie o scrisoare.* (*ce?*)
+   - **Intranzitive:** nu pot primi un complement direct: *Merge la școală.* / *Copilul doarme.*
+   - Unele verbe pot fi de ambele feluri: *Vorbește engleza.* (tranzitiv) / *Vorbește încet.* (intranzitiv)
+2. **După persoana care face acțiunea:**
+   - **Personale:** se pot raporta la o persoană sau la un lucru: *Eu plec.* / *Trenul pleacă.*
+   - **Impersonale:** nu au un asemenea subiect: *Plouă.* / *Trebuie / să plecăm./*
+   - Unele verbe pot fi de ambele feluri: *Banii ajung.* (personal) / *Ajunge / cât ai alergat!/* (impersonal)
+
+---
+
+### C. LOCUȚIUNEA VERBALĂ
+
+Este un grup stabil de cuvinte care conține un verb și are înțelesul unui singur verb:
+- *a băga de seamă* = a observa
+- *a lua parte* = a participa
+- *a-și aduce aminte* = a-și aminti
+- *a-și bate joc* = a batjocori
+- *a o lua la fugă* = a începe să fugă
+
+Verbul din locuțiune se conjugă: *țin minte*, *am ținut minte*, *ținând minte*. La un mod personal, toată locuțiunea este un singur predicat verbal: *Elevii **au luat parte** la concurs.*
+
+---
+
+### D. CONFUZII FRECVENTE
+
+1. **Copulativ sau predicativ?** După un verb copulativ aflăm ce este sau cum este subiectul.
+   - *A ieșit **primul** la concurs.* → copulativ (al câtelea este?)
+   - *A ieșit **în curte**.* → predicativ (*unde?*)
+2. **Auxiliar sau predicativ?** Auxiliarul formează un singur predicat cu verbul care urmează.
+   - ***Am** scris o temă.* → auxiliar (*am scris* = perfect compus)
+   - ***Am** de scris o temă.* → predicativ (*de scris* este supin)
+3. **Locuțiune sau îmbinare liberă?** Înlocuiește grupul cu un singur verb. Dacă merge, iar cuvintele nu se pot analiza separat, este locuțiune.
+   - *A luat parte la joc.* (= a participat) → locuțiune verbală
+   - *A luat o parte din tort.* (*ce a luat?* o parte) → verb și complement direct
+
+---
+
+### E. MODEL DE ANALIZĂ
+
+*Ploua, dar Ana devenise veselă, fiindcă își adusese aminte de vacanță.*
+
+- **ploua** — verb predicativ, impersonal, intranzitiv; predicat verbal
+- **devenise** — verb copulativ, personal; formează predicatul nominal cu *veselă*
+- **își adusese aminte** — locuțiune verbală (= își amintise); predicat verbal
 
 #### `LES-S5-02` — Conjugare. Persoană. Număr
 
@@ -859,23 +1648,74 @@ Traducerea termen cu termen sau împrumutul sensului unei structuri străine:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Conjugarea este paradigma de flexiune a verbului după persoană, număr, mod și timp.
-- **Cele 4 conjugări ale limbii române (stabilite după sufixul de infinitiv):**
-  - **Conjugarea I:** Verbe terminate în *-a* (*a cânta*, *a lucra*, *a visa*).
-  - **Conjugarea a II-a:** Verbe terminate în *-ea* cu *e* accentuat (*a vedea*, *a cădea*, *a putea*, *a tăcea*).
-  - **Conjugarea a III-a:** Verbe terminate în *-e* neaccentuat (*a merge*, *a bate*, *a spune*, *a cere*).
-  - **Conjugarea a IV-a:** Verbe terminate în *-i* sau *-î* (*a dormi*, *a citi*, *a coborî*, *a hotărî*).
+- **Definiție:** Conjugarea este grupa în care se încadrează un verb după terminația infinitivului. A conjuga un verb înseamnă a-i schimba forma după mod, timp, persoană și număr.
 
 ---
 
-### A. PERSOANA ȘI NUMĂRUL
+### A. CELE PATRU CONJUGĂRI
 
-- **Persoana:**
-  - Persoana I (vorbitorul): *eu merg*, *noi mergem*;
-  - Persoana a II-a (interlocutorul): *tu mergi*, *voi mergeți*;
-  - Persoana a III-a (obiectul comunicării): *el/ea merge*, *ei/ele merg*.
-- **Numărul:** Singular (o singură entitate) și Plural (două sau mai multe entități).
-- **Verbe unipersonale:** Se folosesc doar la persoana a III-a (*trebuie*, *se cuvine*, *plouă*, *ninge*).
+| Conjugarea | Infinitivul se termină în | Exemple |
+| --- | --- | --- |
+| I | *-a* | *a cânta*, *a lucra*, *a crea* |
+| a II-a | *-ea* | *a vedea*, *a cădea*, *a plăcea*, *a tăcea*, *a bea* |
+| a III-a | *-e* neaccentuat | *a merge*, *a bate*, *a spune*, *a rămâne* |
+| a IV-a | *-i* sau *-î* | *a dormi*, *a citi*, *a fi*, *a coborî*, *a hotărî* |
+
+**Cum aflăm conjugarea:** trecem verbul la infinitiv, cu *a* în față, și privim terminația: *tăceam* → *a tăcea* → conjugarea a II-a.
+
+**Atenție:** *a crea* și *a agrea* sunt de conjugarea I. Sunetul *e* ține de rădăcină, iar terminația este *-a*: *noi creăm*, ca *noi lucrăm*.
+
+---
+
+### B. CONJUGAREA A II-A SAU A III-A?
+
+Ascultă accentul la *noi* și *voi*, la prezent:
+- cade pe terminație (*tăcem*, *cădeți*) → conjugarea a II-a: *a tăcea*, *a cădea*
+- cade pe rădăcină (*batem*, *rămâneți*) → conjugarea a III-a: *a bate*, *a rămâne*
+
+Infinitivul apare și la viitor și la condițional, deci greșeala se repetă acolo:
+- Greșit: *a place*, *va place*, *ar apare*, *va dispare* / Corect: *a plăcea*, *va plăcea*, *ar apărea*, *va dispărea*
+- Greșit: *a ținea*, *va rămânea* / Corect: *a ține*, *va rămâne*
+
+---
+
+### C. PERSOANA ȘI NUMĂRUL
+
+- **Persoana I** arată vorbitorul, **persoana a II-a**, pe cel cu care vorbim, iar **persoana a III-a**, pe cel despre care vorbim.
+- **Numărul** este singular sau plural.
+
+| Persoana | *a cânta* | *a lucra* | *a vedea* | *a merge* | *a citi* |
+| --- | --- | --- | --- | --- | --- |
+| eu | cânt | lucrez | văd | merg | citesc |
+| tu | cânți | lucrezi | vezi | mergi | citești |
+| el / ea | cântă | lucrează | vede | merge | citește |
+| noi | cântăm | lucrăm | vedem | mergem | citim |
+| voi | cântați | lucrați | vedeți | mergeți | citiți |
+| ei / ele | cântă | lucrează | văd | merg | citesc |
+
+- Unele verbe primesc la prezent sufixul *-ez* (conjugarea I: *lucrez*) sau *-esc*, *-ăsc* (conjugarea a IV-a: *citesc*, *hotărăsc*).
+- Când două persoane au aceeași formă, decide subiectul: *eu merg* / *ei merg*; *el cântă* / *ei cântă*.
+- Verbele **unipersonale** se folosesc numai la persoana a III-a: *plouă*, *ninge*, *trebuie*, *se cuvine*.
+
+---
+
+### D. UN „I” SAU DOI „I”?
+
+- Cu un *i*: *tu mergi*, *tu vezi*, *tu lucrezi*.
+- Cu doi *i*: *tu scrii*, *tu știi*, *tu vii*, *tu ții*, *să fii*.
+- Cu doi *i* la *eu* și la *tu*: *mă apropii* / *te apropii*, *întârzii*, *sperii*.
+- La persoana a II-a nu se scriu trei *i*. Greșit: *să fiii* / Corect: *să fii*.
+- După *vei*, după *ai* din condițional și după *poți* stă infinitivul; *a fi* și *a ști* au un singur *i*. Greșit: *vei fii*, *vei știi* / Corect: *vei fi*, *vei ști*.
+- *Să **fii** atent!* (tu, prezent) / *Se poate să **fi** plecat.* (*fi* ajută la formarea perfectului)
+
+---
+
+### E. MODEL DE ANALIZĂ
+
+*Ei cred că vei apărea la timp.*
+
+- **cred** — verbul *a crede*, conjugarea a III-a (*-e* neaccentuat), persoana a III-a, plural; subiectul *ei* îl deosebește de *eu cred*
+- **vei apărea** — verbul *a apărea*, conjugarea a II-a (*-ea*), viitor, persoana a II-a, singular; după *vei* stă infinitivul, deci nu scriem *vei apare*
 
 #### `LES-S5-03` — Moduri și timpuri verbale
 
@@ -886,29 +1726,84 @@ Traducerea termen cu termen sau împrumutul sensului unei structuri străine:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Modul exprimă raportul pe care vorbitorul îl stabilește între acțiunea verbului și realitate (certitudine, posibilitate, dorință, ordin), iar timpul indică momentul desfășurării acțiunii în raport cu momentul vorbirii.
+- **Definiție:** Modul arată cum privește vorbitorul acțiunea: sigură, posibilă, dorită, poruncită. Timpul arată momentul acțiunii față de momentul vorbirii: prezent, trecut sau viitor.
 
 ---
 
-### A. MODURILE PREDICATIVE (PERSONALE)
+### A. MODURILE PERSONALE (PREDICATIVE)
 
-1. **Modul Indicativ:** Exprimă o acțiune sigură, reală:
-   - **Prezent:** *învăț*;
-   - **Imperfect** (acțiune trecută neterminată): *învățam*;
-   - **Perfect compus** (acțiune trecută încheiată): *am învățat*;
-   - **Perfect simplu** (trecut recent/regional): *învățai*;
-   - **Mai-mult-ca-perfect** (acțiune trecută anterioară altei acțiuni trecute): *învățasem*;
-   - **Viitor standard:** *voi învăța*;
-   - **Viitor anterior:** *voi fi învățat*;
-   - **Viitor popular/colocvial:** *am să învăț*, *o să învăț*.
-2. **Modul Conjunctiv:** Exprimă o acțiune posibilă, realizabilă (marcat de conjuncția *să*):
-   - Prezent: *să învăț*;
-   - Perfect: *să fi învățat*.
-3. **Modul Condițional-Optativ:** Exprimă o acțiune dorită sau condiționată:
-   - Prezent: *aș învăța*;
-   - Perfect: *aș fi învățat*.
-4. **Modul Imperativ:** Exprimă o poruncă, un îndemn, un ordin sau o rugăminte:
-   - Are forme doar pentru persoana a II-a: *Învață!* (afirmativ sg.), *Nu învăța!* (negativ sg.), *Învățați!* (pl.).
+Au forme după persoană și pot fi predicat.
+- **Indicativul:** acțiune sigură, reală: *Învăț zilnic.*
+- **Conjunctivul:** acțiune posibilă, realizabilă; semnul lui este *să*: *Vreau **să învăț**.* Poate exprima și un îndemn: ***Să mergem!***
+- **Condiționalul-optativ:** acțiune dorită sau condiționată: ***Aș învăța**, dacă aș avea timp.*
+- **Imperativul:** poruncă, îndemn, rugăminte; are forme numai pentru persoana a II-a: ***Învață!***
+
+| Modul și timpul | Forma | Ce arată |
+| --- | --- | --- |
+| Indicativ prezent | *învăț* | acțiune din prezent sau repetată |
+| Imperfect | *învățam* | acțiune trecută, neterminată |
+| Perfect simplu | *învățai* | acțiune trecută, încheiată de curând; apare mai ales în povestiri și în unele regiuni |
+| Perfect compus | *am învățat* | acțiune trecută și încheiată |
+| Mai-mult-ca-perfect | *învățasem* | acțiune încheiată înaintea altei acțiuni trecute |
+| Viitor | *voi învăța*; popular: *o să învăț*, *am să învăț* | acțiune care va urma |
+| Viitor anterior | *voi fi învățat* | acțiune viitoare, încheiată înaintea altei acțiuni viitoare |
+| Conjunctiv prezent / perfect | *să învăț* / *să fi învățat* | acțiune posibilă |
+| Condițional prezent / perfect | *aș învăța* / *aș fi învățat* | acțiune dorită sau condiționată |
+
+---
+
+### B. MODURILE NEPERSONALE (NEPREDICATIVE)
+
+Nu au forme după persoană și nu pot fi singure predicat.
+
+| Modul | Forma | Exemplu |
+| --- | --- | --- |
+| Infinitiv | *a învăța*; perfect: *a fi învățat* | *Dorința **de a învăța** e mare.* |
+| Gerunziu | *învățând* | ***Învățând**, a reușit.* |
+| Participiu | *învățat* | *lecția **învățată*** |
+| Supin | prepoziție + *învățat* | *Am **de învățat**.* |
+
+---
+
+### C. FORME CARE CER ATENȚIE
+
+**Imperativul singular negativ** se formează cu infinitivul fără *a*:
+
+| Verbul | Afirmativ (tu) | Negativ (tu) | Plural (voi) |
+| --- | --- | --- | --- |
+| *a face* | *fă!* | *nu face!* | *faceți!* |
+| *a zice* | *zi!* | *nu zice!* | *ziceți!* |
+| *a duce* | *du!* | *nu duce!* | *duceți!* |
+| *a aduce* | *adu!* | *nu aduce!* | *aduceți!* |
+| *a veni* | *vino!* | *nu veni!* | *veniți!* |
+| *a fi* | *fii!* | *nu fi!* | *fiți!* |
+
+- Greșit: *Nu fă asta!*, *Nu zi nimic!*, *Nu te du!*, *Nu fii trist!*
+- Corect: *Nu face asta!*, *Nu zice nimic!*, *Nu te duce!*, *Nu fi trist!*
+
+**Mai-mult-ca-perfectul la plural** are *-ră-*: *noi citiserăm*, *voi citiserăți*, *ei citiseră*.
+
+---
+
+### D. CONFUZII FRECVENTE
+
+1. **Perfect sau pasiv?**
+   - *Să **fi ascultat** sfatul!* → conjunctiv perfect, activ (*fi* nu se schimbă)
+   - *Vrei să **fii ascultat** de colegi.* → conjunctiv prezent, pasiv (*să fiu*, *să fii*, *să fie*)
+2. **Perfect compus sau condițional prezent?** Privim verbul de după auxiliar: *am **citit*** (participiu → perfect compus) / *am **citi*** (infinitiv → condițional: *noi am citi*).
+3. **Participiu sau supin?** Supinul are prepoziție și nu se acordă: *cărți **citite*** (participiu) / *cărți **de citit*** (supin).
+
+---
+
+### E. MODEL DE ANALIZĂ
+
+*Ajungând la gară, am văzut că trenul plecase, așa că va trebui să așteptăm.*
+
+- **ajungând** — gerunziu, mod nepersonal
+- **am văzut** — indicativ, perfect compus, persoana I
+- **plecase** — indicativ, mai-mult-ca-perfect: plecarea a avut loc înainte de *am văzut*
+- **va trebui** — indicativ, viitor
+- **să așteptăm** — conjunctiv, prezent, persoana I, plural
 
 ### `SES-S6` — S6 — Verbul, partea a II-a
 
@@ -942,7 +1837,7 @@ Exprimă o acțiune în desfășurare, terminat în sufixul *-ind* sau *-ând* (
 
 #### 3. Participiul
 Exprimă o acțiune terminată și suferită de un obiect, terminat în *-t* sau *-s* (*citit*, *mers*, *scris*):
-- Valoare verbală în timpuri compuse: *am citit*, *fusesem chemat*.
+- Valoare verbală în timpuri compuse: *am citit*, *aș fi mers*.
 - Valoare adjectivală (prin conversiune, se acordă în gen, număr și caz): *carte citită*, *perete văruit* (atribut adjectival).
 
 #### 4. Supinul
@@ -958,28 +1853,79 @@ Format din prepoziție (*de*, *la*, *pentru*, *după*) + participiul verbului (*
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Posibilitățile combinatorii ale verbului reprezintă rețeaua de relații sintactice pe care verbul le poate contracta în propoziție, fie ca centru al grupului verbal (regent), fie ca termen subordonat.
+- **Definiție:** Posibilitățile combinatorii ale verbului sunt legăturile sintactice pe care el le poate avea în propoziție: ca termen regent, când alte cuvinte depind de el, sau ca termen subordonat, când el determină alt cuvânt.
 
 ---
 
-### A. VERBUL CA TERMEN REGENT (CENTRU DE GRUP)
+### A. VERBUL CA TERMEN REGENT
 
-În calitate de predicat, verbul își subordonează:
-1. **Subiectul:** În cazul Nominativ (*Elevul citește*).
-2. **Complementul direct:** Fără prepoziție sau cu prepoziția *pe* (*Citesc o carte*; *Îl văd pe colegul meu*).
-3. **Complementul indirect:** În cazul Dativ (*Îi ofer premiul colegului*) sau prepozițional (*Mă bazez pe tine*).
-4. **Complementul prepozițional:** Cerut obligatoriu de regimul prepozițional al verbului (*Se gândește la vacanță*).
-5. **Complementul de agent:** În construcții pasive (*Lucrarea este scrisă de către elev*).
-6. **Circumstanțialele:** De loc, de timp, de mod, de cauză, de scop (*Vine mâine acasă cu trenul*).
+| Partea de propoziție | Forma | Exemplu |
+| --- | --- | --- |
+| Subiect | nominativ | ***Elevul** citește.* |
+| Nume predicativ (la verbele copulative) | de regulă, nominativ | *Radu a devenit **medic**.* |
+| Complement direct | acuzativ, cu sau fără *pe* | *Citesc **o carte**.* / *Îl văd **pe Dan**.* |
+| Complement indirect | dativ, fără prepoziție | *Le mulțumesc **colegilor**.* |
+| Complement prepozițional | prepoziția cerută de verb | *Se gândește **la vacanță**.* |
+| Complement de agent | *de*, *de către* + acuzativ | *Tema este scrisă **de elev**.* |
+| Circumstanțiale | adverb, substantiv cu prepoziție etc. | ***Mâine** vine **acasă**.* |
+
+Verbul rămâne regent și la un mod nepersonal: *Citind **cartea**, a adormit.* (*cartea* = CD al gerunziului *citind*)
 
 ---
 
-### B. VERBUL CA TERMEN SUBORDONAT
+### B. CE CERE FIECARE VERB
 
-La moduri nepersonale, verbul poate determina:
-- Un substantiv (funcție de atribut verbal): *obiceiul de a citi*; *mașină de scris*;
-- Un adjectiv: *ușor de realizat*;
-- Un alt verb: *a învățat a înota*.
+Înțelesul verbului hotărăște ce determinări îi trebuie:
+- **niciun complement:** *Plouă.* / *Copilul doarme.*
+- **un complement direct** (*ce?*, *pe cine?*): *a construi o casă*, *a saluta un vecin*
+- **un complement indirect** (*cui?*): *a mulțumi cuiva*, *a aparține cuiva*
+- **un complement direct și unul indirect:** *Îi ofer **colegului** (CI) **premiul** (CD).*
+- **un complement prepozițional:** *a depinde de*, *a se baza pe*, *a renunța la*, *a consta în*
+- **un nume predicativ:** *a deveni*, *a fi* (copulativ)
+- **de regulă, un circumstanțial de loc:** *a locui undeva*
+
+Circumstanțialele se pot adăuga la multe verbe și, de cele mai multe ori, pot lipsi: *Copilul doarme (liniștit) (după-amiaza).*
+
+---
+
+### C. NORMA: PREPOZIȚIA POTRIVITĂ
+
+- Greșit: *S-a bazat în mărturii.* / Corect: *S-a bazat **pe** mărturii.*
+- Greșit: *A abuzat funcția.* / Corect: *A abuzat **de** funcție.*
+
+Când se schimbă prepoziția, se poate schimba sensul: *Ține **la** echipă.* (îi este dragă) / *Ține **cu** echipa.* (o susține)
+
+---
+
+### D. VERBUL CA TERMEN SUBORDONAT
+
+La un mod nepersonal, verbul poate determina:
+1. **un substantiv** (atribut verbal): *obiceiul **de a citi***; *mașină **de scris***
+2. **un adjectiv:** *un text greu **de citit***
+3. **alt verb:** *Poate **înota**.* (CD) / *A plecat **alergând**.* (CM) / *Se teme **de a vorbi** în public.* (CP)
+
+La un mod personal, verbul poate fi predicatul unei subordonate: *Știu / că **vine**./*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **CI sau CP?** *Îi vorbesc **mamei**.* (*cui?*, dativ → CI) / *Vorbesc **despre mama**.* (*despre cine?* → CP)
+2. **CD sau CP cu *pe*?** Numai CD se poate relua prin *îl*, *o*, *îi*, *le*: *Îl aștept **pe Dan**.* → CD / *Mă bazez **pe Dan**.* → CP
+3. **CP sau circumstanțial?** *Se gândește **la mare**.* (*la ce?* → CP) / *Pleacă **la mare**.* (*unde?*, se poate înlocui cu *acolo* → CL)
+4. **Regentul este verbul sau substantivul?** *Teama **de câini** i-a trecut.* → regent *teama*, deci atribut / *Se teme **de câini**.* → regent *se teme*, deci CP
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Ieri, Ana i-a povestit bunicii despre excursie.*
+
+Regentul este verbul **a povestit** (predicat verbal). De el depind:
+- **Ana** — subiect, în nominativ (*cine a povestit?*)
+- **i- ... bunicii** — CI, în dativ, dublat prin *i-* (*cui?*)
+- **despre excursie** — CP, în acuzativ (*despre ce?*)
+- **ieri** — CT (*când?*)
 
 ### `SES-S7` — S7 — Construcții sintactice
 
@@ -996,26 +1942,84 @@ La moduri nepersonale, verbul poate determina:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Diateza exprimă raportul dintre acțiunea verbului, subiectul gramatical și autorul real al acțiunii (agentul). În limba română distingem diateza activă, pasivă și reflexivă.
+- **Definiție:** Construcția activă și cea pasivă prezintă aceeași acțiune din două direcții. În construcția activă, de regulă, subiectul face acțiunea. În construcția pasivă, subiectul o suportă, iar autorul ei poate fi arătat prin complementul de agent. Descrierea tradițională vorbește despre diateza activă și diateza pasivă.
 
 ---
 
-### A. DIATEZA ACTIVĂ
+### A. CONSTRUCȚIA ACTIVĂ
 
-Subiectul gramatical este chiar autorul acțiunii pe care o săvârșește:
-- *Elevul a redactat compunerea.*
-- *Profesorul explică lecția.*
+De regulă, subiectul gramatical este autorul acțiunii:
+- *Elevul **a redactat** compunerea.*
+- *Soarele **răsare**.*
 
 ---
 
-### B. DIATEZA PASIVĂ
+### B. CONSTRUCȚIA PASIVĂ
 
-Subiectul gramatical nu săvârșește acțiunea, ci o suportă din partea unui autor numit **complement de agent**:
-- **Structura diatezei pasive:** verbul auxiliar *a fi* (conjugat la modul și timpul dorit) + **participiul acordat** al verbului de bază.
-  - *Compunerea a fost redactată de către elev.*
-  - *Lecția este explicată de profesor.*
-  - *Cărțile vor fi trimise de editură.*
-- **Complementul de agent:** Răspunde la întrebarea *de către cine?* și este introdus prin prepozițiile *de* sau *de către*.
+1. **Cu *a fi*:** auxiliarul *a fi* + participiul acordat cu subiectul în gen și număr: *Compunerea **a fost redactată** de elev.* / *Textele **au fost redactate** de elev.*
+2. **Cu *se* (reflexiv-pasivă):** *Aici **se construiește** o școală.* (= este construită)
+
+Grupul *a fi* + participiu este **un singur predicat verbal**. Timpul îl arată forma lui *a fi*:
+
+| Timpul sau modul | Activ | Pasiv |
+| --- | --- | --- |
+| prezent | *Ana scrie cartea.* | *Cartea **este scrisă** de Ana.* |
+| imperfect | *Ana scria cartea.* | *Cartea **era scrisă** de Ana.* |
+| perfect compus | *Ana a scris cartea.* | *Cartea **a fost scrisă** de Ana.* |
+| viitor | *Ana va scrie cartea.* | *Cartea **va fi scrisă** de Ana.* |
+| condițional prezent | *Ana ar scrie cartea.* | *Cartea **ar fi scrisă** de Ana.* |
+
+---
+
+### C. COMPLEMENTUL DE AGENT
+
+- Arată cine face acțiunea unui verb la pasiv: *Lecția este explicată **de profesor**.* (*de cine?*, *de către cine?*)
+- Este introdus prin *de* sau *de către* și stă în acuzativ.
+- Poate lipsi când autorul nu este cunoscut sau nu contează: *Drumul a fost reparat.*
+- Poate sta și pe lângă un participiu: *o carte scrisă **de un medic***.
+
+---
+
+### D. CUM TRECEM DE LA ACTIV LA PASIV
+
+*Profesorul explică lecția.*
+1. Complementul direct devine subiect: *lecția*.
+2. Punem *a fi* la modul și timpul verbului activ: *explică* (prezent) → *este*.
+3. Adăugăm participiul acordat cu noul subiect: *este explicată*.
+4. Subiectul activ devine complement de agent: *de profesor*.
+
+Rezultă: *Lecția este explicată de profesor.*
+
+**Numai verbele tranzitive** pot trece la pasivul cu *a fi*. Nu trec verbele intranzitive (*a merge*, *a dormi*) și nici unele verbe tranzitive, ca *a avea* sau *a durea*: *Am o carte.* / *Mă doare capul.*
+
+**Acordul la pasivul cu *se*:** Greșit: *S-a vândut toate biletele.* / Corect: *S-**au** vândut toate biletele.* (subiect: *biletele*)
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Pasiv sau predicat nominal?** Încearcă să adaugi un agent și să treci propoziția la activ.
+   - *Poarta este închisă de paznic în fiecare seară.* → *Paznicul închide poarta.* → pasiv, predicat verbal
+   - *Astăzi, magazinul este închis.* → arată cum este magazinul, nu o acțiune → predicat nominal
+2. **Pasiv sau timp compus activ?** Vezi dacă subiectul face acțiunea.
+   - *Până diseară, Ion **va fi terminat** tema.* → Ion o termină: activ, viitor anterior
+   - *Tema **va fi terminată** de Ion.* → tema suportă acțiunea: pasiv, viitor
+3. **Agent sau alt grup cu *de*?**
+   - *Zidul a fost ridicat **de meșteri**.* → meșterii l-au ridicat: complement de agent
+   - *Zidul a fost ridicat **de curând**.* → *când?*: circumstanțial de timp
+4. **Subiect sau complement direct?** În *Compunerea a fost redactată*, *compunerea* este subiect, deși suportă acțiunea: *Compunerile au fost redactate.*
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Premiile au fost înmânate câștigătorilor de către primar.*
+
+- **au fost înmânate** — predicat verbal, construcție pasivă, indicativ, perfect compus
+- **premiile** — subiect, substantiv neutru la plural; participiul se acordă cu el: *înmânate*
+- **câștigătorilor** — CI (*cui?*)
+- **de către primar** — complement de agent (*de către cine?*)
+- Forma activă: *Primarul le-a înmânat câștigătorilor premiile.*
 
 #### `LES-S7-02` — Construcții reflexive
 
@@ -1026,25 +2030,81 @@ Subiectul gramatical nu săvârșește acțiunea, ci o suportă din partea unui 
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Construcțiile reflexive sunt structuri verbale în care verbul este însoțit de un **pronume reflexiv** în cazul Acuzativ sau Dativ, cu aceeași persoană și același număr ca verbul.
+- **Definiție:** Construcțiile reflexive sunt cele în care verbul este însoțit de un **pronume reflexiv** în acuzativ sau în dativ. Pronumele are aceeași persoană și același număr ca verbul: *eu **mă** spăl*, *tu **te** speli*, *el **se** spală*.
 
 ---
 
-### A. REFLEXIVUL CU FUNCȚIE SINTACTICĂ (REFLEXIV OBIECTIV)
+### A. FORMELE PRONUMELUI REFLEXIV
 
-Pronumele reflexiv are autonomie sintactică și își asumă un rol propriu:
-1. **Complement direct (în Acuzativ):** *El se laudă pe sine.* / *Copilul se spală.*
-2. **Complement indirect (în Dativ):** *Își cumpără cărți.* / *Își acordă o șansă.*
-3. **Atribut pronominal în Dativ posesiv:** *Își spală mâinile.* (= mâinile sale).
+| Persoana | Acuzativ | Dativ |
+| --- | --- | --- |
+| eu | *mă* gândesc | *îmi* imaginez |
+| tu | *te* gândești | *îți* imaginezi |
+| el / ea | *se* gândește | *își* imaginează |
+| noi | *ne* gândim | *ne* imaginăm |
+| voi | *vă* gândiți | *vă* imaginați |
+| ei / ele | *se* gândesc | *își* imaginează |
+
+Forme proprii există numai la persoana a III-a: *se*, *își*, *(pe) sine*, *sie*, *sieși*. La persoanele I și a II-a se folosesc formele pronumelui personal.
 
 ---
 
-### B. REFLEXIVUL FĂRĂ FUNCȚIE SINTACTICĂ (PARTE A VERBULUI)
+### B. REFLEXIVUL CU FUNCȚIE SINTACTICĂ
 
-Pronumele reflexiv este doar o marcă gramaticală a diatezei reflexive sau a impersonalității:
-1. **Reflexiv dinamic / evenimențial:** *El se gândește*; *Ea se miră*; *Frunzele se scutură*.
-2. **Reflexiv pasiv (echivalent cu pasiva):** *Cărțile se vând repede.* (= Cărțile sunt vândute).
-3. **Reflexiv impersonal:** *Se știe adevărul.*; *Se zice că va ploua.*
+1. **Complement direct** (acuzativ): *Copilul **se** spală.* (pe sine)
+2. **Complement indirect** (dativ): ***Își** acordă o șansă.* (sieși)
+3. **Atribut pronominal** (dativ posesiv): ***Își** spală mâinile.* (= mâinile sale)
+
+Când acțiunea este **reciprocă**, pronumele are tot funcție: *Ana și Dan **se** salută.* (unul pe altul → CD) / *Ana și Dan **își** scriu.* (unul altuia → CI)
+
+---
+
+### C. REFLEXIVUL FĂRĂ FUNCȚIE SINTACTICĂ
+
+Pronumele face parte din verb sau este doar o marcă a construcției:
+1. **Verbe folosite numai cu reflexiv:** *a se mândri*, *a se sfii*, *a se căi*.
+2. **Verbe care își schimbă sensul:** *a se uita* (= a privi) / *a uita* (= a nu-și aminti); *a se duce* (= a merge) / *a duce* (= a transporta).
+3. **Verbe care arată o schimbare sau o stare:** *Frunzele **se** scutură.* / *Cerul **se** înseninează.*
+4. **Reflexivul pasiv:** *Cărțile **se** vând repede.* (= sunt vândute)
+5. **Reflexivul impersonal:** ***Se** știe / că vine./* / *Aici **se** doarme bine.*
+
+În descrierea tradițională, **diateza reflexivă** cuprinde verbele la care pronumele nu are funcție sintactică.
+
+---
+
+### D. NORMA
+
+- Pronumele urmează persoana verbului. Greșit: *Noi se ducem.* / Corect: *Noi **ne** ducem.*
+- La pasivul cu *se*, verbul se acordă cu subiectul. Greșit: *Se vinde cărți.* / Corect: *Se **vând** cărți.*
+- *S-a* se scrie cu cratimă în formele de perfect compus: *s-a spălat*, *s-a mai dus*. *Sa* este posesiv: *cartea sa*.
+- La imperativ plural: Greșit: *Duce-ți-vă!* / Corect: *Duceți-vă!*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Reflexiv sau personal?** Compară persoana pronumelui cu persoana verbului.
+   - *Eu **mă** văd în oglindă.* → aceeași persoană: reflexiv
+   - *El **mă** vede.* → persoane diferite: pronume personal
+2. **Cu funcție sau fără?** Adaugă *pe sine*, *unul pe altul* (CD) sau *sieși*, *unul altuia* (CI).
+   - *Se laudă.* → *Se laudă pe sine.* → CD
+   - *Se miră.* → nu se poate spune *se miră pe sine* → fără funcție
+3. **CI sau atribut?** Încearcă posesivul.
+   - ***Își** pierde cheile.* → *cheile sale* → atribut
+   - ***Își** cumpără cărți.* → *cui?* sieși → CI
+4. **Pasiv sau impersonal?** Caută subiectul.
+   - *Se aud pași.* → *pașii sunt auziți*, subiect *pași* → pasiv
+   - *Se circulă greu.* → nu are subiect → impersonal
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Ana s-a uitat în oglindă, și-a aranjat părul și s-a lăudat.*
+
+- **s-** (*s-a uitat*) — fără funcție: *a se uita* înseamnă „a privi”
+- **și-** (*și-a aranjat părul*) — atribut pronominal, dativ posesiv (= părul său)
+- **s-** (*s-a lăudat*) — CD, acuzativ (s-a lăudat pe sine)
 
 #### `LES-S7-03` — Construcții impersonale
 
@@ -1055,27 +2115,75 @@ Pronumele reflexiv este doar o marcă gramaticală a diatezei reflexive sau a im
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Construcțiile impersonale sunt enunțuri în care predicatul este exprimat printr-un termen impersonal (verb sau expresie fără subiect personal conștient), care impune adesea o **propoziție subiectivă** la nivel de frază.
+- **Definiție:** Construcțiile impersonale sunt cele al căror predicat nu se raportează la o persoană care face acțiunea. Verbul stă la persoana a III-a singular. Locul subiectului rămâne gol (*Plouă.*) sau este ocupat, cel mai des, de o **propoziție subiectivă** (*Trebuie / să plecăm./*).
 
 ---
 
-### A. TIPURI DE TERMENI REGENTI IMPERSONALI
+### A. CONSTRUCȚII FĂRĂ SUBIECT
 
-1. **Verbe impersonale prin natura lor:** *plouă*, *ninge*, *fulgeră*, *tună*, *trebuie*, *viscolește*.
-2. **Verbe personale devenite impersonale (la persoana a III-a):**
-   - *Se știe / că a reușit./*
-   - *Se cuvine / să fii respectuos./*
-   - *Se întâmplă / să greșești./*
-   - *Urmează / să plecăm./*
-3. **Expresii verbale impersonale (*a fi* + adverb / adjectiv neutru):**
-   - *E bine / să repeți./*
-   - *E sigur / că va veni./*
-   - *E ușor / să critici./*
-   - *E de dorit / să înveți./*
-4. **Adverbe și locuțiuni adverbiale predicative:**
-   - *Desigur / că te voi ajuta./*
-   - *Probabil / că a uitat./*
-   - *Fără doar și poate / că a meritat./*
+- **Fenomene ale naturii și momente ale zilei:** *Plouă.* / *Ninge.* / *Tună.* / *S-a înserat.*
+- **Unele verbe cu *se* impersonal:** *Aici se doarme bine.* / *Pe gheață se circulă greu.*
+
+**Testul:** la fenomenele naturii, întrebarea *cine?* sau *ce?* nu are sens (*cine plouă?*). La verbele cu *se* impersonal nu se poate adăuga un subiect: nu spunem *Ion se doarme bine*.
+
+---
+
+### B. CONSTRUCȚII CARE CER O SUBIECTIVĂ
+
+1. **Verbe:** *trebuie*, *urmează*, *rămâne*, *ajunge*, *merită*: *Trebuie / să înveți./*
+2. **Verbe cu *se*:** *se știe*, *se zice*, *se cuvine*, *se întâmplă*: *Se știe / că a reușit./*
+3. **Verbe cu pronume neaccentuat:** *îmi place*, *îmi convine*, *mă miră*: *Mă miră / că nu a sunat./*
+4. **Expresii cu *a fi*:** *e bine*, *e sigur*, *e ușor*, *e de dorit*, *e păcat*: *E bine / să repeți./*
+5. **Verbe la pasiv:** *este interzis*, *este dovedit*: *Este interzis / să fumezi./*
+6. **Adverbe și locuțiuni adverbiale predicative:** *desigur*, *firește*, *probabil*, *fără doar și poate*: *Probabil / că a uitat./*
+
+Subiectul poate fi și un verb la infinitiv sau la supin: *E ușor **a critica**.* / *E ușor **de criticat**.*
+
+---
+
+### C. ACELAȘI VERB, PERSONAL ȘI IMPERSONAL
+
+| Personal | Impersonal |
+| --- | --- |
+| *Trenul **urmează** ruta veche.* | ***Urmează** / să plecăm./* |
+| *Dan **rămâne** acasă.* | ***Rămâne** / să vedem./* |
+| *Banii **ajung**.* | ***Ajunge** / cât ai alergat!/* |
+| *Ana **pare** obosită.* | ***Pare** / că plouă./* |
+
+---
+
+### D. NORMA
+
+- *A trebui* nu are forme pentru *eu*, *tu*, *noi*, *voi*. Greșit: *eu trebuiam să plec* / Corect: *eu **trebuia** să plec*. La persoana a III-a plural sunt corecte ambele: *ei trebuia să plece* / *ei trebuiau să plece*.
+- Greșit: *Temele trebuiesc făcute.* / Corect: *Temele **trebuie** făcute.*
+- Subiectiva așezată după regentă nu se desparte prin virgulă: *E bine să repeți.*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Subiectivă sau completivă directă?** Vezi dacă regenta are deja subiect.
+   - ***Se știe** / că ai câștigat./* → nu are alt subiect; *ce se știe?* → SB
+   - ***Ana știe** / că ai câștigat./* → subiectul este *Ana*; *ce știe Ana?* → CD
+2. **Subiectivă sau predicativă?**
+   - *E sigur / că vine./* → *e sigur* este impersonal → SB
+   - *Părerea mea este / că vine./* → subiectul este *părerea* → PR
+3. **Adverb predicativ sau adverb izolat?** De regulă, adverbul este predicat când este urmat de *că* sau *să*.
+   - *Desigur / că te ajut./* → două predicate, două propoziții
+   - *Desigur, te ajut.* → un predicat, o propoziție
+4. **Impersonal sau subiect nedeterminat?**
+   - *Tună.* → nimeni nu face acțiunea: fără subiect
+   - *Bate la ușă.* → cineva bate, dar nu știm cine: subiect nedeterminat
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Se știe / că trebuie / să citim zilnic./*
+
+- **P1** *se știe* — propoziție principală; predicat verbal, reflexiv impersonal
+- **P2** *că trebuie* — SB (*ce se știe?*); predicat verbal, verb impersonal
+- **P3** *să citim zilnic* — SB pe lângă *trebuie* (*ce trebuie?*); predicat verbal personal, subiect inclus *noi*
 
 #### `LES-S7-04` — Construcții incidente
 
@@ -1086,28 +2194,75 @@ Pronumele reflexiv este doar o marcă gramaticală a diatezei reflexive sau a im
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Construcțiile incidente sunt cuvinte, grupuri de cuvinte sau propoziții intercalate într-un enunț pentru a aduce o precizare, un comentariu al vorbitorului, o sursă a informației sau o adresare directă, **fără a avea legătură sintactică directă** cu restul propoziției.
+- **Definiție:** Construcțiile incidente sunt cuvinte, grupuri de cuvinte sau propoziții intercalate într-un enunț, prin care vorbitorul comentează ce spune, arată sursa informației sau precizează cine vorbește. **Nu au legătură sintactică** cu restul enunțului.
 
 ---
 
-### A. TIPURI DE ELEMENTE INCIDENTE
+### A. TIPURI DE CONSTRUCȚII INCIDENTE
 
-1. **Cuvinte sau locuțiuni incidente:**
-   - *desigur*, *firește*, *bineînțeles*, *fără îndoială*, *la urma urmei*, *după părerea mea*, *din păcate*, *din fericire*.
-   - *Exemplu:* *Rezultatul, din fericire, a fost pozitiv.*
-2. **Propoziții incidente:**
-   - Propoziții care conțin verbe declarative (*zise el*, *răspunse mama*, *spuse profesorul*);
-   - Propoziții de opinie sau rezervă (*cred eu*, *mi se pare mie*, *după cum știi*).
-   - *Exemplu:* *Examenul, cred eu, nu va fi atât de dificil.*
+1. **Cuvinte și grupuri de cuvinte:**
+   - siguranță sau îndoială: *desigur*, *firește*, *bineînțeles*, *fără îndoială*;
+   - o reacție: *din păcate*, *din fericire*;
+   - un punct de vedere: *după părerea mea*, *la urma urmei*.
+   - *Rezultatul, **din fericire**, a fost pozitiv.*
+2. **Propoziții:**
+   - cu verbe de declarație, lângă vorbirea directă: *zise el*, *răspunse mama*, *întrebă profesorul*;
+   - de opinie sau de rezervă: *cred eu*, *mi se pare*, *după cum știi*.
+   - *Examenul, **cred eu**, nu va fi atât de dificil.*
 
 ---
 
-### B. PUNCTUAȚIA CONSTRUCȚIILOR INCIDENTE
+### B. ROLUL SINTACTIC
 
-Construcțiile incidente se izolează obligatoriu prin:
-- **Virgule:** *Adevărul, firește, va ieși la iveală.*
-- **Linii de pauză:** *Adevărul — firește — va ieși la iveală.*
-- **Paranteze rotunde:** *Adevărul (firește) va ieși la iveală.*
+- Cuvântul sau grupul incident **nu are funcție sintactică**: nu este nici atribut, nici complement, nici circumstanțial.
+- Propoziția incidentă nu depinde de propoziția în care este intercalată și nu este regenta ei. În analiza frazei se numerotează separat și se notează „incidentă”.
+- În interiorul ei, cuvintele au funcții obișnuite: în *cred eu*, *cred* este predicat, iar *eu* este subiect.
+
+**Testul:** scoate construcția. Enunțul rămâne corect și complet; se pierde numai comentariul: *Examenul nu va fi atât de dificil.*
+
+---
+
+### C. PUNCTUAȚIA
+
+1. **Virgule**, cel mai des: *Adevărul, firește, va ieși la iveală.*
+2. **Linii de pauză**, pentru o izolare mai puternică: *Adevărul — firește — va ieși la iveală.*
+3. **Paranteze**, pentru un comentariu secundar: *Adevărul (firește) va ieși la iveală.*
+
+- În mijlocul enunțului, semnul se pune **de ambele părți**. Greșit: *Examenul, cred eu nu va fi greu.* / Corect: *Examenul, cred eu, nu va fi greu.*
+- La început sau la sfârșit ajunge o singură virgulă: *Din păcate, a plouat.* / *A plouat, din păcate.*
+- În dialog: *— Plec, zise el, dar mă întorc repede.* După *?* și *!* nu se mai pune virgulă, iar verbul se scrie cu literă mică: *— Vii? întrebă Dan.*
+- Uzul variază la unele cuvinte scurte. *Poate* și *probabil* apar adesea neizolate: *Probabil vine mâine.*
+
+---
+
+### D. CONFUZII FRECVENTE
+
+1. **Incidentă sau regentă?** Regenta are o subordonată legată de ea, de obicei prin *că* sau *să*.
+   - ***Cred** / că va ploua./* → *cred* este regentă (*ce cred?*)
+   - *Va ploua,/ **cred**,/ spre seară./* → *cred* este incidentă
+   - ***Desigur** / că vin./* → *desigur* este regentă, adverb predicativ
+   - ***Desigur**, vin.* → *desigur* este incident; enunțul are o singură propoziție
+2. **Incidentă sau principală care anunță vorbirea directă?**
+   - ***El zise:** „Plec.”* → principală, urmată de două puncte
+   - *„Plec”, **zise el**.* → incidentă
+3. **Incidentă sau apoziție?** Apoziția numește aceeași ființă sau același lucru ca regentul și are funcție sintactică.
+   - *Ana, **sora mea**, a venit.* → apoziție (*Ana, adică sora mea*)
+   - *Ana, **din fericire**, a venit.* → construcție incidentă
+4. **Incidentă sau vocativ?** Amândouă se izolează și nu au funcție sintactică, dar vocativul numește persoana căreia i te adresezi.
+   - ***Maria**, vino!* → vocativ
+   - *Maria, **știi bine**, nu minte.* → propoziție incidentă
+
+---
+
+### E. MODEL DE ANALIZĂ
+
+*Colegii mei,(1)/ mi se pare,(2)/ au câștigat concursul,(1)/ din fericire./*
+
+- **P1** *Colegii mei au câștigat concursul*: principală.
+- **P2** *mi se pare*: propoziție incidentă, izolată prin virgule; nu depinde de P1.
+- ***din fericire***: grup incident, fără funcție sintactică; nu are predicat, deci nu este propoziție.
+- În P1: *colegii* = subiect; *mei* = atribut adjectival; *au câștigat* = predicat verbal; *concursul* = complement direct.
+- **Proba:** *Colegii mei au câștigat concursul.* Enunțul rămâne complet.
 
 ### `SES-S8` — S8 — Substantivul
 
@@ -1124,19 +2279,87 @@ Construcțiile incidente se izolează obligatoriu prin:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Substantivul este partea de vorbire flexibilă care denumește ființe, lucruri, fenomene ale naturii, stări sufletești, acțiuni, însușiri și noțiuni abstracte.
-- **Locuțiunea substantivală:** Grupul de cuvinte cu sens unitar echivalent cu un substantiv (*aducere-aminte* = *amintire*; *băgare de seamă* = *atenție*; *părere de rău* = *regret*).
+- **Definiție:** Substantivul este partea de vorbire flexibilă care denumește ființe (*copil*), lucruri (*carte*), fenomene ale naturii (*ploaie*), stări sufletești (*bucurie*), acțiuni (*plecare*), însușiri și noțiuni abstracte (*curaj*, *libertate*).
+- **Locuțiunea substantivală:** Grupul de cuvinte cu sens unitar, echivalent cu un substantiv: *părere de rău* = *regret*.
 
 ---
 
-### A. TIPURI DE SUBSTANTIVE
+### A. DUPĂ ÎNȚELES
 
-1. **După conținutul semantic:**
-   - **Comune:** Denumesc obiecte dintr-o clasă nediferențiată (*carte*, *oraș*, *copil*, *floare*).
-   - **Proprii:** Denumesc individualizat o anumită ființă, un loc geografic, o instituție, o planetă sau o sărbătoare și se scriu cu majusculă (*Mihai*, *București*, *Dunărea*, *Crăciun*, *Marte*).
-2. **După structură:**
-   - **Simple:** formate dintr-o singură rădăcină (*om*, *masă*, *copac*).
-   - **Compuse:** formate din două sau mai multe cuvinte (*floarea-soarelui*, *bunăvoință*, *locotenent-colonel*, *Baia Mare*).
+1. **Comune:** denumesc obiecte de același fel și se scriu cu literă mică: *carte*, *oraș*, *copil*.
+2. **Proprii:** individualizează o ființă, un loc, o sărbătoare, un astru și se scriu cu majusculă: *Mihai*, *București*, *Dunărea*, *Crăciun*, *Marte*.
+3. **Colective** (de regulă comune): la singular, denumesc o mulțime de elemente de același fel: *stol*, *turmă*, *echipă*, *frunziș*.
+
+**Atenție:** Numele de popoare, de limbi, de zile și de luni sunt substantive comune: *român*, *engleză*, *marți*, *ianuarie*.
+
+---
+
+### B. DUPĂ ALCĂTUIRE ȘI FORMARE
+
+1. **Simple:** *om*, *masă*, *copac*.
+2. **Compuse:**
+   - sudate: *bunăvoință*, *untdelemn*
+   - cu cratimă: *floarea-soarelui*, *câine-lup*
+   - din cuvinte scrise separat: *Baia Mare*, *Marea Neagră*
+   - din abrevieri: *CFR*, *ONU*
+3. **Derivate**, cu sufixe sau prefixe: *muncitor*, *bunătate*, *frunziș*, *neatenție*.
+4. **Provenite prin conversiune** din altă parte de vorbire, de obicei prin articulare:
+   - din adjectiv: *Frumosul ne încântă.*
+   - din verb la supin: *Cititul mă liniștește.*
+   - din adverb: *Binele învinge.*
+   - din pronume: *S-au certat pentru un nimic.*
+
+---
+
+### C. CUM SE SCHIMBĂ SUBSTANTIVELE COMPUSE
+
+| Ce se schimbă | Singular | Plural |
+|---|---|---|
+| ambii termeni | *redactor-șef*, *mamă-soacră*, *locotenent-colonel* | *redactori-șefi*, *mame-soacre*, *locotenenți-colonei* |
+| numai primul | *floare-de-colț*, *bloc-turn* | *flori-de-colț*, *blocuri-turn* |
+| numai ultimul | *prim-ministru*, *nou-născut* | *prim-miniștri*, *nou-născuți* |
+| niciunul | *un zgârie-nori* | *doi zgârie-nori* |
+
+La genitiv-dativ, articulat: *mamei-soacre*, *florii-soarelui*, *bunăvoinței*.
+
+- Greșit: *mamei-soacră*, *redactor-șefi* / Corect: *mamei-soacre*, *redactori-șefi*
+
+---
+
+### D. LOCUȚIUNEA SUBSTANTIVALĂ
+
+Multe locuțiuni substantivale provin din locuțiuni verbale:
+- *a-și aduce aminte* → *aducere-aminte* (= amintire)
+- *a lua aminte* → *luare-aminte* (= atenție)
+- *a băga de seamă* → *băgare de seamă* (= atenție)
+- *a-i părea rău* → *părere de rău* (= regret)
+
+Locuțiunea se analizează ca un singur cuvânt și are o singură funcție sintactică: ***Părerea de rău** era sinceră.* → subiect (= *regretul*)
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Locuțiune substantivală sau substantiv compus?**
+   - *băgare de seamă* → locuțiune: are la bază o locuțiune verbală și se înlocuiește cu *atenție*
+   - *floarea-soarelui* → substantiv compus: este numele unei plante
+2. **Locuțiune substantivală sau verbală?**
+   - *Are multe **aduceri-aminte**.* → substantivală (= amintiri)
+   - *Și-**a adus aminte** de noi.* → verbală (= și-a amintit); se conjugă
+3. **Substantiv sau adjectiv?**
+   - ***Leneșul** mai mult aleargă.* → substantiv (articulat, subiect)
+   - *Elevul **leneș** a pierdut concursul.* → adjectiv (*ce fel de elev?*)
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Băgarea de seamă a lui Andrei a salvat floarea-soarelui din grădină.*
+
+- **băgarea de seamă** — locuțiune substantivală, feminin, singular, nominativ; subiect
+- **(a lui) Andrei** — substantiv propriu, simplu, masculin, singular, genitiv; atribut substantival genitival
+- **floarea-soarelui** — substantiv comun, compus, feminin, singular, acuzativ; complement direct
+- **din grădină** — substantiv comun, simplu, feminin, singular, acuzativ cu prepoziția *din*; atribut substantival prepozițional
 
 #### `LES-S8-02` — Gen, număr, caz. Substantive colective. Substantive defective. Punctuația vocativului
 
@@ -1147,27 +2370,86 @@ Construcțiile incidente se izolează obligatoriu prin:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Substantivul are categoriile gramaticale de gen, număr și caz.
-- **Categoriile de gen:** Masculin (*un băiat - doi băieți*), Feminin (*o fată - două fete*), Neutru (*un scaun - două scaune*).
+- **Definiție:** Substantivul are trei categorii gramaticale: **genul**, **numărul** și **cazul**. Genul este fix; numărul și cazul se schimbă după context.
 
 ---
 
-### A. SUBSTANTIVE COLECTIVE ȘI DEFECTIVE
+### A. GENUL
 
-1. **Substantive colective:** Au formă de singular, dar desemnează o colectivitate / grup de obiecte sau ființe identice (*tineret*, *studențime*, *armată*, *stol*, *turmă*, *făget*, *pietriș*).
-2. **Substantive defective de număr:**
-   - **Singularia tantum (doar formă de singular):** *curaj*, *aur*, *miere*, *lapte*, *fotbal*, *lene*, *oxigen*.
-   - **Pluralia tantum (doar formă de plural):** *icre*, *ochelari*, *foarfeci*, *aplauze*, *moaște*, *tăiței*, *Ieși*.
+| Gen | Test | Exemple |
+|---|---|---|
+| masculin | *un – doi* | *un băiat – doi băieți*, *un nufăr – doi nuferi* |
+| feminin | *o – două* | *o fată – două fete*, *o carte – două cărți* |
+| neutru | *un – două* | *un scaun – două scaune*, *un hotel – două hoteluri* |
+
+Genul gramatical nu arată întotdeauna sexul: *o călăuză* și *o persoană* sunt feminine și când numesc un bărbat; *animal* este neutru.
 
 ---
 
-### B. PUNCTUAȚIA CAZULUI VOCATIV
+### B. NUMĂRUL
 
-Cazul Vocativ exprimă o chemare sau o adresare directă (*Elevule!*, *Maria!*).
-- Se izolează **obligatoriu prin virgulă** de restul enunțului:
-  - La început: *Andrei, vino aici!*
-  - În interior: *Vino, Andrei, mai aproape!*
-  - La sfârșit: *Unde ai fost, Andrei?*
+1. **Aceeași formă la singular și la plural:** *un unchi – doi unchi*, *o învățătoare – două învățătoare*, *un nume – două nume*.
+2. **Plurale cu sensuri diferite:**
+   - *vise* (în somn) / *visuri* (aspirații)
+   - *rapoarte* (relatări) / *raporturi* (relații)
+   - *benzi* (fâșii) / *bande* (grupuri de răufăcători)
+   - *capete* (părți ale corpului) / *capi* (conducători) / *capuri* (promontorii)
+3. **Plurale acceptate amândouă:** *niveluri / nivele*, *coperți / coperte*, *căpșuni / căpșune*, *cireșe / cireși* (fructele).
+4. **Defective de plural** (numai singular): *curaj*, *aur*, *miere*, *lene*, *fotbal*.
+5. **Defective de singular** (numai plural): *ochelari*, *aplauze*, *blugi*, *tăieței*, *funeralii*.
+
+**Atenție la termeni:** „defectiv de plural” înseamnă că pluralul **lipsește**.
+
+---
+
+### C. SUBSTANTIVELE COLECTIVE
+
+Au formă de singular, dar denumesc un grup de elemente de același fel: *tineret*, *armată*, *stol*, *turmă*, *făget*, *pietriș*. Multe au și plural: *stoluri*, *turme*.
+
+- Verbul stă la singular: *Echipa **a câștigat**.* (nu *au câștigat*)
+- Când colectivul are un atribut la plural, se acceptă ambele forme: *O mulțime de oameni **a aplaudat** / **au aplaudat**.*
+
+---
+
+### D. CAZUL: FORME CARE PUN PROBLEME
+
+1. **Un *i*, doi sau trei?** La masculin, articolul hotărât adaugă un *i* la forma de plural:
+
+| Singular | Plural nearticulat | Plural articulat |
+|---|---|---|
+| *elev* | *doi elevi* | *elevii* |
+| *membru* | *doi membri* | *membrii* |
+| *copil* | *doi copii* | *copiii* |
+| *fiu* | *doi fii* | *fiii* |
+
+   - Greșit: *cei cinci membrii* / Corect: *cei cinci membri*
+2. **Genitiv-dativul feminin articulat** = forma de după *unei* + *-i*: *unei case → casei*, *unei cărți → cărții*, *unei femei → femeii*. Substantivele în *-ie* cu *i* rostit separat au *-iei*: *familie → familiei*.
+3. **Numele de persoane:** *Ana → Anei*, *Maria → Mariei*, *Ioana → Ioanei*, *Floarea → Floarei*, *Floricica → Floricicăi*.
+
+---
+
+### E. VOCATIVUL
+
+Exprimă o chemare sau o adresare și **nu are funcție sintactică**. Forme: *Ioane!* / *Ion!*, *băiete!* / *băiatule!*, *domnule!*, *soro!* / *soră!*, *fetelor!*
+
+Se desparte **obligatoriu prin virgulă** de restul enunțului:
+- la început: *Andrei, vino aici!*
+- în interior, între două virgule: *Vino, Andrei, mai aproape!*
+- la sfârșit: *Unde ai fost, Andrei?*
+
+**Vocativ sau subiect?**
+- *Ana deschide fereastra.* → subiect (*cine deschide?*)
+- *Ana, deschide fereastra!* → vocativ; subiectul este *tu*, inclus
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Copii, ascultați sfatul bunicii!*
+
+- **copii** — substantiv comun, masculin, plural, vocativ, nearticulat; fără funcție sintactică
+- **sfatul** — substantiv comun, neutru (*un sfat – două sfaturi*), singular, acuzativ, articulat hotărât; complement direct
+- **bunicii** — substantiv comun, feminin, singular, genitiv, articulat hotărât (*unei bunici → bunicii*); atribut substantival genitival
 
 #### `LES-S8-03` — FUNCȚII SINTACTICE. Corelarea cazului morfologic cu funcția sintactică
 
@@ -1178,29 +2460,85 @@ Cazul Vocativ exprimă o chemare sau o adresare directă (*Elevule!*, *Maria!*).
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Cazul reprezintă forma pe care o ia substantivul pentru a exprima funcțiile sale sintactice în raport cu alte cuvinte din propoziție.
+- **Definiție:** Cazul este forma pe care o ia substantivul pentru a exprima raportul lui cu alte cuvinte din propoziție. Fiecare caz poate exprima anumite funcții sintactice.
 
 ---
 
-### A. CORELAREA CAZULUI CU FUNCȚIILE SINTACTICE
+### A. CAZURI, ÎNTREBĂRI, FUNCȚII
 
-1. **Cazul Nominativ (întrebări: *cine?*, *ce?*):**
-   - Subiect: *Elevul citește o carte.*
-   - Nume predicativ: *Tatăl meu este inginer.*
-   - Atribut apozițional: *Prietenul meu, Andrei, a venit.*
-2. **Cazul Acuzativ (cu sau fără prepoziție):**
-   - Complement direct (*pe cine?*, *ce?*): *Citesc un roman.* / *Îl văd pe coleg.*
-   - Complement prepozițional: *Mă gândesc la examen.*
-   - Complement de agent: *Cartea este citită de către elev.*
-   - Circumstanțiale (de loc, de timp, de mod, de cauză, de scop): *Merg la școală.* / *Muncește cu sârguință.*
-   - Atribut substantival prepozițional: *Casa de piatră.*
-3. **Cazul Dativ (întrebare: *cui?*):**
-   - Complement indirect: *I-am oferit premiul elevului.*
-   - Nume predicativ: *El este asemenea tatălui său.*
-   - Atribut substantival prepozițional: *Acordarea de sprijin elevilor merituoși.*
-4. **Cazul Genitiv (întrebări: *al, a, ai, ale cui?*):**
-   - Atribut substantival genitival: *Cartea elevului este pe masă.*
-   - Circumstanțiale cu locuțiuni prepoziționale (*în fața*, *din cauza*, *în scopul*): *S-a așezat în fața clasei.*
+| Caz | Întrebări | Funcție | Exemplu |
+|---|---|---|---|
+| Nominativ | *cine? ce?* | subiect | ***Elevul** citește.* |
+| | | nume predicativ | *Tatăl meu este **inginer**.* |
+| | | atribut apozițional | *Prietenul meu, **Andrei**, a venit.* |
+| Acuzativ | *pe cine? ce?* | complement direct | *Citesc **un roman**.* |
+| Genitiv | *al, a, ai, ale cui?* | atribut genitival | *Cartea **elevului** e nouă.* |
+| | | nume predicativ | *Cartea este **a elevului**.* |
+| Dativ | *cui?* | complement indirect | *I-am dat premiul **elevului**.* |
+| | | atribut în dativ | *Era nepot **unui rege**.* |
+| Vocativ | — | fără funcție | ***Elevule**, vino!* |
+
+---
+
+### B. FUNCȚII CU PREPOZIȚIE
+
+1. **Acuzativ:**
+   - complement prepozițional: *Mă gândesc **la examen**.*
+   - complement de agent: *Cartea este citită **de elev**.*
+   - circumstanțial de loc: *Merg **la școală**.*
+   - circumstanțial de timp: *Plecăm **după prânz**.*
+   - circumstanțial de mod: *Muncește **cu sârguință**.*
+   - circumstanțial de cauză: *Tremură **de frig**.*
+   - circumstanțial de scop: *Economisește **pentru excursie**.*
+   - atribut prepozițional: *Casa **de piatră** e veche.*
+   - nume predicativ: *Casa este **de piatră**.*
+2. **Genitiv:**
+   - circumstanțial de loc: *S-a așezat **în fața clasei**.*
+   - circumstanțial de cauză: *A căzut **din cauza poleiului**.*
+   - complement prepozițional: *Au votat **împotriva deciziei**.*
+   - atribut prepozițional: *Pomul **din fața casei** a rodit.*
+3. **Dativ:**
+   - circumstanțial de cauză: *A reușit **datorită muncii**.*
+   - circumstanțial de mod: *A acționat **conform legii**.*
+   - nume predicativ: *El este **asemenea tatălui** său.*
+
+---
+
+### C. PREPOZIȚIA CERE CAZUL
+
+- **Acuzativ:** *la, pe, în, din, cu, de, pentru, fără, lângă, sub, spre, despre, de la, față de*
+- **Genitiv:** *asupra, contra, împotriva, deasupra, înaintea, în fața, în jurul, din cauza, în ciuda*
+- **Dativ:** *datorită, grație, mulțumită, conform, contrar, potrivit, asemenea*
+
+La al doilea termen coordonat, genitivul primește articolul genitival, dativul nu:
+- Corect: *împotriva alcoolului și **a** tutunului* (genitiv)
+- Corect: *conform legilor și normelor* (dativ); Greșit: *conform legilor și a normelor*
+
+---
+
+### D. CONFUZII FRECVENTE
+
+1. **Nominativ sau acuzativ?** Înlocuiește substantivul cu un pronume.
+   - *Vine **trenul**.* → *Vine **el**.* → nominativ, subiect
+   - *Aștept **trenul**.* → ***Îl** aștept.* → acuzativ, complement direct
+2. **Genitiv sau dativ?** Formele sunt identice. Caută regentul.
+   - *Caietul **elevului** e nou.* → regent substantiv, *al cui?* → genitiv (*un caiet **al** elevului*)
+   - *I-am scris **elevului**.* → regent verb, *cui?* → dativ (dublat prin *i-*)
+   - *Dau cartea **copilului**.* → ambele citiri sunt posibile: cartea lui (genitiv) sau îi dau lui (dativ)
+3. **Întrebarea se pune de la regent.** În *S-a așezat în fața clasei*, substantivul *clasei* este în genitiv, dar grupul răspunde la *unde?*: este circumstanțial, nu atribut.
+
+---
+
+### E. MODEL DE ANALIZĂ
+
+*Înaintea serbării, elevii clasei i-au dăruit profesoarei un album cu fotografii.*
+
+- **înaintea serbării** — genitiv, cerut de prepoziția *înaintea*; circumstanțial de timp (*când?*)
+- **elevii** — nominativ; subiect (*cine a dăruit?*)
+- **clasei** — genitiv; atribut substantival genitival (*ai cui elevi?*)
+- **profesoarei** — dativ; complement indirect (*cui?*), dublat prin *i-*
+- **un album** — acuzativ; complement direct (*ce?*)
+- **cu fotografii** — acuzativ cu prepoziția *cu*; atribut substantival prepozițional (*ce fel de album?*)
 
 #### `LES-S8-04` — Posibilități combinatorii ale substantivului
 
@@ -1211,26 +2549,88 @@ Cazul Vocativ exprimă o chemare sau o adresare directă (*Elevule!*, *Maria!*).
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Posibilitățile combinatorii ale substantivului descriu pozițiile sintactice pe care substantivul le poate ocupa: termen regent (centru al grupului nominal) sau termen subordonat (dependent).
+- **Definiție:** Posibilitățile combinatorii ale substantivului arată cu ce cuvinte se poate îmbina: ca **regent** (centru al grupului nominal) primește atribute; ca termen **subordonat** depinde de un verb, de un adjectiv, de alt substantiv etc.
 
 ---
 
-### A. SUBSTANTIVUL CA TERMEN REGENT
+### A. SUBSTANTIVUL CA REGENT
 
-Grupul nominal are în centru substantivul, care își subordonează diverși determinanți:
-1. **Atribute adjectivale:** *elev silitor*, *această carte*, *doi prieteni*.
-2. **Atribute substantivale:** *cartea profesorului* (genitival), *rochie de mătase* (prepozițional), *orașul Iași* (apozițional).
-3. **Atribute pronominale:** *casa mea*, *sfatul acestuia*.
-4. **Atribute verbale:** *dorința de a învăța*, *mașină de cusut*.
+Determinanții substantivului au funcția de atribut:
+1. **Atribut adjectival:** *elev **silitor***, ***această** carte*, ***doi** prieteni*
+2. **Atribut substantival:**
+   - genitival: *cartea **profesorului***
+   - prepozițional: *rochie **de mătase***
+   - apozițional: *Andrei, **colegul** meu, a venit.*
+   - în dativ: *nepot **unui rege***
+3. **Atribut pronominal:** *casa **ei***, *sfatul **acestuia***
+4. **Atribut verbal:** *dorința **de a învăța***, *uneltele **de pescuit***
+5. **Atribut adverbial:** *cursul **de mâine***
+6. **Propoziție atributivă:** *Cartea / **pe care o citesc** / e captivantă./*
 
 ---
 
 ### B. SUBSTANTIVUL CA TERMEN SUBORDONAT
 
-Substantivul se atașează de:
-- Un verb: îndeplinind funcțiile de subiect, complemente directe/indirecte/prepoziționale sau circumstanțiale;
-- Un adjectiv: *plin de speranță*, *demn de laudă*;
-- Un adverb: *aproape de casă*.
+| Regent | Funcții | Exemple |
+|---|---|---|
+| verb | complement direct | *Citesc **o carte**.* |
+| | complement indirect | *Îi scriu **bunicii**.* |
+| | complement prepozițional | *Se teme **de câini**.* |
+| | complement de agent | *Este lăudat **de profesor**.* |
+| | circumstanțiale | *Locuiește **la munte**.* |
+| adjectiv | complement prepozițional | *plin **de speranță**, demn **de laudă*** |
+| | complement indirect | *util **elevilor*** |
+| adverb | complement indirect | *A decis favorabil **echipei**.* |
+| interjecție | complement direct | *Iată **casa**!* |
+| | complement indirect | *Bravo **echipei**!* |
+| substantiv | atribut | *acoperișul **casei*** |
+
+**Subiectul** și **numele predicativ** se leagă tot de verb: ***Ana** este **elevă**.* Subiectul impune acordul verbului: ***Elevii** citesc.*
+
+---
+
+### C. ARTICULAREA DUPĂ PREPOZIȚIE
+
+1. După o prepoziție care cere acuzativul, substantivul **fără determinanți** rămâne, de regulă, nearticulat: *Merg **la școală**.* / *Cartea e **pe masă**.*
+2. Când are un determinant care îl individualizează, se articulează: *Merg **la școala** din sat.* / *Cartea e **pe masa** din bucătărie.*
+3. **Excepții frecvente:**
+   - după *cu*, la instrumente și mijloace de transport: *Scriu cu **stiloul**.* / *Vin cu **trenul**.*
+   - la persoane bine cunoscute: *Merg la **bunica**.*
+
+---
+
+### D. ARTICULAREA PE LÂNGĂ ALȚI DETERMINANȚI
+
+- Fără articol hotărât: ***acest** elev*, ***fiecare** elev*, ***ambii** elevi*, ***cei trei** elevi*
+- Cu articol hotărât: *elevul **acesta***, ***toți** elevii*, ***amândoi** elevii*
+
+- Greșit: *cei trei elevii*, *ambii elevii* / Corect: *cei trei elevi*, *ambii elevi*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+Aceeași îmbinare de cuvinte poate avea funcții diferite. Decide **regentul**.
+
+1. *Teama **de câini** i-a trecut.* → regent substantiv → atribut
+   *Se teme **de câini**.* → regent verb → complement prepozițional
+2. *Drumul **la munte** a fost lung.* → *care drum?* → atribut
+   *Pleacă **la munte**.* → *unde pleacă?* → circumstanțial de loc
+3. *Era plin **de noroi**.* → regent adjectivul *plin* → complement prepozițional
+   *O pată **de noroi** se vedea.* → regent substantiv → atribut
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Acești elevi dornici de aventură au plecat în excursia de la munte.*
+
+- **elevi** — subiect; centrul grupului nominal *acești elevi dornici de aventură*
+- **acești**, **dornici** — atribute adjectivale ale lui *elevi*
+- **de aventură** — complement prepozițional al adjectivului *dornici*
+- **au plecat** — predicat verbal
+- **în excursia** — circumstanțial de loc; substantivul este articulat, pentru că are un determinant
+- **de la munte** — atribut substantival prepozițional al lui *excursia* (*care excursie?*)
 
 ### `SES-S9-ART` — S9 — Articolul
 
@@ -1249,27 +2649,72 @@ Substantivul se atașează de:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Articolul hotărât este o parte de vorbire auxiliară care se atașează substantivului pentru a arăta că obiectul denumit este cunoscut și individualizat în mod precis în mintea vorbitorului.
+- **Definiție:** Articolul hotărât este partea de vorbire auxiliară care însoțește substantivul și arată că obiectul denumit este cunoscut, individualizat: *Am văzut **filmul**.* (un film știut de vorbitori). Nu are funcție sintactică proprie; se analizează împreună cu substantivul.
+- **Poziție:** de regulă este **enclitic** (lipit la sfârșitul substantivului); forma *lui* poate fi și **proclitică** (așezată înaintea numelui).
 
 ---
 
-### A. FORMELE ARTICOLULUI HOTĂRÂT ENCLITIC
+### A. FORMELE ARTICOLULUI ENCLITIC
 
-Se alipește direct la sfârșitul substantivului:
-- **Masculin:** *-ul* (*omul*, *băiatul*), *-le* (*fratele*, *câinele*); pl. *-i* (*oamenii*, *băieții*).
-- **Feminin:** *-a* (*casa*, *fata*, *femeia*); pl. *-le* (*casele*, *fetele*).
-- **Neutru:** *-ul* (*scaunul*, *drumul*), *-le* (*numele*); pl. *-le* (*scaunele*, *drumurile*).
-- **Genitiv-Dativ:** singular *-lui* (masc./neutru: *omului*), *-i* (feminin: *casei*); plural *-lor* (*oamenilor*, *caselor*).
+| Gen și număr | Nominativ-acuzativ | Genitiv-dativ |
+|---|---|---|
+| masculin singular | *-(u)l*, *-le*, *-a*: *omul*, *fratele*, *popa* | *-lui*: *omului*, *fratelui*; la unele în *-ă*, articolul *-i*: *popii* |
+| neutru singular | *-(u)l*, *-le*: *scaunul*, *numele* | *-lui*: *scaunului*, *numelui* |
+| feminin singular | *-a*: *casa*, *cartea*, *steaua* | *-i*: *casei*, *cărții*, *stelei* |
+| masculin plural | *-i*: *oamenii*, *băieții* | *-lor*: *oamenilor*, *băieților* |
+| feminin și neutru plural | *-le*: *casele*, *scaunele* | *-lor*: *caselor*, *scaunelor* |
+
+- **Vocala de legătură:** după consoană, *-l* se leagă prin *-u-*: *om-u-l*. Dacă substantivul se termină în *-u*, se adaugă numai *-l*: *codru – codrul*, *leu – leul*.
+- **Cu cratimă** se leagă la unele împrumuturi și la sigle: *site-ul*, *SMS-ul*.
+- La femininele în *-ă*, articolul *-a* ia locul lui *-ă*: *casă – casa*. La unele apare un *-u-*: *stea – steaua*, *cafea – cafeaua*, *zi – ziua*.
 
 ---
 
-### B. ARTICOLUL HOTĂRÂT PROCLITIC (*LUI*)
+### B. ARTICOLUL PROCLITIC *LUI*
 
-Stă înaintea substantivului și se utilizează la cazul Genitiv-Dativ:
-- Înaintea numelor proprii de persoane masculine terminate în consoană: *cartea lui Mihai*, *i-am dat lui Andrei*;
-- Înaintea numelor proprii feminine neterminate în *-a*: *lui Carmen*, *lui Lili*;
-- Înaintea numelor lunilor anului: *zilele lui martie*;
-- Înaintea substantivelor de rudenie speciale: *lui nenea*, *lui tanti*, *lui Vodă*.
+Marchează genitivul și dativul înaintea:
+- numelor masculine de persoană: *cartea **lui** Mihai*, *i-am scris **lui** Luca*;
+- numelor feminine care nu se termină în *-a*: ***lui** Carmen*, ***lui** Lili*;
+- numelor de luni: *zilele **lui** martie*;
+- unor cuvinte ca *nenea, tanti, vodă*: *părerea **lui** nenea*.
+
+Numele feminine în *-a* își schimbă terminația: *Mariei*, *Anei*, *Floricicăi*.
+
+---
+
+### C. GREȘELI FRECVENTE
+
+1. ***lui* înaintea femininelor în *-a*:**
+   - Greșit: *lui Maria*, *lui mama* / Corect: *Mariei*, *mamei*
+2. **Lipsa lui *-l* în scris.** În vorbirea familiară, *-l* adesea nu se aude, dar se scrie:
+   - Greșit: *omu*, *copilu* / Corect: *omul*, *copilul*
+3. **Un *i* în minus sau în plus:** *copii* (nearticulat) / *copiii* (articulat)
+   - Greșit: *Copii aleargă în curte.* / Corect: ***Copiii** aleargă în curte.*
+   - Greșit: *niște membrii* / Corect: *niște membri*
+
+---
+
+### D. CONFUZII FRECVENTE
+
+1. ***Lui*: articol sau pronume?**
+   - *cartea **lui** Mihai* → articol hotărât (stă înaintea unui nume)
+   - *cartea **lui*** → pronume personal (ține locul numelui)
+2. **Plural nearticulat sau articulat?** Încearcă să pui *niște* înainte. Dacă se potrivește, substantivul este nearticulat.
+   - *Visăm la **concedii** frumoase.* → nearticulat (*niște concedii*); articulat: *concediile*
+   - *Mă gândesc la **anii** de odinioară.* → articulat
+3. **Substantiv provenit prin articulare:** articolul poate transforma alte părți de vorbire în substantive: *frumos – **frumosul***, *bine – **binele***.
+
+---
+
+### E. MODEL DE ANALIZĂ
+
+*Fratele lui Mihai a citit cărțile bunicii.*
+
+- **fratele** — substantiv articulat cu *-le*, masculin, singular, nominativ; subiect
+- **lui Mihai** — substantiv propriu în genitiv, marcat de articolul hotărât proclitic *lui*; atribut substantival genitival
+- **a citit** — predicat verbal
+- **cărțile** — substantiv articulat cu *-le*, feminin, plural, acuzativ; complement direct
+- **bunicii** — substantiv articulat cu *-i* (*unei bunici → bunicii*), feminin, singular, genitiv; atribut substantival genitival
 
 #### `LES-S9-ART-02` — Articolul nehotărât
 
@@ -1280,28 +2725,72 @@ Stă înaintea substantivului și se utilizează la cazul Genitiv-Dativ:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Articolul nehotărât este partea de vorbire auxiliară proclitică (așezată în fața substantivului) care prezintă obiectul denumit în mod general, fără a-l individualiza strict.
+- **Definiție:** Articolul nehotărât este partea de vorbire auxiliară care prezintă obiectul denumit în mod general, fără să îl individualizeze: ***Un** copil plânge.* (nu știm care)
+- **Poziție:** este întotdeauna **proclitic**, adică stă înaintea substantivului. Nu are funcție sintactică.
 
 ---
 
 ### A. FORMELE ARTICOLULUI NEHOTĂRÂT
 
-- **Masculin și Neutru singular:**
-  - Nominativ-Acuzativ: *un* (*un băiat*, *un scaun*);
-  - Genitiv-Dativ: *unui* (*unui băiat*, *unui scaun*).
-- **Feminin singular:**
-  - Nominativ-Acuzativ: *o* (*o fată*, *o carte*);
-  - Genitiv-Dativ: *unei* (*unei fete*, *unei cărți*).
-- **Plural (toate genurile):**
-  - Nominativ-Acuzativ: *niște* (*niște băieți*, *niște fete*, *niște scaune*);
-  - Genitiv-Dativ: *unor* (*unor băieți*, *unor fete*, *unor scaune*).
+| Gen și număr | Nominativ-acuzativ | Genitiv-dativ |
+|---|---|---|
+| masculin și neutru singular | ***un** băiat*, ***un** scaun* | ***unui** băiat*, ***unui** scaun* |
+| feminin singular | ***o** fată*, ***o** carte* | ***unei** fete*, ***unei** cărți* |
+| plural, toate genurile | ***niște** băieți*, ***niște** fete* | ***unor** băieți*, ***unor** fete* |
+
+- După *unei*, substantivul feminin are de obicei forma de plural: *două cărți – unei cărți*, *două case – unei case*.
+- Articolul se poate uni cu prepozițiile *în*, *din*, *prin*: *într-**un** sat*, *dintr-**o** carte*, *printr-**o** pădure*.
+- Între articol și substantiv poate sta un adjectiv: ***un** frumos apus*.
 
 ---
 
-### B. ATENȚIE LA VALORILE LUI *NIȘTE*
+### B. LA CE FOLOSEȘTE
 
-- În fața substantivelor numărabile la plural este **articol nehotărât** (*niște elevi*).
-- În fața substantivelor defective de plural (nume de materie) este **adjectiv pronominal nehotărât** cu sensul de „puțin/o cantitate de” (*niște brânză*, *niște zahăr*).
+1. **Introduce ceva nou în discurs.** Când revine, substantivul primește articol hotărât: *Am văzut **un** câine. **Câinele** era rănit.*
+2. **Formează substantive** din alte părți de vorbire: ***un** înțelept*, ***un** nimic*.
+3. **Dă sens comun unui nume propriu:** *Muzeul a cumpărat **un** Grigorescu.* (= un tablou de Grigorescu)
+
+---
+
+### C. VALORILE LUI *UN* ȘI *O*
+
+1. **Articol nehotărât:** *Pe stradă trecea **o** femeie.* (nu contează numărul)
+2. **Numeral cardinal:** *Am **un** frate și două surori.* / *A greșit doar **o** literă.* (contează numărul; se poate spune *un singur*, *o singură*)
+3. **Adjectiv pronominal nehotărât**, în pereche cu *alt*, *altul*, *alta*: ***Un** elev întreabă, altul răspunde.*
+4. **Pronume personal** (numai *o*): ***O** aștept pe Ana.* (ține locul unui nume; stă pe lângă verb)
+
+---
+
+### D. VALORILE LUI *NIȘTE*
+
+- **Articol nehotărât**, înaintea unui substantiv la **plural**: ***niște** elevi*, ***niște** cărți*.
+- **Adjectiv pronominal nehotărât**, înaintea unui substantiv la **singular** care nu se numără: ***niște** brânză*, ***niște** lapte* (= o cantitate de).
+
+**Test:** uită-te la numărul substantivului. *Niște cărți*: plural, deci articol. *Niște lapte*: singular, nume de materie, deci adjectiv pronominal.
+
+---
+
+### E. GREȘELI FRECVENTE
+
+1. **Două articole la același substantiv:**
+   - Greșit: *un omul*, *niște copiii* / Corect: *un om*, *niște copii*
+2. ***La* în locul dativului:**
+   - Greșit: *Am dat cartea la un coleg.* / Corect: *I-am dat cartea **unui** coleg.*
+3. **Forma feminină după *unei*:**
+   - Greșit: *unei școală* / Corect: *unei școli*
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Un băiat și două fete au adus niște scoici unei profesoare.*
+
+- **un** — numeral cardinal cu valoare adjectivală (este pus alături de *două*); atribut adjectival
+- **băiat**, **fete** — subiect multiplu
+- **niște** — articol nehotărât, plural, acuzativ (*o scoică – niște scoici*); fără funcție sintactică
+- **scoici** — complement direct (*ce au adus?*)
+- **unei** — articol nehotărât, feminin, singular, dativ; fără funcție sintactică
+- **profesoare** — complement indirect (*cui au adus?*)
 
 #### `LES-S9-ART-03` — Articolul genitival
 
@@ -1312,25 +2801,83 @@ Stă înaintea substantivului și se utilizează la cazul Genitiv-Dativ:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Articolul genitival (posesiv) leagă un substantiv în cazul Genitiv sau un adjectiv posesiv de substantivul regent care denumește obiectul posedat.
+- **Definiție:** Articolul genitival (numit și posesiv) leagă un substantiv sau un pronume în genitiv ori un adjectiv posesiv de substantivul care denumește obiectul posedat: *un caiet **al** elevului*, *o carte **a** mea*. Nu are funcție sintactică proprie.
 
 ---
 
 ### A. FORMELE ARTICOLULUI GENITIVAL
 
-- **Masculin singular:** *al* (*un caiet al elevului*);
-- **Feminin singular:** *a* (*o carte a elevului*);
-- **Masculin plural:** *ai* (*niște colegi ai elevului*);
-- **Feminin și Neutru plural:** *ale* (*niște cărți ale elevului*, *creioane ale băiatului*).
+| Obiectul posedat | Forma | Exemple |
+|---|---|---|
+| masculin și neutru singular | *al* | *un coleg **al** Anei*, *un caiet **al** Anei* |
+| feminin singular | *a* | *o carte **a** Anei* |
+| masculin plural | *ai* | *niște colegi **ai** Anei* |
+| feminin și neutru plural | *ale* | *niște cărți **ale** Anei*, *niște caiete **ale** Anei* |
+
+La genitiv-dativ plural există forma rară *alor*: *Le-am scris **alor** mei.*
 
 ---
 
-### B. REGULA DE ACORD A ARTICOLULUI GENITIVAL
+### B. REGULA DE ACORD
 
-Articolul genitival **se acordă obligatoriu în gen și număr cu obiectul posedat** (substantivul regent din față), nu cu posesorul:
-- *o carte* (fem. sg.) → *a elevilor* (posesor pl.);
-- *niște pantofi* (masc. pl.) → *ai fetei* (posesor fem. sg.).
-- Este obligatoriu când între substantiv și genitiv se interpune un adjectiv (*cartea cea nouă a elevului*) sau când regentul este nearticulat (*carte a elevului*).
+Articolul genitival se acordă în gen și număr cu **obiectul posedat**, nu cu posesorul:
+- *o carte **a** elevilor* → *a*, pentru că *o carte* este feminin singular
+- *niște pantofi **ai** fetei* → *ai*, pentru că *pantofi* este masculin plural
+
+**La pronumele relativ *care*** se fac două acorduri: articolul cu obiectul posedat, care urmează; *cărui / cărei / căror* cu posesorul, aflat înainte:
+- *băiatul **a cărui** soră cântă* (*a* – *soră*; *cărui* – *băiatul*)
+- *fata **al cărei** frate cântă* (*al* – *frate*; *cărei* – *fata*)
+
+---
+
+### C. CÂND APARE ȘI CÂND LIPSEȘTE
+
+**Lipsește** când genitivul stă imediat după un substantiv articulat hotărât: *cartea elevului*, *cartea mea*. Lipsește și imediat după prepozițiile cu genitivul: *asupra elevului*.
+
+**Apare:**
+1. după un substantiv nearticulat sau cu articol nehotărât: *o carte **a** elevului*, *acest coleg **al** meu*;
+2. când între substantiv și genitiv se află alt cuvânt: *cartea nouă **a** elevului*;
+3. la al doilea genitiv coordonat: *părinții Anei și **ai** Mariei*, *împotriva alcoolului și **a** tutunului*;
+4. după verbul *a fi*: *Cartea este **a** elevului.*
+5. când posesivul stă înaintea substantivului: ***al** meu copil*.
+
+**În structura altor cuvinte:** *al*, *a* fac parte din numeralul ordinal (***al** doilea*, ***a** treia*), iar *al, a, ai, ale* fac parte din pronumele posesiv (***Al meu** e mai nou.*). Acolo nu se analizează separat.
+
+---
+
+### D. GREȘELI FRECVENTE
+
+- Greșit: *un prieten a lui Dan* / Corect: *un prieten **al** lui Dan*
+- Greșit: *niște colegi a mei* / Corect: *niște colegi **ai** mei*
+- Greșit: *fata a cărui frate cântă* / Corect: *fata **al cărei** frate cântă*
+- Greșit: *împotriva alcoolului și tutunului* / Corect: *împotriva alcoolului și **a** tutunului*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Valorile lui *a*:**
+   - *o poezie **a** poetului* → articol genitival (la plural: *poezii **ale** poetului*)
+   - *Ana **a** plecat.* → verb auxiliar
+   - *dorința de **a** pleca* → marca infinitivului
+   - *Miroase **a** tei.* → prepoziție
+2. **Valorile lui *ai*:**
+   - *colegi **ai** Anei* → articol genitival
+   - ***Ai** plecat devreme.* → verb auxiliar / ***Ai** o carte.* → verb predicativ
+
+**Test:** schimbă numărul obiectului posedat. Dacă forma se schimbă (*a – ale*, *al – ai / ale*), este articol genitival.
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*O colegă a Mariei a recitat două poezii ale poetului.*
+
+- **a** (*a Mariei*) — articol genitival, feminin, singular; acordat cu *colegă*
+- **Mariei** — substantiv propriu în genitiv; împreună cu *a*, atribut substantival genitival
+- **a recitat** — predicat verbal; aici *a* este verb auxiliar
+- **ale** — articol genitival, feminin, plural; acordat cu *poezii*
+- **poetului** — substantiv comun în genitiv; împreună cu *ale*, atribut substantival genitival
 
 #### `LES-S9-ART-04` — Articolul demonstrativ
 
@@ -1341,25 +2888,76 @@ Articolul genitival **se acordă obligatoriu în gen și număr cu obiectul pose
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Articolul demonstrativ (adjectival) este o parte de vorbire auxiliară care leagă un adjectiv determinant de substantivul regent sau participă la substantivizarea acestuia.
+- **Definiție:** Articolul demonstrativ (numit și adjectival) este partea de vorbire auxiliară care leagă un adjectiv de substantivul determinat (*omul **cel** bun*) sau ajută la substantivizarea unui adjectiv (***cei** harnici*). Nu are funcție sintactică proprie.
 
 ---
 
 ### A. FORMELE ARTICOLULUI DEMONSTRATIV
 
-- **Masculin singular:** *cel* (N-Ac: *băiatul cel harnic*), *celui* (G-D: *băiatului celui harnic*);
-- **Feminin singular:** *cea* (N-Ac: *fata cea silitoare*), *celei* (G-D: *fetei celei silitoare*);
-- **Masculin plural:** *cei* (N-Ac: *băieții cei bravi*), *celor* (G-D: *băieților celor bravi*);
-- **Feminin și Neutru plural:** *cele* (N-Ac: *fetele cele frumoase*), *celor* (G-D: *fetelor celor frumoase*).
+| Gen și număr | Nominativ-acuzativ | Genitiv-dativ |
+|---|---|---|
+| masculin și neutru singular | *băiatul **cel** harnic* | *băiatului **celui** harnic* |
+| feminin singular | *fata **cea** harnică* | *fetei **celei** harnice* |
+| masculin plural | *băieții **cei** harnici* | *băieților **celor** harnici* |
+| feminin și neutru plural | *fetele **cele** harnice* | *fetelor **celor** harnice* |
+
+Articolul se acordă cu substantivul în gen, număr și caz.
 
 ---
 
-### B. CONTEXTE DE UTILIZARE
+### B. CÂND SE FOLOSEȘTE
 
-1. **Leagă un adjectiv de substantiv:** *omul cel bun*, *zâna cea isteață*.
-2. **Formează superlativul relativ:** *cel mai bun elev*, *cea mai pricepută colegă*.
-3. **Substantivizează adjective sau numerale:** *Cei harnici vor reuși.*; *Cea de-a doua a renunțat.*
-4. **Diferențierea de pronumele demonstrativ:** Dacă este urmat direct de o prepoziție sau de pronumele relativ *care*, devine **pronume demonstrativ scurt**: *Cel de acolo este fratele meu.* / *Cea care vine e sora mea.*
+1. **Leagă de substantiv** un adjectiv sau o locuțiune adjectivală: *zâna **cea** isteață*, *omul **cel** cu dare de mână*.
+2. **Formează superlativul relativ:** ***cel** mai bun elev*, ***cea** mai pricepută colegă*.
+3. **Substantivizează** adjective și numerale: ***Cei** harnici vor reuși.* / ***Cei** doi au plecat.* / ***Cea** de-a doua a renunțat.*
+4. **Stă înaintea numeralului cardinal** care determină un substantiv: ***cei** trei copii*.
+5. **Intră în nume proprii:** *Ștefan **cel** Mare*, *Mircea **cel** Bătrân*, *Ecaterina **cea** Mare*.
+
+---
+
+### C. NORMĂ ȘI GREȘELI FRECVENTE
+
+1. **Acordul în genitiv-dativ:**
+   - Greșit: *fetei cea harnică* / Corect: *fetei **celei** harnice*
+   - Greșit: *celei mai bună eleve* / Corect: *celei mai **bune** eleve*
+2. **Numele cu *lui*:** după *lui*, *cel* nu se schimbă: *domnia lui Ștefan **cel** Mare*.
+3. **Substantivul de după *cei* + numeral** este nearticulat:
+   - Greșit: *cei șapte miniștrii* / Corect: *cei șapte miniștri*
+4. **La superlativul adverbului**, *cel* este invariabil:
+   - Greșit: *Ele aleargă cele mai repede.* / Corect: *Ele aleargă **cel** mai repede.*
+   - Corect: *elevii **cel** mai bine pregătiți* (superlativul lui *bine*), dar *elevii **cei** mai buni* (superlativul lui *bun*)
+
+---
+
+### D. ARTICOL SAU PRONUME?
+
+*Cel, cea, cei, cele* sunt **pronume demonstrative** când înseamnă *acela, aceea, aceia, acelea* și țin locul unui substantiv. Atunci au funcție sintactică. De obicei sunt urmate de *care* sau de o prepoziție.
+
+| Enunț | Valoare |
+|---|---|
+| *Elevul **cel** harnic a câștigat.* | articol: leagă adjectivul de substantiv |
+| ***Cel** harnic este felicitat.* | articol: substantivizează adjectivul |
+| ***Cel** de acolo este fratele meu.* | pronume (= *acela*), subiect |
+| ***Cea** care vine e sora mea.* | pronume (= *aceea*), subiect |
+| *Poetul adevărat, **cel** care ne emoționează, nu moare.* | pronume, atribut pronominal apozițional |
+
+**Test:** înlocuiește cu *acela* și vezi ce urmează.
+- Urmează un adjectiv sau un numeral (și ordinal: *cea de-a doua*) → articol.
+- Urmează *care* sau o prepoziție, iar cuvântul ține locul unui substantiv → pronume.
+- **Atenție:** în *omul **cel** cu dare de mână*, *cel* stă între substantiv și o locuțiune adjectivală, fără virgulă: este articol.
+
+---
+
+### E. MODEL DE ANALIZĂ
+
+*Cei curajoși au urcat pe vârful cel mai înalt, iar cei din vale au așteptat.*
+
+- **cei** (*curajoși*) — articol demonstrativ, masculin, plural, nominativ; fără funcție sintactică
+- **(cei) curajoși** — adjectiv substantivizat; subiect al verbului *au urcat*
+- **pe vârful** — circumstanțial de loc (*unde?*)
+- **cel mai înalt** — adjectiv la superlativ relativ, format cu articolul *cel*; atribut adjectival
+- **cei** (*din vale*) — pronume demonstrativ (= *aceia*), masculin, plural, nominativ; subiect al verbului *au așteptat*
+- **din vale** — atribut substantival prepozițional al lui *cei*
 
 ### `SES-S9-ADJ` — S9 — Adjectivul
 
@@ -1389,14 +2987,15 @@ Articolul genitival **se acordă obligatoriu în gen și număr cu obiectul pose
      - *Băiatul și fata sunt **atenți**.*
    - Substantive feminine + neutre (lucruri): adjectivul ia forma de **feminin/neutru plural**:
      - *Băncile (fem.) și scaunele (neutru) sunt **noi**.*
-   - Substantive masculine + neutre (lucruri/ființe):
-     - *Dulapul (neutru) și mărul (masc.) sunt **vopsite**.*
+   - Două substantive neutre, la singular, cer acordul adjectivului la plural:
+     - *Dulapul și scaunul sunt **vopsite**.*
+   - Pentru substantive de genuri diferite care denumesc lucruri, acordul poate depinde de număr și de ordinea termenilor; nu se aplică automat regula pentru persoane.
 2. **Adjective invariabile (fără flexiune):**
    - Nu își schimbă forma niciodată, indiferent de genul, numărul sau cazul substantivului:
      - *bluză **gri**, pantaloni **gri**, pantofi **gri**;*
      - *fată **cumsecade**, băieți **cumsecade**;*
      - *rochii **bordo**, mașini **bej**, cafea **maro**;*
-     - *adjective vechi în „-ce”: **eficace**, **motrice**, **perspicace**.*
+     - *neologisme terminate în „-ce”: **eficace**, **motrice**, **perspicace**.*
 
 ---
 
@@ -1409,14 +3008,7 @@ Articolul genitival **se acordă obligatoriu în gen și număr cu obiectul pose
   - *Cartea este **citită** de elev.* (diateză pasivă: *este citită* = predicat verbal).
   - *Cartea **citită** zace pe masă.* (adjectiv participial cu funcție de atribut adjectival).
 
-
-
-- **tip:** material suplimentar
-- **parent:** `SES-S9-ADJ`
-- **status:** `supplementary`
-- **source:** [[MOR-004]]
-
-#### `SUP-S9-ADJ-02` — Adjectivul – Exerciții
+#### `SUP-S9-ADJ-02` — Adjectivul – Gradele de comparație
 
 - **tip:** material suplimentar
 - **parent:** `SES-S9-ADJ`
@@ -1425,7 +3017,7 @@ Articolul genitival **se acordă obligatoriu în gen și număr cu obiectul pose
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Exerciții și scheme practice pentru recunoașterea gradelor de comparație, a locuțiunilor adjectivale și a valorilor stilistice ale adjectivului.
+- **Definiție:** Gradele de comparație arată măsura în care un obiect are o însușire, singur sau în comparație cu altele. Schema de mai jos cuprinde și mijloacele expresive ale superlativului absolut, și adjectivele care nu admit comparație.
 
 ---
 
@@ -1451,13 +3043,6 @@ Sunt greșite formulările precum *„cel mai optim”*, *„mai complet”*, *�
 - Forme latinești de comparativ sau superlativ: *superior, inferior, anterior, posterior, interior, exterior, optim, maxim, minim, suprem, extrem*;
 - Termeni tehnici și științifici: *acvatic, terestru, electric, feroviar, oxigenat*.
 
-
-
-- **tip:** material suplimentar
-- **parent:** `SES-S9-ADJ`
-- **status:** `supplementary`
-- **source:** [[MOR-004]]
-
 ### `SES-S10` — S10 — Numeralul
 
 - **tip:** sesiune
@@ -1473,25 +3058,81 @@ Sunt greșite formulările precum *„cel mai optim”*, *„mai complet”*, *�
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Numeralul este partea de vorbire flexibilă care exprimă o cantitate numerică, numărul obiectelor sau ordinea lor prin numărare.
+- **Definiție:** Numeralul este partea de vorbire flexibilă care exprimă un număr, numărul obiectelor sau ordinea lor prin numărare.
 
 ---
 
-### A. TIPURILE FUNDAMENTALE DE NUMERAL
+### A. TIPURI DE NUMERAL
 
-1. **Numeralul cardinal:** Exprimă un număr exact:
-   - Simple: *unu*, *doi*, *zece*, *sută*, *mie*, *milion*.
-   - Compuse: *unsprezece*, *douăzeci*, *o sută douăzeci*.
-   - Valoare adjectivală (*doi elevi* = atribut adjectival) vs. valoare substantivală (*Doi au sosit* = subiect).
-2. **Numeralul ordinal:** Arată ordinea numerică într-o serie:
-   - *primul / prima*, *al doilea / a doua*, *al zecelea*, *al o sutălea*.
-3. **Numeralul colectiv:** Exprimă ideea de grup sau asociere:
-   - Simple: *ambii*, *ambele*, *amândoi*, *amândouă*;
-   - Compuse: *tustrei*, *tuspatru*, *toți trei*, *câteșitrei*.
-   - Regulă de articulare: după *ambii/ambele* substantivul nu se articulează (*ambii elevi*); după *amândoi/amândouă* substantivul se articulează (*amândoi colegii*).
-4. **Numeralul multiplicativ:** Arată proporția numerică de creștere: *dublu*, *triplu*, *întreit*, *înzecit*.
-5. **Numeralul distributiv:** Repartizarea în grupuri egale: *câte unu*, *câte doi*, *câte trei*.
-6. **Numeralul fracționar:** Denumește o parte dintr-un întreg: *o doime*, *o treime*, *un sfert*, *trei optimi*.
+| Tip | Ce arată | Exemple |
+| --- | --- | --- |
+| cardinal | un număr | *unu*, *doi*, *paisprezece*, *douăzeci și trei*, *o sută* |
+| ordinal | locul într-o serie | *primul*, *întâi*, *al doilea*, *a doua*, *al zecelea* |
+| colectiv | însoțirea, grupul | *amândoi*, *ambii*, *toți trei*, *tustrei*, *câteșitrei* |
+| multiplicativ | de câte ori crește ceva | *dublu*, *triplu*, *întreit*, *înzecit* |
+| distributiv | împărțirea în grupuri egale | *câte unu*, *câte doi*, *doi câte doi* |
+| fracționar | o parte dintr-un întreg | *o doime*, *o treime*, *un sfert*, *trei optimi* |
+| adverbial | de câte ori se face ceva | *o dată*, *de două ori*, *de zece ori* |
+
+- Cardinalul este **simplu** (*trei*, *zece*, *o sută*) sau **compus** (*unsprezece*, *patruzeci și cinci*).
+- Fracționarul se comportă ca un substantiv: *O treime din elevi a lipsit.*
+
+---
+
+### B. VALORILE NUMERALULUI
+
+1. **Substantivală** — stă singur, în locul substantivului: ***Doi** au sosit.*
+2. **Adjectivală** — însoțește un substantiv: ***Doi** elevi au sosit.*
+3. **Adverbială** — determină un verb, un adjectiv sau un adverb: *A muncit **dublu**.*
+
+---
+
+### C. FORME
+
+| Nominativ-acuzativ | Genitiv | Dativ |
+| --- | --- | --- |
+| *doi elevi*, *două eleve* | *a doi elevi*, *a două eleve* | *la doi elevi*, *la două eleve* |
+| *cei doi*, *cele două* | *celor doi*, *celor două* | *celor doi*, *celor două* |
+| *ambii*, *ambele* | *ambilor*, *ambelor* | *ambilor*, *ambelor* |
+| *amândoi*, *amândouă* | *amândurora* | *amândurora* |
+| *al doilea*, *a doua* | *celui de-al doilea*, *celei de-a doua* | *celui de-al doilea*, *celei de-a doua* |
+
+- Înaintea substantivului se spune *amânduror*: *amânduror elevilor*. Singur sau după substantiv: *amândurora*.
+- **Articolul substantivului:** *ambii **elevi***, dar *amândoi **elevii***.
+  - Greșit: *ambii elevii*, *amândoi elevi* / Corect: *ambii elevi*, *amândoi elevii*
+
+---
+
+### D. FUNCȚII SINTACTICE
+
+1. **Subiect:** ***Trei** au lipsit.*
+2. **Nume predicativ:** *Noi suntem **patru**.*
+3. **Atribut adjectival:** *Am citit **două** romane.* / *Stă la etajul **al treilea**.*
+4. **Atribut genitival:** *Părerea **amândurora** contează.*
+5. **Complement direct:** *I-am felicitat **pe amândoi**.*
+6. **Complement indirect:** *Le-am oferit **amândurora** premii.*
+7. **Complement prepozițional:** *Mă bazez **pe amândoi**.*
+8. **Circumstanțial:** de timp — *Vine **la opt**.*; de loc — *S-a așezat **între cei doi**.*; de mod — *A repetat **de două ori**.*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Numeral sau substantiv?** *Am **zece** caiete.* → numeral / *Am luat **un zece**.* → substantiv (nota), cu articol
+   - *Costă **două sute** de lei.* → numeral / *Au venit **sute** de oameni.* → substantiv, cu sens aproximativ
+2. **Numeral sau adjectiv?** *Primul* este numeral ordinal. *Ultimul* este adjectiv: nu arată un număr.
+3. **Numeral sau adverb?** *clasa **întâi*** → numeral / ***Întâi** citești, apoi scrii.* → adverb (= mai întâi)
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Amândoi frații au sosit în a doua zi, iar patru dintre colegi au venit doi câte doi.*
+
+- **amândoi** — numeral colectiv, valoare adjectivală, masculin, plural, nominativ; atribut adjectival (*care frați?*)
+- **a doua** — numeral ordinal, valoare adjectivală, feminin, singular, acuzativ; atribut adjectival (*a câta zi?*)
+- **patru** — numeral cardinal, valoare substantivală, nominativ; subiect (*cine a venit?*)
+- **doi câte doi** — numeral distributiv, valoare adverbială; circumstanțial de mod (*cum au venit?*)
 
 #### `LES-S10-02` — Numeralul. Alte aspecte
 
@@ -1502,31 +3143,72 @@ Sunt greșite formulările precum *„cel mai optim”*, *„mai complet”*, *�
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Aspectele avansate ale numeralului vizează numeralul adverbial, numeralul aproximativ și distincția contextuală a valorilor morfologice ale lui *un* și *o*.
+- **Definiție:** Pe lângă tipurile de bază, numeralul ridică trei probleme: **repetarea** și **aproximarea**, **valorile cuvintelor** *un* și *o*, **scrierea și acordul** formelor.
 
 ---
 
 ### A. NUMERALUL ADVERBIAL (DE REPETIȚIE)
 
-Indică de câte ori se realizează acțiunea verbului:
-- *o dată*, *de două ori*, *de trei ori*, *de zece ori*.
-- Funcție: circumstanțial de mod (*A repetat de două ori*) sau atribut adverbial (*Prășitul de două ori a adus rezultate bune*).
+Arată de câte ori se face o acțiune sau de câte ori o însușire este mai mare: *o dată*, *de două ori*, *de zece ori*.
+- **Circumstanțial de mod:** *A repetat **de două ori**.* / *Curtea este **de trei ori** mai mare.*
+- **Atribut adverbial**, pe lângă un substantiv provenit din verb: *Cititul **de două ori** ajută memoria.*
 
 ---
 
-### B. NUMERALUL APROXIMATIV
+### B. EXPRIMAREA APROXIMĂRII
 
-Exprimă o cifră estimată: *vreo zece*, *circa douăzeci*, *aproximativ treizeci*, *la o sută*.
-- **Pleonasm interzis:** Nu se asociază doi termeni de aproximare (*în jur de vreo zece* este incorect; se spune *în jur de zece* sau *vreo zece*).
+- Cu un cuvânt ajutător: *vreo zece*, *circa douăzeci*, *aproximativ treizeci*, *la o sută de oameni*.
+- Cu două numerale legate prin cratimă: *doi-trei elevi*, *zece-cincisprezece zile*.
+- Ajunge un singur cuvânt de aproximare. Greșit: *în jur de vreo zece* / Corect: *în jur de zece* sau *vreo zece*
 
 ---
 
 ### C. VALORILE LUI *UN* ȘI *O*
 
-- **Numeral cardinal:** Când exprimă numărarea strictă sau este precedat de adverbe restrictive (*O studentă și doi băieți*; *Doar un copil a venit*).
-- **Articol nehotărât:** Când introduce un substantiv fără a insista pe număr (*O studentă mergea pe stradă*).
-- **Pronume personal (forma *o*):** Clitic de Acuzativ (*O cunosc pe Maria*; *a luat-o la fugă*).
-- **Adjectiv pronominal nehotărât:** În corelație binară (*O studentă citea, alta desena*).
+| Valoare | Exemplu | Test |
+| --- | --- | --- |
+| numeral cardinal | *Am mâncat **un** măr și două piersici.* / *Doar **o** elevă a venit.* | se opune altui număr; merge „un singur” |
+| articol nehotărât | *Am văzut **un** film.* | la plural devine *niște* |
+| adjectiv pronominal nehotărât | ***O** studentă citea, alta desena.* | în pereche cu *altul*, *alta* |
+| pronume personal (*o*) | ***O** cunosc pe Maria.* | = pe ea; complement direct |
+| verb auxiliar (*o*) | ***O** să plec mâine.* | formează viitorul |
+
+- În locuțiuni ca *a luat-o la fugă*, *o* nu are funcție sintactică.
+- *Unu* este numeral, *unul* este pronume nehotărât: *A venit **unu**, nu doi.* / *A venit **unul**, nu altul.*
+
+---
+
+### D. SCRIERE ȘI ACORD
+
+1. **Genul:** *doisprezece băieți*, *douăsprezece fete*; *douăzeci și doi de lei*, *douăzeci și două de pagini*.
+   - Greșit: *doisprezece fete*, *ora doisprezece* / Corect: *douăsprezece fete*, *ora douăsprezece*
+2. **Unu sau una la sfârșit:** *douăzeci și unu de elevi*, *douăzeci și una de eleve*.
+3. **Prepoziția *de*:** ne uităm la ultimele două cifre.
+   - 1–19: fără *de* — *nouăsprezece cărți*, *o sută paisprezece elevi*
+   - 20–99 și sutele, miile întregi: cu *de* — *douăzeci de cărți*, *o sută de elevi*
+4. **Forme corecte:** *paisprezece*, *șaisprezece*, *optsprezece*, *șaizeci*; *al optulea*, *al nouălea*.
+   - Greșit: *patrusprezece*, *șasesprezece*, *al optălea* / Corect: *paisprezece*, *șaisprezece*, *al optulea*
+5. **Întâi:** după substantiv rămâne neschimbat: *clasa întâi*, *clasei întâi*. Înainte se acordă: *întâia clasă*, *întâii clase*. Forma *clasa întâia* este familiară.
+6. **Ordinalele se acordă:** *etajul al doilea*, *clasa a doua*, *clasa a douăsprezecea*. Cu cifre: *al II-lea*, *a II-a*.
+
+---
+
+### E. CONFUZII FRECVENTE
+
+- *Am citit **o dată** poezia.* → numeral adverbial (o singură dată, nu de două ori)
+- *A fost **odată** un împărat.* → adverb (= cândva)
+- *1 Decembrie este **o dată** importantă.* → articol + substantiv (= zi din calendar)
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Doar o elevă a recitat poezia de trei ori, iar vreo zece colegi au ascultat-o.*
+
+- **o** (elevă) — numeral cardinal, valoare adjectivală, feminin, singular, nominativ; atribut adjectival. Adverbul *doar* arată că se numără.
+- **de trei ori** — numeral adverbial; circumstanțial de mod
+- **zece** — numeral cardinal, valoare adjectivală; atribut adjectival. *Vreo* este adverb și arată aproximarea.
+- **-o** (au ascultat-o) — pronume personal, acuzativ; complement direct
 
 ### `SES-S11` — S11 — Pronumele, partea I
 
@@ -1543,28 +3225,83 @@ Exprimă o cifră estimată: *vreo zece*, *circa douăzeci*, *aproximativ treize
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Pronumele personal este partea de vorbire flexibilă care desemnează persoanele participante la actul de comunicare (vorbitorul, interlocutorul sau persoana despre care se vorbește).
+- **Definiție:** Pronumele personal este partea de vorbire flexibilă care desemnează persoanele legate de comunicare: cine vorbește (persoana I), cu cine se vorbește (persoana a II-a), despre cine sau despre ce se vorbește (persoana a III-a).
 
 ---
 
-### A. PARADIGMA FLEXIONARĂ A PRONUMELUI PERSONAL
+### A. FORMELE PRONUMELUI PERSONAL
 
-1. **Nominativ:** *eu, tu, el / ea, noi, voi, ei / ele*.
-2. **Acuzativ:**
-   - Forme accentuate: *(pe) mine, (pe) tine, (pe) el / ea, (pe) noi, (pe) voi, (pe) ei / ele*.
-   - Forme neaccentuate (clitice): *mă, m-*; *te, te-*; *îl, l-, o*; *ne*; *vă, v-*; *îi, i-, le*.
-3. **Dativ:**
-   - Forme accentuate: *mie, ție, lui / ei, nouă, vouă, lor*.
-   - Forme neaccentuate (clitice): *îmi, mi-*; *îți, ți-*; *îi, i-*; *ne, ni-*; *vă, vi-*; *le, li-*.
-4. **Genitiv:** Are forme doar la persoana a III-a: *(al, a, ai, ale) lui / ei / lor*.
-5. **Vocativ:** *Tu!*, *Voi!*.
+| Nominativ | Acuzativ accentuat | Acuzativ neaccentuat | Dativ accentuat | Dativ neaccentuat |
+|---|---|---|---|---|
+| eu | (pe) mine | mă, m- | mie | îmi, mi |
+| tu | (pe) tine | te | ție | îți, ți |
+| el | (pe) el | îl, l- | lui | îi, i |
+| ea | (pe) ea | o | ei | îi, i |
+| noi | (pe) noi | ne | nouă | ne, ni |
+| voi | (pe) voi | vă, v- | vouă | vă, v-, vi |
+| ei | (pe) ei | îi, i- | lor | le, li |
+| ele | (pe) ele | le | lor | le, li |
+
+- **Genitiv:** numai la persoana a III-a: *(al, a, ai, ale) lui, ei, lor*.
+- **Vocativ:** numai la persoana a II-a: *tu!*, *voi!*
+- ***Dânsul, dânsa, dânșii, dânsele*** sunt tot pronume personale, de persoana a III-a.
 
 ---
 
-### B. VALORI SPECIALE ALE CLITICELOR
+### B. FUNCȚII SINTACTICE
 
-- **Dativul posesiv:** Cliticul de Dativ determină un substantiv și exprimă posesia (*Își spală mâinile*; *Rochia-ți e nouă*).
-- **Dativul etic:** Exprimă o nuanță afectivă sau participarea sufletească a vorbitorului, fără funcție sintactică (*Mi ți-l prinde și mi ți-l ceartă*).
+1. **Subiect:** ***Ea** a sosit prima.*
+2. **Nume predicativ:** *Câștigătorul este **el**.*
+3. **Complement direct:** ***Îl** ajut **pe el**.*
+4. **Complement indirect:** ***Îmi** spune **mie**.*
+5. **Complement prepozițional:** *Mă bazez **pe tine**.*
+6. **Complement de agent:** *Afișul a fost desenat **de ea**.*
+7. **Atribut pronominal:** *Părerea **lui** contează.* (genitiv) / *Cadoul **de la ea** mi-a plăcut.* (acuzativ) / ***I**-am cunoscut fratele.* (dativ posesiv: fratele lui sau al ei)
+8. **Circumstanțial:** *Am mers **la ei**.* (de loc) / *Din cauza **lui** am întârziat.* (de cauză) / *Aleargă mai repede **decât mine**.* (de mod)
+
+**Fără funcție sintactică** sunt vocativul (*Tu, vino aici!*) și dativul etic, care exprimă doar participarea afectivă: ***Mi ți**-l prinde și **mi ți**-l ceartă.*
+
+---
+
+### C. SCRIEREA CU CRATIMĂ
+
+| Pronume + verb | Alt cuvânt |
+|---|---|
+| ***I-a** dat cartea.* | ***Ia** cartea!* (verbul *a lua*) |
+| ***V-a** chemat.* | ***Va** veni.* (auxiliar de viitor) |
+| ***Ne-am** întâlnit.* | *Îmi este **neam**.* (rudă) |
+| ***L-a** văzut.* | *Merge **la** școală.* (prepoziție) |
+| ***M-ai** ajutat.* | ***Mai** vreau.* (adverb) |
+
+**Testul:** pune verbul la prezent. Dacă apare un pronume, scrii cu cratimă: *v-a chemat* → *vă cheamă*; *i-a dat* → *îi dă*. La fel se scrie *le-am spus* (*le spun*).
+
+---
+
+### D. GREȘELI FRECVENTE
+
+- Greșit: *mai înalt decât eu* / Corect: *mai înalt **decât mine***
+- Greșit: *Ajut pe el.* / Corect: ***Îl** ajut pe el.*
+- Greșit: *Iei au plecat.* / Corect: ***Ei** au plecat.* (*iei* este verb: *tu iei*)
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. ***ne, vă*:** ***Ne** vede.* (*pe cine?* → acuzativ, CD) / ***Ne** scrie.* (*cui?* → dativ, CI)
+2. ***îi*:** ***Îi** văd pe colegi.* (plural, CD) / ***Îi** scriu colegului.* (singular, CI)
+3. ***le*:** ***Le** văd pe colege.* (CD) / ***Le** scriu colegelor.* (CI)
+4. ***o*:** ***O** aștept.* (pronume: *pe ea*) / *Aștept **o** colegă.* (articol, lângă un substantiv)
+5. ***lui*:** *cartea **lui*** (pronume) / *cartea **lui** Ion* (articol, lângă un nume)
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*I-am spus Mariei / că o aștept lângă ei./*
+
+- **i-** — persoana a III-a singular, feminin, dativ, formă neaccentuată; complement indirect, dublat prin *Mariei*
+- **o** — persoana a III-a singular, feminin, acuzativ, formă neaccentuată; complement direct
+- **(lângă) ei** — persoana a III-a plural, masculin, acuzativ cu prepoziție, formă accentuată; circumstanțial de loc
 
 #### `LES-S11-02` — Pronumele personal de politețe
 
@@ -1575,27 +3312,81 @@ Exprimă o cifră estimată: *vreo zece*, *circa douăzeci*, *aproximativ treize
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Pronumele personal de politețe (reverențial) exprimă atitudinea de respect, deferență sau considerație a vorbitorului față de persoana căreia i se adresează sau despre care se vorbește.
+- **Definiție:** Pronumele personal de politețe (reverențial) arată respectul vorbitorului față de persoana cu care vorbește sau despre care vorbește. Are forme numai pentru persoanele a II-a și a III-a.
 
 ---
 
 ### A. FORMELE PRONUMELUI DE POLITEȚE
 
-1. **Persoana a II-a singular:**
-   - Nominativ-Acuzativ: *dumneata* (abreviat *d-ta*);
-   - Genitiv-Dativ: *dumitale* (abreviat *d-tale*).
-2. **Persoana a II-a plural / adresare formală:**
-   - *dumneavoastră* (abreviat *dv.*, *dvs.*, *d-voastră*) — este invariabil cazual.
-3. **Persoana a III-a:**
-   - *dumnealui* (masc. sg.), *dumneaei* (fem. sg.), *dumnealor* (masc./fem. pl.) — sunt invariabile cazual.
-   - *dumneasa* (G-D: *dumisale*).
+| Persoana | Nominativ-acuzativ | Genitiv-dativ | Abrevieri |
+|---|---|---|---|
+| a II-a sg. | dumneata | dumitale | d-ta, d-tale |
+| a II-a pl. | dumneavoastră | dumneavoastră | dv., dvs. (rar: d-voastră) |
+| a III-a sg. m. | dumnealui | dumnealui | d-lui |
+| a III-a sg. f. | dumneaei | dumneaei | — |
+| a III-a pl. | dumnealor | dumnealor | d-lor |
+
+- *Dumneavoastră* se folosește și pentru o singură persoană: *Dumneavoastră sunteți noul profesor?*
+- *Dumneasa* (genitiv-dativ *dumisale*) este o formă învechită.
+- DOOM 3 înregistrează și pronumele scrise cu literă mică și cu cratimă *domnia-ta, domnia-sa, domnia-voastră* (genitiv-dativ: *domniei-tale, domniei-sale, domniei-voastre*).
 
 ---
 
-### B. LOCUȚIUNI PRONOMINALE DE POLITEȚE
+### B. GRADE DE POLITEȚE
 
-Folosite în contexte protocolare sau oficiale:
-- *Domnia Sa*, *Domnia Ta*, *Domnia Voastră*, *Luminăția Sa*, *Măria Sa*, *Excelența Sa*, *Sfinția Sa*.
+1. **Fără marcă de politețe** (pronume personale): *tu, el, ea*
+2. **Politețe medie:** *dumneata, dumnealui, dumneaei*
+3. **Politețe ridicată:** *dumneavoastră, domnia-sa*
+4. **Adresare oficială sau solemnă:** locuțiuni pronominale de politețe
+
+**Locuțiunile pronominale de politețe** se scriu cu majusculă la ambele cuvinte: *Excelența Voastră* (ambasadori, miniștri), *Majestatea Sa* (regi), *Sfinția Sa* (fețe bisericești), *Măria Ta* (domnitori, în texte istorice). După DOOM 3, *Domnia Sa*, scris astfel, se referă la un domnitor sau la un boier; pentru o persoană de astăzi se scrie *domnia-sa*.
+
+---
+
+### C. ACORDUL
+
+- *Dumneavoastră* cere verbul la **persoana a II-a plural**, chiar dacă vorbim cu o singură persoană: *Dumneavoastră **sunteți** directorul?*
+- *Dumneata* cere **persoana a II-a singular**: *Dumneata **ești** vecinul nostru.*
+- *Dumnealui, dumneaei* cer **persoana a III-a singular**: *Dumneaei **este** medic.*
+- Adjectivul arată genul și numărul real: *Sunteți **mulțumit**, domnule?* / *Sunteți **mulțumită**, doamnă?* / *Sunteți **mulțumiți**, domnilor?*
+
+---
+
+### D. FUNCȚII SINTACTICE
+
+1. **Subiect:** ***Dumnealui** a semnat.*
+2. **Nume predicativ:** *Câștigătoarea este **dumneaei**.*
+3. **Complement direct:** *Vă caut **pe dumneavoastră**.*
+4. **Complement indirect:** *Ți-am scris **dumitale**.*
+5. **Complement prepozițional:** *Contez **pe dumneavoastră**.*
+6. **Atribut pronominal genitival:** *Părerea **dumneaei** contează.*
+
+---
+
+### E. GREȘELI FRECVENTE
+
+- Greșit: *Dumneavoastră este martor.* / Corect: *Dumneavoastră **sunteți** martor.*
+- Greșit: *Dumneavoastră a semnat?* / Corect: *Dumneavoastră **ați** semnat?*
+- Greșit: *Dumneata sunteți amabil.* / Corect: *Dumneata **ești** amabil.* sau *Dumneavoastră **sunteți** amabil.*
+
+---
+
+### F. CONFUZII FRECVENTE
+
+1. ***cartea dumneavoastră* / *cartea voastră*:** *dumneavoastră* este pronume în genitiv (atribut pronominal), iar *voastră* este adjectiv posesiv (atribut adjectival). **Testul:** pune substantivul la plural: *cărțile **dumneavoastră*** (neschimbat), dar *cărțile **voastre***.
+2. ***dumnealui* / *dânsul*:** *dumnealui* este pronume de politețe; *dânsul* este pronume personal.
+3. ***Vă** rog*: forma neaccentuată *vă* aparține pronumelui personal *voi*, folosit aici în adresarea politicoasă.
+
+---
+
+### G. MODEL DE ANALIZĂ
+
+*Dumneavoastră le-ați mulțumit părinților dumnealui.*
+
+- **dumneavoastră** — pronume personal de politețe, persoana a II-a plural, nominativ; subiect
+- **ați mulțumit** — predicat verbal, persoana a II-a plural, acordat cu subiectul
+- **le-... părinților** — complement indirect, dublat prin *le-*
+- **dumnealui** — pronume personal de politețe, persoana a III-a singular, masculin, genitiv; atribut pronominal genitival (*ai cui părinți?*)
 
 #### `LES-S11-03` — Pronumele reflexiv
 
@@ -1606,26 +3397,83 @@ Folosite în contexte protocolare sau oficiale:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Pronumele reflexiv arată că acțiunea săvârșită de subiect se răsfrânge asupra lui însuși sau că subiectul participă intens la acțiune.
+- **Definiție:** Pronumele reflexiv însoțește un verb și are aceeași persoană și același număr cu subiectul lui. Arată, de obicei, că acțiunea se întoarce asupra subiectului: *Copilul **se** spală.*
 
 ---
 
-### A. PARTICULARITĂȚI MORFOLOGICE
+### A. FORMELE PRONUMELUI REFLEXIV
 
-- Are forme proprii **doar pentru persoana a III-a**:
-  - Acuzativ: forma accentuată *pe sine*; forme neaccentuate *se, s-, -se, -s-*.
-  - Dativ: forma accentuată *sie / sieși*; forme neaccentuate *își, și-, -și*.
-- Pentru persoanele I și II împrumută formele neaccentuate ale pronumelui personal (*mă, te, ne, vă* la Acuzativ; *îmi, îți, ne, vă* la Dativ). Se recunoaște prin faptul că are aceeași persoană și același număr cu verbul (*Eu mă spăl* = reflexiv; *El mă vede* = personal).
+Are numai două cazuri, acuzativ și dativ. Forme proprii există **doar la persoana a III-a**, aceleași la singular și la plural. La persoanele I și a II-a se folosesc formele pronumelui personal.
+
+| Persoana | Acuzativ neaccentuat | Dativ neaccentuat |
+|---|---|---|
+| I sg. | mă, m- | îmi, mi |
+| a II-a sg. | te | îți, ți |
+| a III-a sg. și pl. | **se, s-** | **își, și** |
+| I pl. | ne | ne, ni |
+| a II-a pl. | vă, v- | vă, v-, vi |
+
+**Forme accentuate la persoana a III-a:** acuzativ *(pe, la, cu) sine*; dativ *sie, sieși*.
 
 ---
 
-### B. FUNCȚII SINTACTICE
+### B. REFLEXIV SAU PERSONAL?
 
-1. **Cu funcție sintactică (reflexiv obiectiv):**
-   - Complement direct în Acuzativ: *El se laudă pe sine.*
-   - Complement indirect în Dativ: *Își acordă o șansă.*
-   - Atribut pronominal în Dativ posesiv: *Își spală mâinile.*
-2. **Fără funcție sintactică:** Când este doar marcă a diatezei reflexive (*se gândește*, *se miră*, *se aude un cântec*, *se știe adevărul*).
+- *(Eu) **mă** spăl.* → reflexiv: *eu* și *mă* numesc aceeași persoană
+- *(El) **mă** strigă.* → personal: *el* și *mă* numesc persoane diferite
+
+**Testul:** treci pronumele la persoana a III-a.
+- Apare *se* sau *își* → reflexiv: *Mă spăl* → *El **se** spală*; *Îmi cumpăr o carte* → *El **își** cumpără o carte*.
+- Apare *îl, o, îi, le* → personal: *Mă strigă* → ***Îl** strigă*; *Îmi cumperi o carte* → ***Îi** cumperi o carte*.
+
+---
+
+### C. CU FUNCȚIE SINTACTICĂ
+
+1. **Complement direct** (acuzativ): *Copilul **se** spală.* / *El **se** laudă **pe sine**.*
+2. **Complement indirect** (dativ): ***Își** acordă o șansă.*
+3. **Atribut pronominal** (dativ posesiv): ***Își** spală mâinile.* (= mâinile sale)
+4. **Complement prepozițional:** *Este mulțumit **de sine**.*
+5. **Atribut pronominal prepozițional:** *Încrederea **în sine** îl ajută.*
+
+Pronumele reflexiv nu poate fi subiect, pentru că nu are nominativ.
+
+---
+
+### D. FĂRĂ FUNCȚIE SINTACTICĂ
+
+1. **Face parte din verb:** *a se gândi, a se mira, a se teme, a-și aminti*. *Ana **se** gândește la vacanță.*
+2. **Arată pasivul:** ***Se** construiește un pod.* (= este construit)
+3. **Arată impersonalul:** ***Se** știe / că munca ajută./*
+
+**Testul pentru *se*:** încearcă să adaugi *pe sine* sau, la mai multe persoane, *unul pe altul*. *Se laudă **pe sine*** este posibil → are funcție. *Se gândește pe sine* nu este posibil → *se* nu are funcție.
+
+---
+
+### E. SCRIEREA CORECTĂ
+
+| Pronume reflexiv | Alt cuvânt |
+|---|---|
+| ***S-a** dus acasă.* | *casa **sa*** (adjectiv posesiv) |
+| ***S-au** întors.* | *azi **sau** mâine* (conjuncție) |
+| ***Și-a** luat haina.* | *A cântat **și a** dansat.* (conjuncție + auxiliar) |
+| ***S-ar** duce la mare.* | *Copiii **sar** coarda.* (verb) |
+
+- Greșit: *Șia pierdut cheile.* / Corect: ***Și-a** pierdut cheile.*
+- Greșit: *Sa supărat.* / Corect: ***S-a** supărat.*
+
+**Testul:** la prezent, pronumele rămâne: *s-a dus* → *se duce*; *și-a luat* → *își ia*.
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Radu și-a luat ghiozdanul / și s-a gândit numai la sine./*
+
+- **și-** (*a luat*) — pronume reflexiv, persoana a III-a singular, dativ, formă neaccentuată; atribut pronominal al lui *ghiozdanul* (*al cui ghiozdan?*)
+- **și** — conjuncție coordonatoare; nu este pronume
+- **s-** — pronume reflexiv, persoana a III-a singular, acuzativ, formă neaccentuată; face parte din verbul *a se gândi*, fără funcție sintactică
+- **(la) sine** — pronume reflexiv, persoana a III-a singular, acuzativ, formă accentuată; complement prepozițional
 
 #### `LES-S11-04` — Pronumele și adjectivul pronominal posesiv
 
@@ -1636,26 +3484,83 @@ Folosite în contexte protocolare sau oficiale:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Pronumele posesiv înlocuiește atât numele posesorului, cât și numele obiectului posedat, exprimând raportul de apartenență.
+- **Definiție:** Pronumele posesiv ține locul numelui posesorului și al obiectului posedat: *Caietul tău e aici, **al meu** e acasă.* (*al meu* = caietul care îmi aparține). Când stă pe lângă un substantiv, devine **adjectiv pronominal posesiv**: *caietul **meu***.
 
 ---
 
-### A. FORMELE PRONUMELUI ȘI ADJECTIVULUI POSESIV
+### A. FORMELE POSESIVULUI
 
-1. **Un posesor:**
-   - Un obiect: *al meu / a mea*, *al tău / a ta*, *al său / a sa*;
-   - Mai multe obiecte: *ai mei / ale mele*, *ai tăi / ale tale*, *ai săi / ale sale*.
-2. **Mai mulți posesori:**
-   - Un obiect: *al nostru / a noastră*, *al vostru / a voastră*;
-   - Mai multe obiecte: *ai noștri / ale noastre*, *ai voștri / ale voastre*.
-- Pentru persoana a III-a mai mulți posesori se folosește pronumele personal în Genitiv: *al lor, a lor, ai lor, ale lor*.
+| Posesorul | Masculin și neutru sg. | Feminin sg. | Masculin pl. | Feminin și neutru pl. |
+|---|---|---|---|---|
+| eu | al meu | a mea | ai mei | ale mele |
+| tu | al tău | a ta | ai tăi | ale tale |
+| el, ea | al său | a sa | ai săi | ale sale |
+| noi | al nostru | a noastră | ai noștri | ale noastre |
+| voi | al vostru | a voastră | ai voștri | ale voastre |
+
+- **Pentru mai mulți posesori de persoana a III-a** nu există posesiv. Se folosește pronumele personal în genitiv: *al lor, a lor, ai lor, ale lor*.
+- **Genitiv-dativ, adjectiv feminin singular:** *prietenei **mele***, *unei prietene **a mele***.
+- **Genitiv-dativ plural, pronume:** *alor mei, alor mele* (*Le-am scris **alor mei**.*).
 
 ---
 
-### B. ADJECTIVUL PRONOMINAL POSESIV
+### B. DUBLUL ACORD
 
-Când determină un substantiv devine adjectiv pronominal (atribut adjectival) și își pierde de regulă articolul posesiv: *colegul meu*, *cartea ta*, *părinții noștri*.
-- **Excepție cazuală:** După prepoziții de Genitiv (*în fața*, *în spatele*), adjectivul posesiv este la cazul **Acuzativ**: *în fața mea*, *în spatele tău*.
+- **Persoana și numărul** depind de **posesor**: *cartea **mea*** (a mea, a unuia singur) / *cartea **noastră*** (a mai multora).
+- **Genul, numărul și cazul** depind de **obiectul posedat**: *caietul **meu***, *cartea **mea***, *cărțile **mele***.
+
+---
+
+### C. PRONUME SAU ADJECTIV?
+
+**Testul:** caută substantivul determinat.
+- *Cartea **mea** e nouă.* → adjectiv (însoțește *cartea*); atribut adjectival
+- ***A mea** e nouă.* → pronume (ține locul substantivului); subiect
+
+**Articolul *al, a, ai, ale* apare și la adjectiv**, când:
+- substantivul este articulat nehotărât: *un coleg **al meu***;
+- între substantiv și posesiv stă alt cuvânt: *cartea aceasta **a mea***;
+- posesivul stă înainte (rar): ***ai mei** colegi*.
+
+---
+
+### D. FUNCȚII SINTACTICE
+
+**Adjectivul** este mereu **atribut adjectival**. **Pronumele** poate fi:
+1. **Subiect:** ***Al meu** a venit.*
+2. **Nume predicativ:** *Cartea este **a mea**.*
+3. **Complement direct:** *Caietul tău e aici; îl caut **pe al meu**.*
+4. **Complement indirect:** *Le-am scris **alor mei**.*
+5. **Complement prepozițional:** *Mă gândesc **la ai mei**.*
+6. **Atribut pronominal genitival:** *Părerea **alor mei** contează.*
+
+**Cazul după locuțiuni prepoziționale:** în *în fața **mea***, adjectivul se acordă cu *fața*, deci stă în **acuzativ**, nu în genitiv. În *în fața **lui***, *lui* este pronume personal în genitiv.
+
+---
+
+### E. GREȘELI FRECVENTE
+
+- Greșit: *noștrii, voștrii* / Corect: ***noștri, voștri*** (cu un singur *i*)
+- Greșit: *unei prietene a mea* / Corect: *unei prietene **a mele***
+- Greșit: *niște colegi al meu* / Corect: *niște colegi **ai mei***
+- Greșit: *Elevii au venit cu părinții săi.* / Corect: *Elevii au venit cu părinții **lor**.* (mai mulți posesori)
+
+---
+
+### F. CONFUZII FRECVENTE
+
+1. ***său* / *lui, ei*:** *său* este adjectiv posesiv și se acordă (*fratele **său***, *sora **sa***). *Lui, ei, lor* sunt pronume personale în genitiv și nu se schimbă (*fratele **ei***, *sora **ei***). Funcția: atribut adjectival / atribut pronominal genitival.
+2. **Claritatea:** *său* nu arată genul posesorului, dar *lui* și *ei* îl arată: *fratele **ei*** (al Anei).
+3. ***sa* / *s-a*:** *mama **sa*** / ***s-a** dus*. ***săi* / *să-i*:** *frații **săi*** / *vreau **să-i** spun*.
+
+---
+
+### G. MODEL DE ANALIZĂ
+
+*Colega mea și-a pierdut stiloul, așa că i l-am dat pe al meu.*
+
+- **mea** — adjectiv pronominal posesiv, persoana I, un singur posesor, feminin, singular, nominativ; atribut adjectival al lui *colega*
+- **(pe) al meu** — pronume posesiv, persoana I, un singur posesor, neutru (= stiloul), singular, acuzativ cu prepoziția *pe*; complement direct, dublat prin *l-*
 
 #### `LES-S11-05` — Pronumele și adjectivul pronominal demonstrativ
 
@@ -1666,24 +3571,80 @@ Când determină un substantiv devine adjectiv pronominal (atribut adjectival) �
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Pronumele demonstrativ indică apropierea, depărtarea, identitatea sau diferențierea obiectului denumit în raport cu vorbitorul în spațiu sau timp.
+- **Definiție:** Pronumele demonstrativ ține locul unui substantiv și arată apropierea, depărtarea, identitatea sau diferențierea față de alt obiect: ***Acesta** e mai bun.* Când stă pe lângă un substantiv și se acordă cu el, devine **adjectiv pronominal demonstrativ**: ***acest** caiet*.
 
 ---
 
-### A. CLASIFICAREA DEMONSTRATIVELOR
+### A. FELURI ȘI FORME
 
-1. **De apropiere:** *acesta, aceasta, aceștia, acestea* (G-D sg: *acestuia, acesteia*; pl: *acestora*). Forme populare: *ăsta, asta, ăștia, astea*.
-2. **De depărtare:** *acela, aceea, aceia, acelea* (G-D sg: *aceluia, aceleia*; pl: *acelora*). Forme populare: *ăla, aia, ăia, alea*.
-3. **De identitate:** *același, aceeași, aceiași, aceleași* (G-D: *aceluiași, aceleiași*).
-4. **De diferențiere:** *celălalt, cealaltă, ceilalți, celelalte* (G-D: *celuilalt, celeilalte*).
+| Felul | M. sg. | F. sg. | M. pl. | F. pl. | G-D sg. (m. / f.) | G-D pl. |
+|---|---|---|---|---|---|---|
+| de apropiere | acesta | aceasta | aceștia | acestea | acestuia / acesteia | acestora |
+| de depărtare | acela | aceea | aceia | acelea | aceluia / aceleia | acelora |
+| de identitate | același | aceeași | aceiași | aceleași | aceluiași / aceleiași | acelorași |
+| de diferențiere | celălalt | cealaltă | ceilalți | celelalte | celuilalt / celeilalte | celorlalți / celorlalte |
+
+- Neutrul are la singular forma de masculin, iar la plural, forma de feminin.
+- **Forme familiare:** *ăsta, asta, ăștia, astea*; *ăla, aia, ăia, alea*.
+- *Asta* și *aceasta* pot avea sens neutru, de „lucrul acesta”: ***Asta** e sigur.*
 
 ---
 
-### B. ADJECTIVUL PRONOMINAL DEMONSTRATIV
+### B. LOCUL ADJECTIVULUI DEMONSTRATIV
 
-Când însoțește un substantiv și se acordă cu acesta devine adjectiv demonstrativ (atribut adjectival):
-- Postpus: *băiatul acesta*, *fata aceea*;
-- Antepus (cu formă scurtată): *acest băiat*, *acea fată*.
+La apropiere și la depărtare, forma se schimbă după loc:
+
+| Înaintea substantivului | După substantiv |
+|---|---|
+| *acest elev, această fată* | *elevul acesta, fata aceasta* |
+| *acel elev, acea fată* | *elevul acela, fata aceea* |
+| *acestei fete, acelor elevi* | *fetei acesteia, elevilor acelora* |
+
+După substantiv se folosește forma lungă, cu *-a*, iar substantivul este articulat hotărât. Demonstrativul se acordă și în **caz**: *inginerului **acestuia***, nu *inginerului acesta*.
+
+---
+
+### C. FUNCȚII SINTACTICE
+
+**Adjectivul** este **atribut adjectival**. **Pronumele** poate fi:
+1. **Subiect:** ***Acela** a câștigat.*
+2. **Nume predicativ:** *Răspunsul corect este **acesta**.*
+3. **Complement direct:** *Îl aleg **pe acesta**.*
+4. **Complement indirect:** *I-am scris **aceluia**.*
+5. **Complement prepozițional:** *Mă gândesc **la aceasta**.*
+6. **Atribut pronominal genitival:** *Ideea **celuilalt** e mai bună.*
+
+---
+
+### D. GREȘELI FRECVENTE
+
+- Greșit: *aceeași elevi* / Corect: ***aceiași** elevi* (masculin plural)
+- Greșit: *aceiași fată* / Corect: ***aceeași** fată* (feminin singular)
+- Greșit: *mama aceleași fete* (când e vorba de o singură fată) / Corect: *mama **aceleiași** fete*
+- Greșit: *părerea aceloraș elevi* / Corect: *părerea **acelorași** elevi*
+- Greșit: *fetei aceasta* / Corect: *fetei **acesteia***
+
+**Pe scurt:** *aceeași* = una singură, *aceiași* = mai mulți, *aceleași* = mai multe, *aceleiași* = genitiv-dativ, una singură.
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Pronume sau adjectiv?** ***Aceștia** au plecat.* (pronume, subiect) / ***Acești** copii au plecat.* (adjectiv, atribut adjectival)
+2. ***aceea* / *acea*:** *fata **aceea***, ***Aceea** e sora mea* / ***acea** fată* (numai înaintea substantivului)
+3. ***cel*:**
+   - *Elevul **cel** harnic reușește.* → articol demonstrativ (leagă adjectivul de substantiv)
+   - ***Cel** de dincolo e mai bun.* → pronume demonstrativ (= *acela*)
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Aceleiași eleve i-am dat cartea aceasta, iar aceluia, un caiet.*
+
+- **aceleiași** — adjectiv pronominal demonstrativ de identitate, feminin, singular, dativ, acordat cu *eleve*; atribut adjectival
+- **aceasta** — adjectiv pronominal demonstrativ de apropiere, așezat după substantiv, feminin, singular, acuzativ, acordat cu *cartea*; atribut adjectival
+- **aceluia** — pronume demonstrativ de depărtare, masculin, singular, dativ; complement indirect
 
 ### `SES-S12` — S12 — Pronumele, partea a II-a
 
@@ -1711,10 +3672,10 @@ Când însoțește un substantiv și se acordă cu acesta devine adjectiv demons
 1. **Pronume nehotărâte simple:**
    - *unul, altul, atât, tot, mult, puțin*.
 2. **Pronume nehotărâte compuse:**
-   - Cu elementul **fie-**: *fiecare, fiecine, fiece*;
-   - Cu elementul **ori-**: *oricine, orice, oricare, oricât, oricineva*;
+   - Cu elementul **fie-**: *fiecare, fiecine* (*fiece* este numai adjectiv pronominal);
+   - Cu elementul **ori-**: *oricine, orice, oricare, oricât*;
    - Cu elementul **oare-**: *oarecine, oarece, oarecare*;
-   - Cu elementul **vre-**: *vreunul, vreuna, vreun, vreo*;
+   - Cu elementul **vre-**: *vreunul, vreuna* (*vreun, vreo* sunt numai adjective pronominale);
    - Cu particula postpusă **-va**: *cineva, ceva, careva, câtva*.
 3. **Locuțiuni pronominale nehotărâte:**
    - Grupuri stabile de cuvinte cu valoare de pronume nehotărât: *nu știu cine, nu știu ce, te miri cine, cine știe cine, cine știe ce, te miri ce*.
@@ -1737,7 +3698,7 @@ Când determină nemijlocit un substantiv și se acordă cu acesta în gen, num�
 - *Fiecare (pronume nehotărât, subiect) a primit o diplomă.*
 - *Fiecare elev (adjectiv pronominal nehotărât, atribut adjectival) a primit o diplomă.*
 - *Am citit **oarecare** cărți.* (adjectiv pronominal nehotărât).
-- *A plecat **fără nicio** ezitare.* (adjectiv).
+- *A plecat fără **vreo** ezitare.* (adjectiv pronominal nehotărât).
 
 ---
 
@@ -1745,7 +3706,7 @@ Când determină nemijlocit un substantiv și se acordă cu acesta în gen, num�
 
 1. **Subiect:** *Cineva a bătut la ușă.*
 2. **Nume predicativ:** *El a devenit altul.*
-3. **Complement direct:** *Am văzut pe oricine a trecut.*
+3. **Complement direct:** *Am întâlnit pe cineva cunoscut.*
 4. **Complement indirect:** *I-am povestit fiecăruia întâmplarea.*
 5. **Atribut pronominal genitival:** *Părerile unora au fost utile.*
 
@@ -1762,7 +3723,7 @@ Când determină nemijlocit un substantiv și se acordă cu acesta în gen, num�
 
 ---
 
-### A. REGULA DUBLU NEGAȚIEI ÎN LIMBA ROMÂNĂ
+### A. REGULA DUBLEI NEGAȚII ÎN LIMBA ROMÂNĂ
 
 În limba română literară, pronumele negativ cere **în mod obligatoriu** ca predicatul propoziției să fie la **formă negativă** (însoțit de adverbul *nu* sau de alt formant negativ):
 - *Nimeni **nu a sosit** la gară.* (corect);
@@ -1849,7 +3810,7 @@ Funcția sintactică a pronumelui interogativ este identică cu a cuvântului ca
 - *— **Cine** a sosit? — **Elevul** a sosit.* (*elevul* = subiect → *cine* = **subiect**).
 - *— **Pe cine** admiri? — Pe **profesor** îl admir.* (*pe profesor* = complement direct → *pe cine* = **complement direct**).
 - *— **Cui** i-ai mulțumit? — **Prietenului** i-am mulțumit.* (*prietenului* = complement indirect → *cui* = **complement indirect**).
-- *— **A cui** este mașina? — A **vecinului**.* (*a vecinului* = atribut genitival → *a cui* = **atribut pronominal genitival**).
+- *— **A cui** este mașina? — A **vecinului**.* (*Mașina este a vecinului*: *a vecinului* = nume predicativ → *a cui* = **nume predicativ**).
 
 #### `LES-S12-04` — Pronumele și adjectivul pronominal relativ
 
@@ -1860,25 +3821,80 @@ Funcția sintactică a pronumelui interogativ este identică cu a cuvântului ca
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Pronumele relativ are aceleași forme ca pronumele interogativ (*cine, ce, care, cât, cel ce, ceea ce*), dar funcționează ca element de relație (conector subordonator) la nivel de frază, având simultan funcție sintactică în propoziția subordonată pe care o introduce.
+- **Definiție:** Pronumele relativ leagă o propoziție subordonată de regenta ei și, în același timp, are funcție sintactică în subordonată: *Știu / **cine** a venit./*
 
 ---
 
-### A. DUBLUL ROL AL RELATIVULUI
+### A. FORMELE RELATIVULUI
 
-1. **Conector subordonator:** Leagă propoziția subordonată de regenta ei.
+| Nominativ-acuzativ | Genitiv-dativ | Observații |
+|---|---|---|
+| care | cărui(a), cărei(a), căror(a) | persoane și lucruri |
+| cine | cui | numai persoane; numai pronume |
+| ce | — | invariabil |
+| cât, câtă, câți, câte | câtor(a) (plural) | cantitate |
+| cel ce, cea ce, cei ce, cele ce | celui ce, celei ce, celor ce | compus, cu sensul „acela care” |
+| ceea ce | — | compus invariabil, cu sensul „lucrul care” |
+
+**Adjectiv pronominal relativ:** *care, ce, cât* pot însoți un substantiv. Atunci sunt atribute adjectivale: *Nu știu / **ce** carte citește./*
+
+---
+
+### B. DUBLUL ROL
+
+1. **Element de relație:** leagă subordonata de regentă.
 2. **Parte de propoziție în subordonată:**
-   - Subiect: *Știu / cine a venit./* (*cine* = subiect);
-   - Complement direct: *Iată cartea / pe care am citit-o./* (*pe care* = complement direct);
-   - Complement indirect: *Cunosc omul / căruia i-ai vorbit./* (*căruia* = complement indirect).
+   - Subiect: *Elevul / **care** a câștigat / e colegul meu./*
+   - Nume predicativ: *Nu știu / **cine** este el./*
+   - Complement direct: *Cartea / **pe care** am citit-o / mi-a plăcut./*
+   - Complement indirect: *Omul / **căruia** i-am scris / a răspuns./*
+   - Complement prepozițional: *Știu / **la ce** te gândești./*
+   - Atribut pronominal genitival: *Fata / **al cărei** frate cântă / e aici./*
+   - Circumstanțial de loc: *Satul / **în care** locuiesc / e mic./*
+
+**Cum afli funcția:** înlocuiește relativul cu substantivul pe care îl reia și lucrează numai cu subordonata: *pe care am citit-o* → *am citit **cartea*** → complement direct.
 
 ---
 
-### B. ACORDUL ÎNCRUCIȘAT LA GENITIV
+### C. *PE CARE*
 
-În structura *copilul a cărui mamă a venit*:
-- Forma pronumelui (*cărui*) se acordă în gen și număr cu posesorul anterior (*copilul*);
-- Articolul posesiv (*a*) se acordă în gen și număr cu obiectul posedat următor (*mamă*).
+- Când relativul *care* este complement direct, prepoziția *pe* este obligatorie, iar complementul se reia prin *îl, o, îi, le*: *filmul **pe care l**-am văzut*, *casele **pe care le**-am văzut*.
+- Când este subiect, *care* stă fără *pe*: *filmul **care** a început*.
+
+---
+
+### D. *AL CĂRUI, A CĂREI*
+
+- ***Al, a, ai, ale*** se acordă cu obiectul posedat, care urmează.
+- ***Cărui, cărei, căror*** se acordă cu posesorul, care se află înainte.
+- *fata **al cărei** frate* (*al* → *frate*; *cărei* → *fata*); *băiatul **a cărui** soră* (*a* → *soră*; *cărui* → *băiatul*)
+- După substantiv se folosește forma lungă, cu *-a*: *omul în casa **căruia** ai intrat*.
+
+---
+
+### E. GREȘELI FRECVENTE
+
+- Greșit: *cartea care am citit-o* / Corect: *cartea **pe care** am citit-o*
+- Greșit: *fata a cărui frate* / Corect: *fata **al cărei** frate*
+- Greșit: *ceeace, ceiace, ceea-ce* / Corect: ***ceea ce*** (două cuvinte, fără cratimă)
+- Greșit: *Cea ce spui e corect.* / Corect: ***Ceea ce** spui e corect.* (= lucrul pe care îl spui)
+
+---
+
+### F. CONFUZII FRECVENTE
+
+1. **Relativ sau interogativ?** ***Cine** a venit?* → interogativ (întrebare directă) / *Știu / **cine** a venit./* → relativ (leagă două propoziții)
+2. ***ceea ce* / *cea ce*:** ***Ceea ce** spui mă bucură.* (= lucrul pe care) / ***Cea ce** a câștigat e sora mea.* (= aceea care; mai obișnuit: *cea care*)
+3. ***ce* / *că*:** *Știu / **ce** vrei./* (pronume, CD: *vrei ceva*) / *Știu / **că** vii./* (conjuncție, fără funcție)
+
+---
+
+### G. MODEL DE ANALIZĂ
+
+*Colega / al cărei frate m-a ajutat / știe / ce carte caut./*
+
+- **al cărei** — pronume relativ, feminin, singular, genitiv; leagă atributiva de regentă; atribut pronominal genitival al lui *frate*. Articolul *al* se acordă cu *frate*, iar *cărei* se acordă cu *colega*.
+- **ce** — adjectiv pronominal relativ, invariabil, pe lângă *carte* (acuzativ); leagă completiva directă de regentă; atribut adjectival al lui *carte*
 
 #### `LES-S12-05` — Pronumele și adjectivul pronominal de întărire
 
@@ -1889,24 +3905,74 @@ Funcția sintactică a pronumelui interogativ este identică cu a cuvântului ca
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Pronumele și adjectivul pronominal de întărire subliniază persoana la care se referă, distingând-o de altele. În limba contemporană se utilizează aproape exclusiv ca **adjectiv pronominal de întărire**.
+- **Definiție:** Adjectivul pronominal de întărire subliniază persoana sau obiectul despre care se vorbește: *Directorul **însuși** ne-a felicitat.* (el, nu altcineva). Ca **pronume**, fără un cuvânt alăturat, este învechit. Astăzi se folosește ca **adjectiv pronominal**, pe lângă un substantiv sau un pronume.
 
 ---
 
-### A. PARADIGMA FORMELOR DE ÎNTĂRIRE
+### A. FORMELE DE ÎNTĂRIRE
 
-1. **Masculin singular:** *eu însumi*, *tu însuți*, *el însuși*.
-2. **Feminin singular:** *eu însămi*, *tu însăți*, *ea însăși* (la Genitiv-Dativ feminin: *mie însemi*, *ție înseți*, *fetei înseși*).
-3. **Masculin plural:** *noi înșine*, *voi înșivă*, *ei înșiși*.
-4. **Feminin plural:** *noi însene*, *voi însevă*, *ele însele / înseși*.
+| Persoana | Masculin | Feminin, nominativ-acuzativ | Feminin, genitiv-dativ |
+|---|---|---|---|
+| I sg. | eu însumi | eu însămi | mie însemi |
+| a II-a sg. | tu însuți | tu însăți | ție înseți |
+| a III-a sg. | el însuși | ea însăși | ei înseși |
+| I pl. | noi înșine | noi însene | nouă însene |
+| a II-a pl. | voi înșivă | voi însevă | vouă însevă |
+| a III-a pl. | ei înșiși | ele însele / înseși | lor însele / înseși |
+
+- **Forma se schimbă după caz numai la feminin singular:** *fata **însăși***, dar *fetei **înseși***. Masculinul rămâne la fel: *băiatul **însuși***, *băiatului **însuși***.
+- La feminin plural, persoana a III-a, sunt corecte ambele forme: *elevele **însele*** și *elevele **înseși***.
+- **Sfârșitul cuvântului arată persoana:** *-mi* (eu), *-ți* (tu), *-și* (el, ea, ei, ele), *-ne* (noi), *-vă* (voi).
 
 ---
 
-### B. ROL SINTACTIC
+### B. ACORDUL ȘI LOCUL
 
-Se acordă întotdeauna în gen, număr și caz cu substantivul sau pronumele determinat și îndeplinește funcția de **atribut adjectival**:
-- *Profesorul însuși a apreciat lucrarea.*
-- *Elevele însele au organizat evenimentul.*
+- Se acordă cu substantivul sau cu pronumele în **gen, număr și caz**, iar cu pronumele personal și în **persoană**.
+- Stă, de regulă, după pronume: *ea **însăși***. Pe lângă un substantiv poate sta înainte sau după: ***însuși** profesorul* / *profesorul **însuși***.
+- Poate însoți și pronumele reflexiv: *Se întreabă pe sine **însuși**.* / *Se întreabă pe sine **însăși**.* (după genul subiectului)
+
+---
+
+### C. FUNCȚIA SINTACTICĂ
+
+Este întotdeauna **atribut adjectival**, oricare ar fi funcția cuvântului pe care îl însoțește:
+1. Pe lângă un subiect: *Ana **însăși** a recunoscut.*
+2. Pe lângă un complement direct: *Am întrebat-o pe ea **însăși**.*
+3. Pe lângă un complement indirect: *I-am scris autoarei **înseși**.*
+4. Pe lângă un atribut: *Aceasta e părerea autorului **însuși**.*
+
+---
+
+### D. GREȘELI FRECVENTE
+
+- Greșit: *ea însuși* / Corect: *ea **însăși***
+- Greșit (spune o fată): *eu însumi* / Corect: *eu **însămi***
+- Greșit: *Mariei însăși* / Corect: *Mariei **înseși***
+- Greșit: *ei însuși au spus* / Corect: *ei **înșiși** au spus*
+- Greșit: *noi înșiși* / Corect: *noi **înșine***
+- Greșit: *voi înșiși* / Corect: *voi **înșivă***
+- Greșit: *copiilor însăși* / Corect: *copiilor **înșiși***
+
+**Cum alegi forma:** stabilește, pe rând, persoana, genul, numărul și, la feminin singular, cazul. Pentru *Mariei* ai persoana a III-a, feminin, singular, dativ → ***înseși***.
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. ***înseși* singular sau plural?** *Autoarei **înseși** i-a plăcut.* (singular, dativ) / *Autoarele **înseși** au venit.* (plural, nominativ)
+2. ***ei înseși* / *ei înșiși*:** *I-am spus **ei înseși**.* (unei femei, dativ) / *Au venit **ei înșiși**.* (mai mulți, nominativ)
+3. **De întărire sau reflexiv?** *El **însuși** gătește.* (adjectiv de întărire; se poate înlocui cu *chiar el*) / *El **se** laudă.* (pronume reflexiv, legat de verb)
+4. ***însuși* / *a-și însuși*:** *profesorul **însuși*** (accent pe *în-*) / *Vrea să-și **însușească** regula.* (verb: să o învețe bine)
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Eu însămi i-am dus directoarei înseși scrisoarea.* (vorbește o fată)
+
+- **însămi** — adjectiv pronominal de întărire, persoana I, feminin, singular, nominativ, acordat cu *eu*; atribut adjectival
+- **înseși** — adjectiv pronominal de întărire, persoana a III-a, feminin, singular, dativ, acordat cu *directoarei*; atribut adjectival
 
 ## `CUR-04` — 4. MORFOLOGIE — PĂRȚI DE VORBIRE NEFLEXIBILE
 
@@ -1929,32 +3995,79 @@ Se acordă întotdeauna în gen, număr și caz cu substantivul sau pronumele de
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Adverbul este partea de vorbire neflexibilă care determină un verb, un adjectiv sau un alt adverb, exprimând circumstanțe de loc, timp, mod, cauză, scop sau gradul unei însușiri.
+- **Definiție:** Adverbul este partea de vorbire neflexibilă care determină, de obicei, un verb (*merge **încet***), un adjectiv (***foarte** bun*) sau un alt adverb (***destul de** repede*). Arată locul, timpul, modul, uneori cauza sau scopul. Unele adverbe au grade de comparație.
 
 ---
 
-### A. CLASIFICAREA ADVERBELOR
+### A. CLASIFICARE
 
 1. **După structură:**
-   - Simple: *aici, acum, așa, bine, destul, ieri, mâine, sus, jos*.
-   - Compuse: *alaltăieri, astă-seară, devreme, deseori, nicicând, oricând*.
-   - Locuțiuni adverbiale: *din când în când, fără doar și poate, de-a curmezișul, pe neașteptate*.
-2. **După înțeles (semnificație):**
-   - De loc: *acolo, aproape, departe, sus, jos, pretutindeni*.
-   - De timp: *ieri, azi, mâine, curând, târziu, niciodată*.
-   - De mod: *agale, bine, repede, încet, abia, astfel*.
-3. **Adverbe predicative:** Pot alcătui singure predicat verbal când sunt urmate de conjuncțiile *că* sau *să*:
-   - *desigur, firește, probabil, pesemne, poate, bineînțeles*.
-   - *Desigur / că va veni./* (*desigur* = predicat verbal).
+   - simple: *aici, acum, bine, ieri, sus*
+   - compuse: *alaltăieri, astă-seară, deseori, oricând, niciodată*
+   - locuțiuni adverbiale: *din când în când, pe neașteptate, pe de rost, de jur împrejur*
+2. **După înțeles:**
+   - de loc: *aici, acolo, aproape, departe, pretutindeni*
+   - de timp: *azi, mâine, curând, târziu, niciodată*
+   - de mod: *bine, repede, agale, astfel, deloc*
+3. **După rolul în comunicare:**
+   - interogative: ***Unde** ai fost?*
+   - relative (leagă o subordonată): *Știu / **unde** ai fost./*
+   - nehotărâte: *cândva, undeva, cumva, oricând*
+   - negative: *niciodată, nicăieri, nicicum*
 
 ---
 
-### B. GRADELE DE COMPARAȚIE ALE ADVERBELOR
+### B. GRADELE DE COMPARAȚIE
 
-Adverbele de mod au aceleași grade de comparație ca adjectivele:
-- Pozitiv: *bine*;
-- Comparativ de superioritate: *mai bine*; de egalitate: *la fel de bine*; de inferioritate: *mai puțin bine*;
-- Superlativ relativ: *cel mai bine*; superlativ absolut: *foarte bine*, *extraordinar de bine*.
+- **Pozitiv:** *bine*
+- **Comparativ:** de superioritate *mai bine*; de egalitate *la fel de bine*; de inferioritate *mai puțin bine*
+- **Superlativ relativ:** *cel mai bine*, *cel mai puțin bine*
+- **Superlativ absolut:** *foarte bine, extraordinar de bine*
+
+Au grade multe adverbe de mod și unele de loc sau de timp: *mai departe, mai târziu*. **Nu au grade:** *acum, ieri, aici, astfel, deloc, complet, total*.
+
+---
+
+### C. FUNCȚII SINTACTICE
+
+1. **Circumstanțial de loc:** *Locuiește **aici**.*
+2. **Circumstanțial de timp:** ***Ieri** a plouat.*
+3. **Circumstanțial de mod:** *Scrie **frumos**.*
+4. **Circumstanțial de scop:** *A venit **înadins** ca să te vadă.*
+5. **Atribut adverbial:** *Cursul **de mâine** se amână.*
+6. **Nume predicativ:** *Aici totul e **altfel**.*
+7. **Predicat verbal** (adverbul predicativ, urmat de *că*): ***Desigur** / că va veni./* La fel: *firește, probabil, pesemne, poate, bineînțeles*. Fără *că*, nu mai este predicat: ***Probabil** va veni.*
+
+**Fără funcție sintactică:** *nu, mai, cam, chiar, doar, numai, tocmai, oare* și adverbul *și* (= de asemenea): ***Și** Ana vine.*
+
+---
+
+### D. GREȘELI FRECVENTE
+
+- Greșit: *Am decât două minute.* / Corect: *Am **doar** două minute.* sau *Nu am **decât** două minute.* (*decât* cu acest sens cere verb negativ)
+- Greșit: *S-a vindecat mai complet.* / Corect: *S-a vindecat **complet**.*
+- Greșit: *elevii cei mai bine pregătiți* / Corect: *elevii **cel** mai bine pregătiți* (*cel* ține de adverbul *bine* și nu se schimbă)
+- Greșit: *copii noi-născuți* / Corect: *copii **nou**-născuți*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Adverb sau adjectiv?** *Copiii cântă **frumos**.* (determină verbul → adverb) / *un cântec **frumos*** (determină substantivul → adjectiv). **Testul:** treci la plural sau la feminin; adjectivul se schimbă (*cântece **frumoase***), adverbul nu (*Fetele cântă **frumos***).
+2. **Adverb sau prepoziție?** *Cartea e **deasupra**.* (adverb) / *Cartea e **deasupra** caietului.* (prepoziție, urmată de genitiv)
+3. ***poate*:** ***Poate** / că vine./* (adverb predicativ) / *El **poate** / să vină./* (verbul *a putea*)
+4. ***odată* / *o dată*:** *A fost **odată** un rege.* (= cândva) / *Merg **o dată** pe lună.* (= o singură dată)
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Mâine vom pleca de acolo mult mai devreme.*
+
+- **mâine** — adverb de timp; circumstanțial de timp (*când?*)
+- **de acolo** — adverb de loc cu prepoziție; circumstanțial de loc (*de unde?*)
+- **mult** — adverb de mod; circumstanțial de mod pe lângă *mai devreme* (*cu cât?*)
+- **mai devreme** — adverb de timp, gradul comparativ de superioritate; circumstanțial de timp (*când?*)
 
 #### `LES-S13-02` — Prepoziția
 
@@ -1965,21 +4078,70 @@ Adverbele de mod au aceleași grade de comparație ca adjectivele:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Prepoziția este partea de vorbire neflexibilă auxiliară care leagă un atribut sau un complement de cuvântul pe care îl determină și impune cazul termenului subordonat.
+- **Definiție:** Prepoziția este partea de vorbire neflexibilă care leagă un atribut, un complement sau un circumstanțial de cuvântul determinat: *casă **de** piatră*, *merg **la** școală*. Pe lângă un substantiv sau un pronume, îi cere un anumit caz.
 
 ---
 
-### A. REGIMUL CAZUAL AL PREPOZIȚIILOR
+### A. CLASIFICARE DUPĂ STRUCTURĂ
 
-1. **Prepoziții care cer Acuzativul (cele mai numeroase):**
-   - *cu, de, din, spre, în, la, pe, pentru, sub, peste, prin, după, fără, spre, între*.
-   - Locuțiuni: *față de, în loc de, alături de, împreună cu*.
-2. **Prepoziții care cer Genitivul:**
-   - Provenite din adverbe articulate: *deasupra, dedesubtul, înaintea, înapoia, împrejurul, contra, împotriva*.
-   - Locuțiuni prepoziționale: *în fața, în spatele, din cauza, din pricina, în scopul, în ciuda, în pofida*.
-3. **Prepoziții care cer Dativul:**
-   - *grație, mulțumită, datorită, conform, contrar, potrivit, aidoma, asemenea*.
-   - *Exemplu:* *Datorită efortului său a câștigat.*
+1. **Simple:** *la, pe, de, cu, în, sub, spre, fără, pentru, contra*
+2. **Compuse:**
+   - scrise în cuvinte separate: *de la, de pe, de lângă, pe la, până la*
+   - scrise într-un cuvânt: *dintre, dinspre, despre, înspre, printre*
+3. **Locuțiuni prepoziționale:** *în fața, din cauza, în ciuda, de-a lungul, față de, împreună cu, în loc de*
+
+---
+
+### B. CAZUL CERUT
+
+| Cazul | Prepoziții și locuțiuni | Exemplu |
+|---|---|---|
+| **Acuzativ** | *la, pe, de, cu, din, în, spre, sub, peste, prin, pentru, după, fără, între*; *față de, alături de, împreună cu, în loc de, înainte de, conform cu* | *Vine cu **trenul**.* |
+| **Genitiv** | *asupra, deasupra, dedesubtul, înaintea, înapoia, împrejurul, contra, împotriva*; *în fața, în spatele, din cauza, din pricina, în ciuda, în pofida, în timpul* | *Stă în fața **școlii**.* |
+| **Dativ** | *datorită, mulțumită, grație, conform, contrar, potrivit, asemenea, aidoma* | *A reușit datorită **muncii**.* |
+
+- **Testul genitiv sau dativ:** adaugă un al doilea substantiv. La genitiv apare *al, a, ai, ale*: *din cauza ploii și **a vântului***. La dativ, nu: *datorită muncii și **talentului***.
+- Înaintea unui verb la infinitiv sau la supin ori a unui adverb, prepoziția nu cere caz: *fără a **saluta***, *mașină de **scris***, *cursul de **ieri***.
+- După o prepoziție cu acuzativul, substantivul fără determinant stă, de regulă, nearticulat: *pe **masă***, dar *pe **masa** rotundă*. Prepoziția *cu* face adesea excepție: *cu **trenul***.
+
+---
+
+### C. ROLUL ÎN PROPOZIȚIE
+
+Prepoziția **nu are funcție sintactică proprie**. Se analizează împreună cu grupul pe care îl introduce. Aceeași prepoziție apare la funcții diferite:
+- *Mă gândesc **la mare**.* → complement prepozițional
+- *Merg **la mare**.* → circumstanțial de loc
+- *Vacanța **la mare** a fost scurtă.* → atribut
+
+---
+
+### D. GREȘELI FRECVENTE
+
+- Greșit: *conform legea* / Corect: *conform **legii*** sau *conform **cu legea***
+- Greșit: *contrar cu așteptările* / Corect: *contrar **așteptărilor***
+- Greșit: *din cauza la ploaie* / Corect: *din cauza **ploii***
+- Greșit: *datorită muncii și a talentului* / Corect: *datorită muncii și **talentului***
+- **Recomandare de stil:** pentru un rezultat favorabil se preferă *datorită* (*Datorită antrenorului am câștigat*), iar pentru unul nefavorabil, *din cauza* (*Din cauza ceții am întârziat*).
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. ***până*:** *Merg **până la** gară.* (prepoziție) / *Aștept / **până** vii./* (conjuncție: introduce o propoziție)
+2. ***de*:** *casă **de** piatră* (prepoziție) / ***De** știam,/ veneam./* (conjuncție, = dacă)
+3. ***datorită* / *datorată*:** *A reușit **datorită** efortului.* (prepoziție) / *reușita **datorată** efortului* (adjectiv: *succesul **datorat***)
+4. ***mulțumită*:** ***Mulțumită** ție am terminat.* (prepoziție) / *Ana este **mulțumită**.* (adjectiv)
+5. ***înaintea* / *înainte*:** *Stă **înaintea** casei.* (prepoziție) / *Merge **înainte**.* (adverb)
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Din cauza ploii, elevii au așteptat până la prânz în fața școlii.*
+
+- **din cauza** — locuțiune prepozițională, cere genitivul; *din cauza ploii* = circumstanțial de cauză
+- **până la** — prepoziție compusă, cere acuzativul; *până la prânz* = circumstanțial de timp
+- **în fața** — locuțiune prepozițională, cere genitivul; *în fața școlii* = circumstanțial de loc
 
 ### `SES-S14` — S14 — Conjuncția și interjecția
 
@@ -2004,10 +4166,10 @@ Adverbele de mod au aceleași grade de comparație ca adjectivele:
 
 ### A. CLASIFICARE DUPĂ STRUCTURĂ
 
-1. **Conjuncții simple:** *și, nici, dar, iar, însă, ci, sau, ori, fie, dacă, de, că, să, căci, deși, încât*;
-2. **Conjuncții compuse:** *ca să, precum și, ca și*;
+1. **Conjuncții simple:** *și, nici, dar, iar, însă, ci, sau, ori, fie, dacă, de, că, să, căci*;
+2. **Conjuncții compuse:** *ca să, deși, încât, deoarece, fiindcă, întrucât*;
 3. **Locuțiuni conjuncționale:** Grupuri sudate de cuvinte cu rol de conjuncție:
-   - Coordonatoare: *precum și, nu numai... ci și, fie că... fie că*;
+   - Coordonatoare: *precum și, ca și, nu numai... ci și, fie că... fie că*;
    - Subordonatoare: *în timp ce, după ce, până să, din cauză că, pentru ca să, măcar că, cu toate că, fără să, ca și cum, în caz că*.
 
 ---
@@ -2017,11 +4179,11 @@ Adverbele de mod au aceleași grade de comparație ca adjectivele:
 #### 1. Conjuncții coordonatoare (leagă unități de pe același plan sintactic):
 - **Copulative:** leagă elemente asociative (*și, nici, precum și*);
 - **Adversative:** exprimă opoziția (*dar, iar, însă, ci*):
-  - **Regulă strictă de punctuație:** Înaintea conjuncțiilor adversative *dar, iar, însă, ci* **se pune întotdeauna virgulă** (*A învățat, dar nu a înțeles.*);
+  - **Punctuație:** La granița dintre termenii coordonați prin *dar, iar, însă, ci* se pune virgulă: *A învățat, dar nu a înțeles.* *Însă* aflat în interiorul propoziției nu se izolează automat: *El însă nu a venit*;
 - **Disjunctive:** exprimă alegerea sau excluderea (*sau, ori, fie*):
   - Dacă sunt repetate (*sau... sau*, *fie... fie*), se despart prin virgulă;
 - **Conclusive:** exprimă urmarea sau concluzia firească (*deci, așadar, prin urmare*):
-  - Se despart întotdeauna prin virgule în enunț.
+  - Punctuația depinde de poziție și de integrarea în enunț: *A învățat, deci știe*, dar *Trebuie deci să plecăm*. Nu orice apariție a lui *deci* se izolează prin virgule.
 
 #### 2. Conjuncții subordonatoare (leagă o propoziție subordonată de regenta ei):
 - **Nespecializate (pot introduce mai multe tipuri de subordonate):**
@@ -2056,7 +4218,7 @@ Adverbele de mod au aceleași grade de comparație ca adjectivele:
 
 1. **Interjecții propriu-zise:**
    - Exprimă stări sufletești și emoții: *ah!, oh!, vai!, aoleu!, uf!, brr!, bravo!*;
-   - Exprimă un îndemn sau o manifestare de voință: *hai!, haide!, ho!, stop!, nani!, marș!, păcat!*;
+   - Exprimă un îndemn sau o manifestare de voință: *hai!, haide!, ho!, stop!, nani!, marș!*;
    - De adresare și atragere a atenției: *măi!, băi!, bre!, hei!, sst!, psst!*.
 2. **Interjecții onomatopeice (onomatopee):**
    - Reproduc zgomote din natură: *poc!, trosc!, pleosc!, buf!, pic-pic!, zbrrr!, bum!, ham-ham!, miau!*.
@@ -2069,7 +4231,7 @@ Adverbele de mod au aceleași grade de comparație ca adjectivele:
 
 Deși multe interjecții sunt echivalente cu o propoziție neanalizabilă (enunț de sine stătător), unele pot îndeplini funcții sintactice clasice:
 1. **Predicat verbal (interjecție predicativă):**
-   - *Iată casa bunicilor!* (predicat verbal = se află);
+   - *Iată casa bunicilor!* (predicat verbal = privește; *casa* = complement direct);
    - *Pupăza zbrrr! pe o creangă.* (predicat verbal = a zburat);
    - *Pisica haț! pe șoarece.* (predicat verbal = a prins);
    - *Hai mai repede la școală!* (predicat verbal = mergi).
@@ -2080,8 +4242,8 @@ Deși multe interjecții sunt echivalente cu o propoziție neanalizabilă (enun�
    - *Am auzit **poc!** în curte.* (*ce am auzit?*);
    - *Și-a auzit **trosc!** la încheietură.*
 4. **Subiect:**
-   - *S-a auzit un **mor-mor** în tufiș.* (*ce s-a auzit?*);
-   - *Din cer răsună un **bum!** asurzitor.*
+   - *Se aude **mor-mor** în tufiș.* (*ce se aude?*);
+   - *Din cer răsună **bum!***
 5. **Circumstanțial de mod:**
    - *Mergem **hopa-hopa** pe drumul pietruit.* (*cum mergem?*).
 
@@ -2140,16 +4302,9 @@ Deși multe interjecții sunt echivalente cu o propoziție neanalizabilă (enun�
    - *Spectacolul **este** de două ore.* (PV = durează).
 2. **Copulativ (formează PN):** Când leagă subiectul de numele predicativ:
    - *Prietenul meu **este medic**.* (PN = copulativ + nume predicativ).
-3. **Auxiliar:** Ajută la formarea timpurilor compuse (viitor anterior, conjunctiv perfect, condițional perfect, diateza pasivă):
+3. **Auxiliar:** Ajută la formarea timpurilor compuse (viitor anterior, conjunctiv perfect, condițional perfect) și a diatezei pasive:
    - *Voi **fi** terminat tema.* (auxiliar pentru viitor anterior).
    - *Casa a **fost** construită.* (auxiliar pentru diateza pasivă).
-
-
-
-- **tip:** material suplimentar
-- **parent:** `SES-S15-PRED`
-- **status:** `supplementary`
-- **source:** [[MOR-006]], [[SIN-001]]
 
 #### `LES-S15-PRED-01` — Predicativa
 
@@ -2164,7 +4319,7 @@ Deși multe interjecții sunt echivalente cu o propoziție neanalizabilă (enun�
 
 ---
 
-### A. TERMENI REGENTI (VERBELE COPULATIVE)
+### A. TERMENI REGENȚI (VERBELE COPULATIVE)
 
 Regenta conține întotdeauna un **verb copulativ incomplet**, care are deja subiect (exprimat sau subînțeles), dar îi lipsește numele predicativ:
 1. *a fi:* *Dorința lui a fost / să devină medic./*
@@ -2203,65 +4358,22 @@ Regenta conține întotdeauna un **verb copulativ incomplet**, care are deja sub
 
 ---
 
-### D. TOPICĂ ȘI PUNCTUAȚIE (REGULĂ ABSOLUTĂ)
+### D. TOPICĂ ȘI PUNCTUAȚIE
 
-- Propoziția predicativă stă de regulă **după verbul copulativ regent** și **NU se desparte NICIODATĂ prin virgulă** de acesta, deoarece formează împreună un predicat nominal indisolubil:
+- Propoziția predicativă stă de regulă **după verbul copulativ regent** și **nu se desparte prin virgulă** de acesta când legătura este directă:
   - *Visul lui este / să zboare cu avionul./* (fără virgulă!).
 - Chiar și atunci când este antepusă (caz rar, stilistic), nu se desparte prin virgulă dacă legătura este directă (*Ce am fost / sunt și acum.*).
 
 ---
 
-### E. CONFUSII FRECVENTE: PREDICATIVĂ vs. SUBIECTIVĂ
+### E. CONFUZII FRECVENTE: PREDICATIVĂ vs. SUBIECTIVĂ
 
 Cea mai frecventă greșeală este confuzia dintre Predicativă (PR) și Subiectivă (SB) pe lângă verbul *a fi*:
 - **Dacă verbul copulativ din regentă ARE SUBIECT** (în regentă sau dedus din acord), subordonata este **PREDICATIVĂ**:
   - ***Problema (subiect)** este / că nu avem timp./ (PR)*
-  - ***Eu (subiect inclus)** sunt / cine trebuie./ (PR)*
+  - ***Eu (subiect)** sunt / cine trebuie./ (PR)*
 - **Dacă verbul *a fi* din regentă NU ARE SUBIECT** (este impersonal), subordonata este **SUBIECTIVĂ**:
-  - *E bine / că ai venit./ (SB)* (*e bine* = expresie impersonală; *că ai venit* este subiectul logic).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S15-PRED`
-- **status:** `planned`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Predicativa (PD) este propoziția subordonată care îndeplinește în frază funcția de **nume predicativ** al verbului copulativ din regentă.
-
----
-
-### A. STRUCTURA PREDICATIVEI
-
-**Predicatul nominal** este alcătuit din:
-1. Verb copulativ în regentă (*a fi*, *a deveni*, *a rămâne*, *a părea*, *a ajunge*, *a se face*, *a însemna*, *a se numi*);
-2. Propoziția predicativă ține locul numelui predicativ.
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Conjuncții subordonatoare: *că*, *să*, *ca... să*, *dacă*.
-- Pronume/adjective relative: *cine*, *ce*, *care*, *câți*, *câte*.
-- Adverbe relative: *unde*, *când*, *cum*, *cât*.
-
----
-
-### C. EXEMPLE
-
-1. *Visul meu / este să ajung doctor./* (PD introdusă prin *să*)
-2. *Impresia mea / este că a greșit./* (PD introdusă prin *că*)
-3. *Prietenul meu / este cine mă ajută la nevoie./* (PD introdusă prin *cine*)
-4. *Problema / este unde vom dormi./* (PD introdusă prin *unde*)
-
----
-
-### D. TOPICĂ ȘI PUNCTUAȚIE
-
-- De regulă **nu se desparte prin virgulă** de regentă când este postpusă;
-- Când este antepusă și reluată printr-un demonstrativ, se desparte: *Ceea ce mi-ai spus / aceea este adevărul.*
+  - *E bine / că ai venit./ (SB)* (*e bine* = expresie impersonală; *că ai venit* este subiectul, exprimat printr-o propoziție).
 
 ### `SES-S15-SUB` — S15 — Subiectul. Acordul predicatului cu subiectul
 
@@ -2273,49 +4385,97 @@ Cea mai frecventă greșeală este confuzia dintre Predicativă (PR) și Subiect
 
 - **tip:** lecție
 - **parent:** `SES-S15-SUB`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[SIN-001]]
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Subiectul este partea principală de propoziție care arată cine face acțiunea sau despre cine se afirmă ceva, răspunzând la întrebările *cine?* sau *ce?*
+- **Definiție:** Subiectul este partea principală de propoziție despre care se spune ceva cu ajutorul predicatului: arată cine face acțiunea, cine o suportă sau cine are o însușire ori o stare. Răspunde la întrebările *cine?* și *ce?*, puse predicatului.
 
 ---
 
-### A. SUBIECTUL EXPRIMAT
+### A. CUM GĂSIM SUBIECTUL
+
+1. Găsim predicatul: *Pe deal **aleargă** un iepure.*
+2. Întrebăm: *cine aleargă?* → *un iepure*.
+3. Verificăm acordul, fiindcă subiectul dă numărul și persoana verbului: *aleargă un iepure* → *aleargă doi iepuri*.
+
+---
+
+### B. SUBIECTUL EXPRIMAT
 
 Poate fi exprimat prin:
 1. **Substantiv:** *Bunicul citește.*
-2. **Pronume personal:** *Ea scrie un eseu.*
-3. **Pronume demonstrativ:** *Acesta este colegul meu.*
-4. **Pronume nehotărât:** *Cineva a sunat.*
-5. **Numeral:** *Doi au câștigat.*
-6. **Verb la infinitiv:** *A citi este o plăcere.*
-7. **Verb la gerunziu:** *Citind, te îmbogățești.*
-8. **Verb la supin:** *De învățat e ușor.*
-9. **Interjecție:** *Se auzea cioc-cioc la ușă.*
-10. **Propoziție subiectivă:** *Cine muncește / are rezultate./*
+2. **Pronume:** personal (*Ea scrie un eseu.*), demonstrativ (*Acesta este colegul meu.*), posesiv (*Ai mei au plecat.*), nehotărât (*Cineva a sunat.*), negativ (*Nimeni nu știe.*), interogativ (*Cine a venit?*), relativ (*Omul / care a sunat / este vecinul meu./*).
+3. **Numeral:** *Doi au câștigat.*
+4. **Verb la infinitiv:** *A citi este o plăcere.*
+5. **Verb la supin:** *E ușor de criticat.*
+6. **Verb la gerunziu:** *Se aude tunând.*
+7. **Interjecție:** *Se auzea cioc-cioc la ușă.*
+
+În frază, locul subiectului poate fi luat de o **propoziție subiectivă**: *Cine muncește / are rezultate./*
+
+Subiectul este **simplu** când are un singur termen, chiar la plural (*Copiii aleargă.*), și **multiplu** când are doi sau mai mulți (*Ion și Maria vin.*).
 
 ---
 
-### B. SUBIECTUL NEEXPRIMAT
+### C. SUBIECTUL NEEXPRIMAT
 
-1. **Inclus** — persoana se înțelege din desinența verbului:
-   - *(Eu) citesc o carte.*
-   - *(Noi) mergem la școală.*
-2. **Subînțeles** — reiese din context:
-   - *Maria a venit. (Ea) era obosită.*
-3. **Nedeterminat** — nu poate fi precizat (verbe impersonale sau la persoana IV):
-   - *Se spune că va ploua.*
-   - *Bate vântul.*
+1. **Inclus** — persoana I sau a II-a, arătată de forma verbului: *Citesc o carte.* (eu) / *Mergeți la școală?* (voi)
+2. **Subînțeles** — persoana a III-a, cunoscută din context: *Maria a venit. Era obosită.* (Maria)
+3. **Nedeterminat** — cineva face acțiunea, dar nu știm cine: *Bate la ușă.* / *Scrie în ziar despre asta.*
 
 ---
 
-### C. ATENȚIE — SITUAȚII SPECIALE
+### D. PROPOZIȚII FĂRĂ SUBIECT
 
-- **Subiectul multiplu** — două sau mai multe elemente cu aceeași funcție: *Ion și Maria vin.*
-- **Subiectul în propoziție subordonată:** Pronumele relative *cine*, *ce*, *care*, *câți* pot fi subiecte în subordonata pe care o introduc: *Cine muncește / câștigă./*
-- **Subiect exprimat în cazul Nominativ:** Regula generală — subiectul stă la cazul Nominativ. Excepție: subiectul din subordonata introdusă de pronume relative poate sta la Alt caz în funcție de rolul pronumelui.
+Unele verbe impersonale, mai ales cele care denumesc fenomene ale naturii, nu au subiect: *Plouă.* / *Ninge.* / *S-a înserat.*
+
+**Testul:** la *Bate la ușă*, întrebarea *cine bate?* are sens, chiar dacă nu știm răspunsul: subiectul este neexprimat. La *Plouă*, întrebarea *cine plouă?* nu are sens: subiectul lipsește.
+
+---
+
+### E. TOPICĂ ȘI PUNCTUAȚIE
+
+- Subiectul stă des înaintea predicatului, dar poate sta și după el: *A venit vara.* / *S-a comunicat știrea.* Rămâne subiect exprimat.
+- Subiectul nu se desparte prin virgulă de predicat: *Elevii din prima bancă au răspuns.*
+- Între ele poate sta un element izolat, dar între două virgule: *Ana, sora mea, a plecat.*
+- Termenii subiectului multiplu se despart între ei prin virgulă dacă nu sunt legați prin *și*, *sau*, *ori*, dar după ultimul nu se pune virgulă: *Ana, Dan și Mihai au venit.*
+
+---
+
+### F. CONFUZII FRECVENTE
+
+1. **Subiect sau complement direct?** Trecem cuvântul la plural. Dacă se schimbă și verbul, cuvântul este subiect. Dacă verbul are aceeași formă la singular și la plural (*el lucrează*, *ei lucrează*), facem proba la perfectul compus: *a lucrat*, *au lucrat*.
+   - *Îmi place cântecul.* → *Îmi plac cântecele.* (*cântecul* = subiect; *îmi* = CI)
+   - *Mă doare ochiul.* → *Mă dor ochii.* (*ochiul* = subiect; *mă* = CD)
+   - *Citesc cartea.* → *Citesc cărțile.* (verbul nu se schimbă: *cartea* = CD)
+2. ***S-au vândut cărțile*** sau ***Au vândut cărțile***? În prima, *cărțile* este subiect: *S-a vândut cartea*. În a doua, *cărțile* este CD: *Le-au vândut* (ei).
+3. **Subiect sau vocativ?** *Ana deschide fereastra.* (*Ana* = subiect) / *Ana, deschide fereastra!* (*Ana* = vocativ, fără funcție; subiectul este *tu*, inclus)
+
+---
+
+### G. SUBIECTUL CARE NU STĂ ÎN NOMINATIV
+
+De regulă, subiectul stă în nominativ. Excepție: un pronume relativ poate fi subiect în subordonata lui, dar poate lua forma cerută de regentă.
+
+*Restituie cartea / cui ți-a împrumutat-o./*
+- *Cui restitui cartea?* → toată subordonata *cui ți-a împrumutat-o* (CI). Verbul *restituie* cere dativul, de aceea apare forma *cui*.
+- *Cine ți-a împrumutat-o?* → *cui*, subiectul subordonatei, în dativ.
+- **Proba:** *Restituie cartea celui / care ți-a împrumutat-o./* Dativul trece la *celui*, iar subiectul *care* este în nominativ.
+
+Compară: *Nu știu / cui i-ai dat cartea./* Aici *cui* este CI al verbului *ai dat*, iar subiectul este *tu*, inclus.
+
+---
+
+### H. MODEL DE ANALIZĂ
+
+*Seara se aud greierii în grădina bunicilor.*
+- *se aud* = predicat verbal
+- *greierii* = subiect exprimat, simplu, prin substantiv în nominativ, așezat după predicat (*ce se aude?*)
+- *seara* = CT (*când?*)
+- *în grădina* = CL (*unde?*)
+- *bunicilor* = atribut substantival în genitiv (*a cui grădină?*)
 
 #### `LES-S15-SUB-02` — Acordul predicatului cu subiectul
 
@@ -2326,31 +4486,69 @@ Poate fi exprimat prin:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Acordul predicatului cu subiectul este raportul sintactic fundamental prin care predicatul verbal sau verbul copulativ își adaptează formele de număr și persoană după subiectul gramatical.
+- **Definiție:** Acordul predicatului cu subiectul înseamnă că verbul la mod personal ia persoana și numărul subiectului. La predicatul nominal și la pasiv, adjectivul sau participiul se acordă cu subiectul și în gen.
 
 ---
 
-### A. REGULA GENERALĂ DE ACORD
+### A. ACORDUL GRAMATICAL (REGULA GENERALĂ)
 
-Predicatul se acordă cu subiectul în număr și persoană:
-- *Elevul citește.* (pers. a III-a sg.) / *Elevii citesc.* (pers. a III-a pl.).
+- **Persoană și număr:** *Elevul citește.* / *Elevii citesc.*
+- **Nume predicativ adjectiv:** *Camera este curată.* / *Camerele sunt curate.*
+- **Participiu la pasiv:** *Scrisoarea a fost trimisă.* / *Scrisorile au fost trimise.*
 
----
-
-### B. ACORDUL CU SUBIECT MULTIPLU
-
-1. **Subiecte de persoane diferite:** persoana I are prioritate față de a II-a și a III-a; persoana a II-a are prioritate față de a III-a:
-   - *Eu și tu [= noi] vom merge la teatru.*
-   - *Tu și el [= voi] veți prezenta proiectul.*
-2. **Subiect multiplu coordonat copulativ:** predicatul este la plural:
-   - *Mama și tata au sosit.*
+Căutăm subiectul, nu substantivul cel mai apropiat, și ținem seama de el și când stă după verb: ***S-au vândut** biletele.* / *Îmi **plac** merele.*
 
 ---
 
-### C. CAZURI SPECIALE DE ACORD
+### B. SUBIECTUL MULTIPLU
 
-1. **Acordul după înțeles (logic):** Cu substantive colective determinate de un atribut la plural, norma acceptă acordul la singular (gramatical) sau la plural: *O mulțime de oameni au aplaudat / a aplaudat*.
-2. **Subiecte legate prin *sau / ori*:** Dacă termenii se exclud, acordul se face la singular (*Ori Andrei, ori Mihai va câștiga*); dacă nu se exclud, la plural.
+1. **Termeni legați prin *și*:** de regulă, plural: *Mama și tata **au sosit**.*
+2. **Persoane diferite:** persoana I are întâietate față de a II-a și a III-a, iar a II-a, față de a III-a.
+   - *Eu și tu **vom merge** la teatru.* (= noi)
+   - *Tu și el **veți prezenta** proiectul.* (= voi)
+3. **Termeni legați prin *sau*, *ori*:** singular, dacă se exclud: *Ori Andrei, ori Mihai **va câștiga** finala.* Dacă nu se exclud, plural: *Ploaia sau vântul **pot strica** recolta.*
+4. ***Nici..., nici...*:** de regulă, plural: *Nici Ana, nici Dan nu **au venit**.*
+5. **Genul adjectivului:** la persoane de genuri diferite se folosește masculinul plural: *Ana și Dan sunt **veseli**.*
+
+---
+
+### C. ACORDUL DUPĂ ÎNȚELES
+
+Unele cuvinte sunt la singular, dar numesc mai multe ființe sau lucruri: *majoritatea*, *o mulțime*, *o parte*, *jumătate*. Când sunt urmate de un plural, se admit ambele acorduri:
+- *Majoritatea elevilor **a votat** / **au votat**.*
+- *O parte dintre colegi **a plecat** / **au plecat**.*
+
+Fără un determinant la plural, rămâne singularul: *Echipa **a câștigat**.* / *Jumătate din clasă **a lipsit**.*
+
+---
+
+### D. ACORDUL PRIN ATRACȚIE
+
+Verbul se acordă din greșeală cu un cuvânt mai apropiat decât subiectul:
+- Greșit: *Calitatea produselor **sunt** bune.* / Corect: *Calitatea produselor **este** bună.*
+- Greșit: *Fiecare dintre voi **veți primi** o carte.* / Corect: *Fiecare dintre voi **va primi** o carte.*
+- Greșit: *Niciunul dintre martori nu **au vorbit**.* / Corect: *Niciunul dintre martori nu **a vorbit**.*
+- Greșit: *Directorul, împreună cu angajații, **au semnat**.* / Corect: *Directorul, împreună cu angajații, **a semnat**.*
+
+---
+
+### E. SITUAȚII CARE CER ATENȚIE
+
+1. **Politețea:** *dumneavoastră* cere verbul la persoana a II-a plural, dar adjectivul rămâne la singular pentru o singură persoană: *Dumneavoastră **sunteți** foarte **amabilă**, doamnă.*
+2. ***Care*** ia persoana și numărul cuvântului înlocuit: *Eu, care **am întârziat**, îmi cer scuze.*
+3. ***Cel care*, *cei care*:** *Cel care **învață** reușește.* / *Cei care **învață** reușesc.* În *Eu sunt cel care **a greșit***, verbul se acordă cu *cel*; aceasta este forma recomandată în exprimarea îngrijită.
+4. ***Unul dintre cei care*:** *Este unul dintre cei care **au câștigat**.* (*care* înlocuiește *cei*)
+5. **Subiectiva:** verbul regent stă la singular: ***E** bine / să repeți regulile./*
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Una dintre elevele din clasa noastră a fost premiată.*
+
+- **Subiectul:** *una* (*cine a fost premiată?*), persoana a III-a, singular, feminin
+- **Predicatul:** *a fost premiată*, verb la pasiv: *a fost* este la singular, iar *premiată*, la feminin singular
+- **Capcana:** *elevele* este mai aproape de verb, dar *dintre elevele* este atribut. Greșit: *Una dintre eleve au fost premiate.*
 
 #### `LES-S15-SUB-03` — Subiectiva
 
@@ -2361,21 +4559,21 @@ Predicatul se acordă cu subiectul în număr și persoană:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Propoziția subiectivă (SB) este propoziția subordonată care îndeplinește la nivel de frază rolul de **subiect** al predicatului dintr-o propoziție regentă lipsită de subiect exprimat sau subînțeles. Răspunde la întrebările: *cine?*, *ce?* (adresate predicatului impersonal din regentă).
+- **Definiție:** Propoziția subiectivă (SB) este propoziția subordonată care îndeplinește la nivel de frază rolul de **subiect** al predicatului dintr-o propoziție regentă lipsită de subiect exprimat sau subînțeles. Răspunde la întrebările: *cine?*, *ce?* (adresate predicatului din regentă).
 
 ---
 
-### A. INVENTARUL COMPLET AL TERMENILOR REGENTI IMPERSONALI
+### A. TERMENI REGENȚI
 
-Propoziția regentă a unei subiective conține întotdeauna un **predicat impersonal**:
-1. **Verbe impersonale prin natura lor (fenomene ale naturii folosite figurat):**
-   - *Plouă / cu ce nu te aștepți./*
-   - *Se înserează / înainte să ajungem./*
-2. **Verbe personale devenite impersonale prin contextualizare:**
+Subiectiva poate ocupa poziția de subiect a unui verb personal sau a unei construcții impersonale:
+1. **Verbe personale:**
+   - *Cine învață / reușește./* (*cine învață* este subiectul lui *reușește*).
+   - Nu orice subordonată de lângă un verb impersonal este subiectivă: în *Se înserează înainte să ajungem*, subordonata este temporală.
+2. **Verbe și construcții folosite impersonal:**
    - *trebuie, urmează, rămâne, se cuvine, se cade, pasă, ajunge*:
    - *Trebuie / să învățăm zilnic./*
    - *Urmează / să stabilim data examenului./*
-   - *Rămâne / să vedem cine va câștiga./*
+   - *Rămâne / să vedem / cine va câștiga./*
 3. **Expresii verbale impersonale (format din verbul copulativ *a fi* + adverb, locuțiune adverbială sau substantiv):**
    - *e bine, e rău, e ușor, e greu, e sigur, e adevărat, e păcat, e drept, e timpul, e cazul*:
    - *E bine / să fim pregătiți./*
@@ -2422,49 +4620,14 @@ Propoziția regentă a unei subiective conține întotdeauna un **predicat imper
 ### D. TOPICĂ ȘI PUNCTUAȚIE
 
 - **Postpusă regentei (poziție frecventă):** **Nu se desparte prin virgulă** de regenta impersonală (*E cert că vine*, *Trebuie să asculți*).
-- **Antepusă regentei:** Se desparte de regulă prin virgulă când este introdusă prin pronume relative și este subliniată (*Cine fuge după doi iepuri,/ nu prinde niciunul.*).
+- **Antepusă regentei:** În construcția obișnuită, nu se pune virgulă între subiectivă și regentă (*Cine fuge după doi iepuri nu prinde niciunul*). Dacă subiectiva este reluată în regentă printr-un demonstrativ, se marchează delimitarea (*Cine învață, acela reușește*).
 
 ---
 
 ### E. CAPCANA ESENȚIALĂ: SB vs. CD CU PRONUME ÎN DATIV / ACUZATIV
 
 Pe lângă verbe impersonale care conțin pronume reflexiv sau forme clitice de Dativ/Acuzativ (*îmi place, mă doare, îmi convine, îmi pasă*), subordonata este **SUBIECTIVĂ**, nu completivă:
-- ***Îmi** place / să citesc romane./* → *ce îmi place?* subiectul logic și gramatical al plăcerii este *să citesc* (SB); pronumele *îmi* este complement indirect în regentă!
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S15-SUB`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția subiectivă (SB) este propoziția subordonată care îndeplinește la nivel de frază funcția de **subiect** al verbului din propoziția regentă. Răspunde la întrebările *cine?*, *ce?* adresate predicatului regent.
-
----
-
-### A. TERMENI REGENTI AI SUBIECTIVEI
-
-Regenta conține întotdeauna un predicat sau termen impersonal:
-1. **Verbe impersonale:** *trebuie, place, pasă, pare, reiese*.
-   - *Trebuie / să înveți zilnic./*
-2. **Expresii verbale impersonale (*a fi* + adverb/adjectiv):** *e bine, e rău, e ușor, e greu, e sigur, e adevărat, e posibil*.
-   - *E bine / să fii pregătit./*
-   - *E sigur / că va reuși./*
-3. **Verbe cu pronume reflexiv pasiv / impersonal:** *se știe, se zice, se cuvine, se cade*.
-   - *Se știe / cine a câștigat./*
-4. **Adverbe sau locuțiuni adverbiale predicative:** *desigur, firește, probabil, desigur, fără îndoială*.
-   - *Firește / că te voi sprijini./*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Conjuncții subordonatoare: *că, să, dacă, ca... să*;
-- Pronume și adjective pronominale relative: *cine, ce, care, ceea ce*;
-- Pronume nehotărâte: *oricine, oricare, orice*;
-- Adverbe relative: *unde, când, cum, cât*.
+- ***Îmi** place / să citesc romane./* → *ce îmi place?* subiectul gramatical este *să citesc* (SB); pronumele *îmi* este complement indirect în regentă!
 
 ### `SES-S16` — S16 — Enunțul, propoziția, fraza
 
@@ -2476,95 +4639,185 @@ Regenta conține întotdeauna un predicat sau termen impersonal:
 
 - **tip:** lecție
 - **parent:** `SES-S16`
-- **status:** `planned`
+- **status:** `present`
 - **source:** [[SIN-001]]
 
 ### Conținut extras și normalizat
+
+- **Definiție:** Enunțul este o comunicare cu înțeles de sine stătător, delimitată prin pauze în vorbire și prin semne de punctuație în scris. Poate fi alcătuit dintr-o propoziție sau dintr-o frază.
 
 ---
 
 ### A. ENUNȚUL
 
-- **Definiție:** Unitate de comunicare completă din punct de vedere al sensului, delimitată de pauze în vorbire sau de semne de punctuație în scris.
-- Un enunț poate fi:
-  - O propoziție: *Plouă.*
-  - O frază: *Dacă termini tema,/ poți ieși afară./*
-  - Un cuvânt izolat (enunț eliptic): *Foc!* / *Ajutor!*
+Un enunț poate fi:
+- **o propoziție:** *Plouă.*
+- **o frază:** *Dacă termini tema,/ poți ieși la joacă./*
+- **un cuvânt sau un grup fără predicat:** *Foc!* / *Ajutor!* / *Da.*
 
 ---
 
 ### B. PROPOZIȚIA
 
-- **Definiție:** Unitate sintactică organizată în jurul unui **predicat**; exprimă o comunicare completă sau parțială.
-- **Propoziție simplă** — are un singur predicat: *Copiii aleargă.*
-- **Propoziție dezvoltată** — are predicat și alte părți de propoziție: *Copiii veseli aleargă în parc.*
-- **Propoziție principală** — nu depinde de nicio altă propoziție: *Știu / că vine./* (*Știu* = PP)
-- **Propoziție subordonată** — depinde de o regentă: *că vine* = SB
+- **Definiție:** Propoziția este unitatea sintactică organizată, de regulă, în jurul unui singur **predicat**. Regula de bază: un predicat = o propoziție.
+
+Propozițiile se clasifică după mai multe criterii, pe care nu le amestecăm:
+
+| Criteriu | Tipuri | Exemple |
+| --- | --- | --- |
+| Structura | **simplă** (numai părți principale); **dezvoltată** (și părți secundare) | *Copiii aleargă.*; *Copiii veseli aleargă în parc.* |
+| Scopul comunicării | **enunțiativă** (asertivă); **interogativă**; **imperativă** | *El citește.*; *Ce citești?*; *Citește!* |
+| Aspectul | **afirmativă**; **negativă** | *El citește.*; *El nu citește.* |
+| Dependența | **principală**; **subordonată** (secundară) | *Știu*; *că vine* (în *Știu / că vine./*) |
+| Prezența predicatului | **cu predicat exprimat**; **eliptică** (predicatul se deduce din context) | *Cine a venit?*; *Ana.* (= Ana a venit) |
+
+**Exclamativă** este propoziția rostită cu emoție puternică: *Ce frumos citești!* Este des trecută la scopul comunicării, dar arată atitudinea vorbitorului și se combină cu celelalte tipuri: *N-ai înțeles nimic!* este negativă și exclamativă.
 
 ---
 
-### C. FRAZA
+### C. PRINCIPALĂ, SUBORDONATĂ, REGENTĂ
 
-- **Definiție:** Unitate sintactică formată din **două sau mai multe propoziții**.
-- Propozițiile din frază sunt legate prin:
-  - **Raporturi de coordonare** — între propoziții principale sau subordonate de același fel;
-  - **Raporturi de subordonare** — între o subordonată și regenta ei.
+- **Principala (PP)** nu depinde de altă propoziție.
+- **Subordonata** depinde de un cuvânt din altă propoziție și îndeplinește o funcție pe lângă el. În *Știu / că vine./*, întrebăm *ce știu?* → *că vine* = completivă directă (CD).
+- **Regenta** este propoziția de care depinde o subordonată. Poate fi principală sau, la rândul ei, subordonată.
 
 ---
 
-### D. TIPURI DE PROPOZIȚII DUPĂ SCOPUL COMUNICĂRII
+### D. FRAZA. CUM NUMĂRĂM PROPOZIȚIILE
 
-1. **Enunțiativă (afirmativă/negativă):** *El citește.* / *El nu citește.*
-2. **Interogativă:** *Citești?* / *Ce citești?*
-3. **Exclamativă:** *Ce frumos citești!*
-4. **Imperativă:** *Citește!*
+- **Definiție:** Fraza este unitatea sintactică formată din **două sau mai multe propoziții**, dintre care cel puțin una este principală.
+- Propozițiile se leagă prin **coordonare** (sunt pe același plan) sau prin **subordonare** (una depinde de alta).
+
+Numărăm predicatele, nu verbele:
+1. **Predicatul nominal** se numără o dată, cu verb copulativ și nume predicativ: *Ana este harnică și veselă.* (o propoziție)
+2. **Timpurile compuse și formele pasive** sunt un singur predicat: *am plecat*, *voi pleca*, *o să plec*, *a fost ales*.
+3. **Infinitivul, gerunziul, participiul și supinul** nu formează singure predicat: *Pot citi.* (o propoziție), dar *Pot / să citesc./* (două: conjunctivul este mod personal).
+4. **Adverbele și interjecțiile predicative** se numără: *Poate / că vine./* (două) / *Iată casa!* (una)
+5. **Predicatul subînțeles** se numără și el: *Ana citește un roman,/ iar Dan o revistă./* (două: *Dan citește*)
+
+---
+
+### E. SEGMENTAREA PAS CU PAS
+
+*Când a ajuns acasă, Ana a aflat că fratele ei, care învață la Cluj, vine mâine.*
+1. **Subliniem predicatele:** *a ajuns*, *a aflat*, *învață*, *vine* → patru propoziții.
+2. **Încercuim cuvintele de legătură:** *când*, *că*, *care*.
+3. **Punem granițele** și numerotăm. O propoziție întreruptă păstrează același număr: *Când a ajuns acasă,(1)/ Ana a aflat (2)/ că fratele ei,(3)/ care învață la Cluj,(4)/ vine mâine.(3)/*
+
+---
+
+### F. CONFUZII FRECVENTE
+
+- **Virgula nu arată mereu o graniță.** *Ana, sora mea, cumpără mere, pere și prune.* are un singur predicat, deci este o propoziție.
+- ***Și* nu leagă mereu propoziții.** *Ana și Dan citesc.* (o propoziție) / *Ana citește / și Dan scrie./* (două)
+- **Comparația fără predicat** nu este propoziție: *Dan aleargă mai repede decât Ana.* (*decât Ana* = CM comparativ)
+- **Regenta nu este mereu principală.** În fraza de la E, P3 este subordonată lui P2, dar este regentă pentru P4.
+
+---
+
+### G. MODEL DE ANALIZĂ
+
+Fraza de la E:
+- **P1** *Când a ajuns acasă* = circumstanțială de timp (CT), depinde de *a aflat* (*când a aflat?*)
+- **P2** *Ana a aflat* = principală (PP), regentă pentru P1 și P3; enunțiativă, afirmativă, simplă
+- **P3** *că fratele ei vine mâine* = completivă directă (CD), depinde de *a aflat* (*ce a aflat?*)
+- **P4** *care învață la Cluj* = atributivă (AT), depinde de *fratele* (*care frate?*)
 
 #### `LES-S16-02` — Raporturi de coordonare și de subordonare în frază
 
 - **tip:** lecție
 - **parent:** `SES-S16`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[MOR-008]], [[SIN-001]]
 
 ### Conținut extras și normalizat
+
+- **Definiție:** Într-o frază, propozițiile se leagă prin două raporturi: **coordonarea**, între propoziții aflate pe același plan, și **subordonarea**, între o propoziție și termenul de care ea depinde.
 
 ---
 
 ### A. COORDONAREA
 
-- **Definiție:** Raport de egalitate între două propoziții sau grupuri de propoziții; niciuna nu depinde de cealaltă.
-- Se realizează cu **conjuncții coordonatoare**:
+- **Definiție:** Raport de egalitate: niciuna dintre propoziții nu depinde de cealaltă. Se coordonează principale între ele sau, de regulă, subordonate de același fel, care depind de același termen.
+- Se realizează prin **conjuncții coordonatoare**:
 
 | Tip | Conjuncții | Exemplu |
 | --- | --- | --- |
-| Copulativ | *și*, *nici*, *nu numai... ci și* | *Citesc / și ascult muzică./* |
+| Copulativ | *și*, *nici*, *nu numai că... ci și* | *Citesc / și ascult muzică./* |
 | Adversativ | *dar*, *însă*, *iar*, *ci* | *Am vrut să vin,/ dar nu am putut./* |
-| Disjunctiv | *sau*, *ori*, *fie* | *Vii / sau pleci?/* |
+| Disjunctiv | *sau*, *ori*, *fie... fie* | *Vii / sau pleci?/* |
 | Conclusiv | *deci*, *așadar*, *prin urmare* | *A muncit,/ deci a reușit./* |
 
----
-
-### B. SUBORDONAREA
-
-- **Definiție:** Raport de dependență — subordonata depinde de regentă și îndeplinește o funcție sintactică în raport cu un termen din regentă.
-- Se realizează cu **conjuncții subordonatoare** (*că*, *să*, *dacă*, *deoarece*, *deși*...) sau cu **pronume/adverbe relative** (*cine*, *care*, *unde*, *când*, *cum*...).
+- Se realizează și prin **juxtapunere** (alăturare), fără cuvânt de legătură: *Ușa se deschide,/ copiii intră,/ lecția începe./*
 
 ---
 
-### C. SCHEMA FRAZEI
+### B. COORDONAREA ÎNTRE SUBORDONATE
 
-Notații standard:
-- **/.../** = delimitează o propoziție în cadrul frazei
-- **PP** = propoziție principală
-- **SB** = subiectivă; **PD** = predicativă; **AT** = atributivă
-- **CD** = completivă directă; **CI** = completivă indirectă
-- **CT** = circumstanțială de timp; **CC** = circumstanțială de cauză; **CS** = circumstanțială de scop
-- **CDȚ** = circumstanțială condițională; **CM** = circumstanțială de mod
+Două subordonate de același fel pot depinde de același cuvânt:
+- *Știu / că a venit / și că a plecat./* (două CD, amândouă pe lângă *știu*)
+- *Cred / că a venit / și a plecat./* A doua conjuncție *că* lipsește, dar *a plecat* este tot CD: *ce cred? că a plecat*.
 
-Ex: *Știu / că Maria,/ care este colegă cu mine,/ a câștigat./*
-- P1 (PP): *Știu*
-- P2 (CD față de P1): *că Maria... a câștigat*
-- P3 (AT față de *Maria* din P2): *care este colegă cu mine*
+Dar în *Mi-a spus / că pleacă / și m-a îmbrățișat./*, ultima propoziție nu răspunde la *ce mi-a spus?*. Este principală, coordonată cu *Mi-a spus*.
+
+---
+
+### C. SUBORDONAREA
+
+- **Definiție:** Raport de dependență: subordonata depinde de un termen din regentă și îndeplinește o funcție sintactică pe lângă el.
+- Se realizează prin:
+  - **conjuncții și locuțiuni conjuncționale subordonatoare:** *că, să, dacă, deoarece, deși, pentru că*;
+  - **pronume și adjective pronominale relative:** *cine, care, ce, cât*;
+  - **adverbe relative:** *unde, când, cum, cât*.
+- Aceste cuvinte nu introduc mereu o subordonată: *Când vii?* și *Să mergem!* sunt principale, dar în *Știu / când vii./* și *Vreau / să mergem./* a doua propoziție este subordonată.
+
+---
+
+### D. PUNCTUAȚIA
+
+- **Fără virgulă** înainte de *și*, *sau*, *ori* folosite o singură dată: *L-am chemat / și a venit./*
+- **Cu virgulă** la juxtapunere, înainte de *dar, iar, însă, ci*, înaintea propoziției conclusive și când conjuncția se repetă: *Nici nu scrie,/ nici nu citește./*
+- Înainte de *și* poate apărea o virgulă care închide un element izolat: *A sunat Dan, vărul meu,/ și ne-a invitat la mare./* Virgula ține de apoziția *vărul meu*, nu de *și*.
+- **La subordonare**, virgula depinde de felul subordonatei. De exemplu, completiva directă așezată după regentă nu se desparte, de regulă: *Știu / că vii./*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. ***Și* conjuncție sau adverb?** Conjuncția leagă două unități de același fel. Adverbul înseamnă „de asemenea” sau „deja” și nu leagă nimic.
+   - *Ana cântă / și dansează./* (conjuncție, două propoziții)
+   - *Cântă și Ana.* (= de asemenea; adverb, o propoziție) / *Ai și venit?* (= deja; adverb)
+2. ***Iar* conjuncție sau adverb?** *Eu scriu,/ iar el citește./* (conjuncție) / *A venit iar la noi.* (= din nou; adverb)
+3. ***Dar* sau *ci*?** *Ci* apare după o negație și înlocuiește ce s-a negat: *Nu plânge,/ ci râde./* *Dar* păstrează ambele afirmații: *Nu e bogat,/ dar e fericit./*
+4. ***Însă*** poate sta și în interiorul propoziției, fără virgule: *Eu am plecat,/ el însă a rămas./*
+
+---
+
+### F. SCHEMA FRAZEI
+
+Notații:
+- **/** = granița dintre propoziții; **P1, P2...** = numărul propoziției
+- **PP** = principală; **SB** = subiectivă; **PR** = predicativă; **AT** = atributivă
+- **CD** = completivă directă; **CI** = completivă indirectă; **CP** = completivă prepozițională
+- **CL** = circumstanțială de loc; **CT** = de timp; **CM** = de mod; **CZ** = de cauză; **CS** = de scop; condiționala, concesiva și consecutiva se scriu întreg
+
+Schema se face pe niveluri: sus principalele, sub ele subordonatele lor, apoi subordonatele acestora. Coordonatele stau pe același nivel.
+
+---
+
+### G. MODEL DE ANALIZĂ
+
+*Mama știe (1)/ că Ana,(2)/ care învață mult,(3)/ va câștiga concursul (2)/ și că va fi fericită,(4)/ dar nu spune nimic.(5)/*
+
+| Nivel | Propoziția | Felul ei | Legătura |
+| --- | --- | --- | --- |
+| 1 | P1 *Mama știe* | PP | regentă pentru P2 și P4 |
+| 1 | P5 *dar nu spune nimic* | PP | coordonată adversativ cu P1 |
+| 2 | P2 *că Ana va câștiga concursul* | CD | depinde de *știe* (*ce știe?*) |
+| 2 | P4 *și că va fi fericită* | CD | depinde de *știe*; coordonată copulativ cu P2 |
+| 3 | P3 *care învață mult* | AT | depinde de *Ana* din P2 |
+
+P2 este subordonată lui P1, dar regentă pentru P3.
 
 ### `SES-S17` — S17 — Atributul. Atributiva. Apoziția
 
@@ -2578,49 +4831,99 @@ Ex: *Știu / că Maria,/ care este colegă cu mine,/ a câștigat./*
 
 - **tip:** lecție
 - **parent:** `SES-S17`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[MOR-004]], [[MOR-005]]
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Atributul este partea secundară de propoziție care determină un substantiv (sau substitut al acestuia), răspunzând la întrebările *care?*, *ce fel de?*, *al/a/ai/ale cui?*, *câți/câte?*
+- **Definiție:** Atributul (AT) este partea secundară de propoziție care determină un substantiv sau un înlocuitor al acestuia. Răspunde la întrebările: *care?*, *ce fel de?*, *al (a, ai, ale) cui?*, *câți?*, *câte?*.
 
 ---
 
-### TIPURI DE ATRIBUTE
+### A. TERMENI REGENȚI
 
-#### 1. Atribut adjectival:
-Exprimat prin adjectiv acordat cu substantivul regent în gen, număr și caz:
-- *Carte frumoasă, cinste cui te-a scris.*
-- *Elevi harnici au primit premii.*
+1. **Substantiv:** *Casa **bunicilor** e la munte.*
+2. **Pronume:** *Cineva **din clasă** a strigat.*
+3. **Numeral cu valoare substantivală:** *Doi **dintre colegi** au lipsit.*
 
-#### 2. Atribut substantival genitival:
-Substantiv la cazul Genitiv (cu sau fără articol genitival):
-- *Cartea elevului este nouă.* (G fără prep.)
-- *Rochia mamei a fost admirată.*
+---
 
-#### 3. Atribut substantival prepozițional:
-Substantiv în Acuzativ sau Genitiv cu prepoziție/locuțiune prepozițională:
-- *Pădurea de fagi este tânără.* (Ac, prep. *de*)
-- *Copacul din fața casei a căzut.* (G, locuț. prep.)
+### B. TIPURI DE ATRIBUTE
 
-#### 4. Atribut pronominal:
-- *Genitival:* *Cartea lui este nouă.* (pronume personal, G)
-- *Prepozițional:* *Cadoul de la el mi-a plăcut.* (Ac, prep.)
+1. **Atribut adjectival** — se acordă cu regentul în gen, număr și caz. Se exprimă prin:
+   - adjectiv: *Elevii **harnici** au primit premii.*
+   - adjectiv provenit din participiu: *Cartea **citită** e pe masă.*
+   - adjectiv pronominal: ***Acest** elev este colegul **meu**.*
+   - numeral cu valoare adjectivală: *Am **două** caiete.*
+   - gerunziu acordat: *mâini **tremurânde***
+2. **Atribut substantival genitival:** *Cartea **elevului** este nouă.*
+3. **Atribut substantival prepozițional:**
+   - în acuzativ: *Pădurea **de fagi** este tânără.*
+   - în genitiv: *Copacul **din fața casei** a căzut.*
+4. **Atribut substantival în dativ** — rar, mai ales după un substantiv nearticulat: *Era nepot **unui rege**.*
+5. **Atribut substantival apozițional:** *Colegul meu, **Andrei**, a câștigat.*
+6. **Atribut pronominal:**
+   - genitival: *Cartea **lui** este nouă.*
+   - prepozițional: *Cadoul **de la el** mi-a plăcut.*
+   - în dativ posesiv: ***Îmi** spăl cămașa.* (= cămașa mea)
+7. **Atribut verbal:**
+   - infinitiv: *Dorința **de a reuși** este puternică.*
+   - supin: *Uneltele **de pescuit** sunt pregătite.*
+   - gerunziu neacordat: *O cutie **conținând** scrisori s-a pierdut.*
+8. **Atribut adverbial:** *Cursul **de mâine** este anulat.*
 
-#### 5. Atribut verbal:
-- Infinitiv: *Dorința de a reuși este puternică.*
-- Gerunziu: *Se văd steaguri fluturând.* (sau adjectival dacă acordat: *steaguri fluturânde*)
-- Supin: *Uneltele de pescuit sunt pregătite.*
+---
 
-#### 6. Atribut adverbial:
-- *Cursul de mâine este anulat.*
-- *Prășitul de două ori a dat recolte bune.*
+### C. MAI MULTE ATRIBUTE
 
-#### 7. Atribut apozițional:
-Substantiv sau echivalent care reia, precizează sau explică substantivul regent:
-- *Colegul meu, Andrei, a câștigat.* (apoziție simplă)
-- *Dunărea, cel mai important fluviu al României, izvorăște din Germania.* (apoziție dezvoltată)
+- Același substantiv poate avea mai multe atribute: ***Acești doi** elevi **harnici** au câștigat.* (trei atribute adjectivale ale lui *elevi*)
+- Un atribut poate avea, la rândul lui, un atribut: *Acoperișul **casei vecinului** e roșu.* (*casei* determină *acoperișul*; *vecinului* determină *casei*)
+
+---
+
+### D. TOPICĂ ȘI PUNCTUAȚIE
+
+- Atributul stă de obicei după regent. Numeralul cardinal și unele adjective pronominale stau de regulă înainte: *trei cărți*, *fiecare elev*.
+- Atributul strâns legat de regent nu se desparte prin virgulă: *Cartea de pe masă este a mea.*
+- Atributele coordonate, între care s-ar putea pune *și*, se despart prin virgulă când *și* lipsește: *o zi caldă, senină*.
+- Atributul explicativ, care doar adaugă o informație, se izolează între două virgule: *Stejarul, **bătrân și uriaș**, umbrea curtea.*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+Testul de bază: caută **regentul**. Dacă este substantiv sau înlocuitor al lui, ai un atribut.
+
+1. **Atribut sau nume predicativ?**
+   - *Cartea **nouă** e pe masă.* → atribut adjectival (*care carte?*)
+   - *Cartea este **nouă**.* → nume predicativ (legat de subiect prin verbul copulativ *este*)
+2. **Atribut sau circumstanțial?**
+   - *Casa **de la munte** e veche.* → atribut (*care casă?*)
+   - *Merg **la munte**.* → circumstanțial de loc (*unde merg?*)
+3. **Atribut sau complement prepozițional?**
+   - *Gândul **la examen** mă neliniștește.* → atribut (regent: substantivul *gândul*)
+   - *Mă gândesc **la examen**.* → complement prepozițional (regent: verbul *mă gândesc*)
+4. **Atribut în dativ posesiv sau complement indirect?**
+   - ***Îmi** spăl cămașa.* → atribut pronominal (*a cui cămașă?* a mea)
+   - ***Îmi** oferă o carte.* → complement indirect (*cui oferă?* mie)
+5. **Atribut adjectival sau pronominal?**
+   - *cartea **mea*** → adjectival (adjectiv posesiv, se acordă: *cărțile mele*)
+   - *cartea **ei*** → pronominal genitival (pronume personal, nu se acordă: *cărțile ei*)
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Vechea dorință a bunicii de a vedea marea i-a emoționat pe nepoții ei.*
+
+- **dorință** — subiect
+- **vechea** — atribut adjectival (*care dorință?*)
+- **a bunicii** — atribut substantival genitival (*a cui dorință?*)
+- **de a vedea** — atribut verbal, infinitiv (*ce fel de dorință?*)
+- **marea** — complement direct al verbului *a vedea*
+- **a emoționat** — predicat verbal
+- **i-... pe nepoții** — complement direct, dublat prin *i-*
+- **ei** — atribut pronominal genitival (*ai cui nepoți?*)
 
 #### `LES-S17-02` — Atributiva
 
@@ -2635,7 +4938,7 @@ Substantiv sau echivalent care reia, precizează sau explică substantivul regen
 
 ---
 
-### A. TERMENI REGENTI
+### A. TERMENI REGENȚI
 
 1. **Substantiv:** *Băiatul / care învață / obține premiul întâi./*
 2. **Pronume:** *Acela / care întârzie / pierde startul./*
@@ -2652,7 +4955,7 @@ Substantiv sau echivalent care reia, precizează sau explică substantivul regen
   - *Clipa / când a sunat clopotul / a fost emoționantă./* (*care clipă?* → AT)
 - **Conjuncții și locuțiuni conjuncționale:** *că, să, ca să, dacă*;
   - *Gândul / că va reuși / îi dădea aripi./* (*ce fel de gând?* → AT)
-  - *Dorința / de a călători / l-a însoțit mereu.*
+  - *Dorința / să călătorească / l-a însoțit mereu.*
 
 ---
 
@@ -2674,7 +4977,7 @@ Substantiv sau echivalent care reia, precizează sau explică substantivul regen
 - **Expansiune (Atribut → Propoziție Atributivă):**
   - *Omul muncitor are roade. (AT)* → *Omul / care muncește / are roade./ (AT)*
   - *Cărțile citite sunt valoroase. (AT participial)* → *Cărțile / care au fost citite / sunt valoroase./ (AT)*
-  - *Dorința de învățare îl animă. (AT)* → *Dorința / de a învăța / îl animă./ (AT)*
+  - *Dorința de învățare îl animă. (AT)* → *Dorința / să învețe / îl animă./ (AT)*
 - **Contragere (Propoziție Atributivă → Atribut):**
   - *Spectacolul / care ne-a încântat / s-a terminat./ (AT)* → *Spectacolul încântător s-a terminat. (AT adjectival)*
   - *Zilele / când eram copii / nu se uită./ (AT)* → *Zilele copilăriei nu se uită. (AT genitival)*
@@ -2687,87 +4990,102 @@ Articolul posesiv-genitival (*al, a, ai, ale*) din structura *al cărui / a căr
 - *Scriitorul (masc. sg. - posesor) / a cărui carte (fem. sg. - obiect posedat) a apărut.../*
 - *Scriitoarea (fem. sg. - posesor) / ai cărei fani (masc. pl. - obiect posedat) aplaudau.../*
 
-
-
-- **tip:** lecție
-- **parent:** `SES-S17`
-- **status:** `planned`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Atributiva (AT) este propoziția subordonată care îndeplinește în frază funcția de **atribut** față de un substantiv (sau substitut) din regentă.
-
----
-
-### A. ELEMENTE DE RELAȚIE
-
-- **Pronume relative:** *care*, *cine*, *ce*, *câți*, *câte*, *ceea ce*.
-- **Adjective pronominale relative:** *care*, *câți*, *câte*.
-- **Adverbe relative:** *unde*, *când*, *cum*, *cât*, *de unde*, *până unde*.
-- **Conjuncții subordonatoare:** *că*, *să*, *dacă*.
-
----
-
-### B. EXEMPLE
-
-1. *Cartea / care mi-a plăcut / era pe masă./* (AT introdusă prin *care*, pronume relativ, subiect în AT)
-2. *Dorința / să reușesc / este puternică./* (AT introdusă prin *să*)
-3. *Știrea / că a câștigat / m-a bucurat./* (AT introdusă prin *că*)
-4. *Orașul / unde m-am născut / este frumos./* (AT introdusă prin *unde*)
-5. *Ziua / când m-am născut / este în august./* (AT introdusă prin *când*)
-
----
-
-### C. TOPICĂ ȘI PUNCTUAȚIE
-
-- Atributiva stă **de regulă imediat după** substantivul regent și **nu se desparte prin virgulă**.
-- **Excepție:** Atributiva parantetic-explicativă, care adaugă o informație suplimentară (și nu restrictivă), se desparte prin virgule sau linioare: *Mihai, / care era cel mai bun, / a câștigat./*
-
 #### `LES-S17-03` — Apoziția. Norme de punctuație
 
 - **tip:** lecție
 - **parent:** `SES-S17`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[ORT-001]], [[MOR-005]]
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Apoziția este atributul substantival (sau echivalentul său) care reia, explică sau precizează substantivul regent, stând de regulă lângă acesta și acordându-se cu el în caz.
+- **Definiție:** Apoziția este atributul substantival (sau echivalentul său) care reia, explică sau precizează regentul. Numește aceeași ființă sau același lucru ca regentul și stă, de obicei, imediat după el.
+- **Cazul:** Stă de regulă în **nominativ**, oricare ar fi cazul regentului: *Cartea lui Andrei, prietenul meu, este nouă.* Uneori se acordă în caz cu acesta.
 
 ---
 
-### A. TIPURI DE APOZIȚIE
+### A. TERMENI REGENȚI
 
-#### 1. Apoziție simplă (nedezvoltată):
-- *Colegul meu, Andrei, a câștigat.*
-- *Dunărea, fluviu european, traversează mai multe țări.*
-- *Dl. profesor, domnul Ionescu, predă română.*
-
-#### 2. Apoziție dezvoltată:
-O propoziție sau o construcție mai complexă:
-- *Dunărea, cel mai lung fluviu din Europa de Est, izvorăște din Germania.*
-- *Visul meu, să devin scriitor, mi s-a împlinit.*
+1. **Substantiv:** *Colegul meu, **Andrei**, a câștigat.*
+2. **Pronume:** *Noi, **elevii**, am pregătit serbarea.* (verbul se acordă cu subiectul *noi*, nu cu apoziția)
+3. **Numeral cu valoare substantivală:** *Doi dintre colegi, **Ana și Mihai**, au lipsit.*
 
 ---
 
-### B. PUNCTUAȚIA APOZIȚIEI
+### B. TIPURI DE APOZIȚIE
 
-1. **Apoziția simplă** — se izolează prin **virgule** sau **linioare de pauză**:
+1. **Apoziția simplă** — nu are determinanți proprii:
+   - *Colegul meu, **Andrei**, a câștigat.*
+2. **Apoziția dezvoltată** — are unul sau mai mulți determinanți:
+   - *Dunărea, **fluviu european**, traversează mai multe țări.* (*european* determină *fluviu*)
+   - *Dunărea, **cel mai lung fluviu din Uniunea Europeană**, izvorăște din Germania.*
+3. **Apoziția multiplă** — are mai mulți termeni coordonați: *Am doi frați: **Ion și Matei**.*
+
+**Atenție:** Când explicația are predicat propriu, nu mai este parte de propoziție, ci propoziție subordonată (apozitivă): *Visul meu,/ **să devin scriitor**,/ s-a împlinit./*
+
+---
+
+### C. MIJLOACE DE EXPRIMARE
+
+- **Substantiv:** *Andrei, **colegul** meu, a venit.*
+- **Pronume:** *Elevul atent, **cel** din prima bancă, a răspuns.* (atribut pronominal apozițional)
+- **Cu un cuvânt explicativ** (*adică*, *anume*, *și anume*):
+  - *Am vizitat capitala, **adică Bucureștiul**.*
+  - *Un singur elev, **anume Radu**, a știut răspunsul.*
+  - *Doi colegi, **și anume Ana și Mihai**, au lipsit.*
+
+---
+
+### D. PUNCTUAȚIA APOZIȚIEI
+
+1. **Apoziția izolată** se desparte prin virgule sau prin linii de pauză, **de ambele părți**:
    - *Colegul meu, Andrei, a câștigat.*
    - *Colegul meu — Andrei — a câștigat.*
-2. **Apoziția în vocativ** construită cu un substantiv comun:
-   - *Bădie Ioane!* (*Bădie* = vocativ fără funcție; *Ioane* = apoziție în vocativ)
-   - *Dragă mamă!* (*mamă* = vocativ; *dragă* = atribut adjectival al vocativului)
-3. **Apoziția neizolată** (când urmează imediat și logic regentul fără pauză):
-   - *Poetul Eminescu este cel mai mare scriitor român.*
+2. **La sfârșitul enunțului**, a doua virgulă lipsește, fiindcă urmează punctul: *L-am întâlnit pe Andrei, colegul meu.*
+3. **Două puncte** pot anunța apoziția așezată la sfârșit: *Am doi frați: Ion și Matei.*
+4. **Apoziția neizolată**, strâns legată de regent, nu se desparte prin virgulă: *Poetul **Eminescu** s-a născut în 1850.*
+
+**Greșeală frecventă — o singură virgulă:**
+- Greșit: *Andrei, colegul meu a venit.* (dacă *Andrei* este cel care a venit)
+- Corect: *Andrei, colegul meu, a venit.* Cele două virgule izolează apoziția, nu despart subiectul de predicat.
 
 ---
 
-### C. FORME SPECIALE
+### E. FORME SPECIALE
 
-- Apoziția **la cazul Genitiv** preia cazul regentului: *Cartea elevului, a colegului meu, este nouă.*
-- Apoziția **la Vocativ** are forme speciale: *Doamne Dumnezeule!* / *Mamă dragă!*
+- **Apoziția acordată în caz** apare mai rar: *Cartea elevului, a colegului meu, este nouă.* (genitiv) / *Le mulțumesc lor, prietenilor mei.* (dativ)
+- **Apoziția în vocativ:** *Bădie Ioane!* (*Bădie* = vocativ, fără funcție; *Ioane* = apoziție în vocativ).
+- Nu este apoziție: *Dragă mamă!* (*mamă* = vocativ; *dragă* = atribut adjectival)
+
+---
+
+### F. CONFUZII FRECVENTE
+
+Testul de bază: pune *adică* între cei doi termeni. Dacă numesc aceeași ființă sau același lucru, al doilea este apoziție.
+
+1. **Apoziție sau vocativ?**
+   - *Andrei, **colegul meu**, a venit.* → apoziție (*Andrei, adică colegul meu*)
+   - ***Andrei**, vino!* → vocativ, fără funcție sintactică (îl strig pe Andrei)
+2. **Apoziție sau enumerare?**
+   - *Andrei, **colegul meu**, și Maria au venit.* → apoziție: au venit două persoane
+   - *Andrei, **colegul meu** și Maria au venit.* → subiect multiplu: au venit trei persoane
+3. **Apoziție sau atribut genitival?**
+   - *Cartea lui Andrei, **prietenul meu**, este nouă.* → apoziție (Andrei este prietenul meu)
+   - *Cartea **prietenului meu** este nouă.* → atribut genitival (*a cui carte?*)
+
+---
+
+### G. MODEL DE ANALIZĂ
+
+*Andrei, colegul meu de bancă, a citit romanul „Baltagul”.*
+
+- **Andrei** — subiect
+- **colegul** — atribut substantival apozițional, în nominativ; apoziție dezvoltată, izolată prin două virgule
+- **meu** — atribut adjectival al lui *colegul*
+- **de bancă** — atribut substantival prepozițional al lui *colegul*
+- **a citit** — predicat verbal
+- **romanul** — complement direct (*ce a citit?*)
+- **„Baltagul”** — atribut substantival apozițional al lui *romanul*; apoziție simplă, neizolată
 
 ### `SES-S18-CD` — S18 — Complementul direct
 
@@ -2779,46 +5097,104 @@ O propoziție sau o construcție mai complexă:
 
 - **tip:** lecție
 - **parent:** `SES-S18-CD`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[MOR-002]], [[MOR-005]]
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Complementul direct (CD) este partea secundară de propoziție care arată obiectul asupra căruia se exercită direct acțiunea, răspunzând la întrebările *pe cine?* sau *ce?*
-- Se exprimă la **cazul Acuzativ**, cu sau fără prepoziția *pe*.
-- Îl determină numai **verbele tranzitive**.
+- **Definiție:** Complementul direct (CD) este partea secundară de propoziție care arată obiectul asupra căruia se exercită direct acțiunea. Răspunde la întrebările *pe cine?* și *ce?*.
+- Substantivul, pronumele și numeralul cu această funcție stau în **acuzativ**, cu sau fără prepoziția *pe*.
 
 ---
 
-### A. MIJLOACE DE EXPRIMARE
+### A. TERMENI REGENȚI
 
-1. **Substantiv la Acuzativ fără prepoziție:** *Citesc o carte.*
-2. **Substantiv la Acuzativ cu prepoziția *pe*:** *O ajut pe mama.*
-3. **Pronume personal:** *Îl ajut pe el.* / *O ajut.*
-4. **Pronume reflexiv:** *Se laudă mult.*
-5. **Numeral:** *Îi cunosc pe cei doi.*
-6. **Verb la infinitiv:** *Știe a cânta frumos.*
-7. **Verb la supin:** *Am de rezolvat o problemă.*
-8. **Propoziție completivă directă:** *Știu / că vine./*
+1. **Verb tranzitiv, la orice mod:** *Citesc **o carte**.* / *Citind **cartea**, a adormit.*
+2. **Locuțiune verbală tranzitivă:** *Țin minte **numărul**.*
+3. **Interjecție predicativă:** *Iată **casa**!*
 
----
-
-### B. ATENȚIE — VERBE CARE NU PERMIT CD
-
-Următoarele verbe par tranzitive (răspund la *pe cine?*), dar sunt **intranzitive** și cer **complement indirect**:
-- *a se baza pe*, *a conta pe*, *a miza pe*, *a paria pe*, *a fi gelos pe*, *a se enerva pe*, *a se supăra pe*.
-
-Ex: *Eu mă supăr **pe Ana**.* (CI, nu CD, deoarece verbul este reflexiv-intranzitiv)
+Unele verbe sunt tranzitive într-un enunț și intranzitive în altul:
+- *Vorbește **engleza**.* (CD: *o vorbește*) / *Vorbește încet.* (fără CD)
+- *Am urcat **bagajele**.* (CD: *le-am urcat*) / *Am urcat la etaj.* (fără CD)
 
 ---
 
-### C. REGULA PREPOZIȚIEI *PE*
+### B. MIJLOACE DE EXPRIMARE
 
-Prepoziția *pe* este obligatorie înaintea complementului direct exprimat prin:
-- Substantive proprii (nume de persoane): *Îl cheamă pe Ion.*
-- Pronume personale accentuate la Acuzativ: *Îl ajut pe el.*
-- Pronume demonstrative: *Îl ajut pe acesta.*
-- Numerale cu valoare pronominală: *Îi ajut pe cei doi.*
+1. **Substantiv fără prepoziție:** *Citesc **o carte**.*
+2. **Substantiv cu prepoziția *pe*:** *O ajut **pe mama**.*
+3. **Pronume:** *Îl ajut **pe el**.* / *Copilul **se** spală.* / ***Ce** citești?* / *Nu văd **nimic**.*
+4. **Numeral:** *I-am felicitat **pe amândoi**.*
+5. **Verb la infinitiv:** *Știe **a cânta** frumos.* / *Nu poate **veni**.*
+6. **Verb la supin:** *Am terminat **de scris**.*
+7. **Verb la gerunziu:** *Aud **tunând**.*
+8. **Interjecție:** *Aud **tic-tac**.*
+9. **Propoziție completivă directă:** *Știu / că vine./*
+
+**Construcția cu supin:** în *Am **de rezolvat o problemă***, *de rezolvat* este CD al verbului *am*, iar *o problemă* este CD al supinului (*ce am de rezolvat?*). În *Am o problemă **de rezolvat***, *o problemă* este CD al lui *am*, iar *de rezolvat* este atribut verbal.
+
+---
+
+### C. PREPOZIȚIA *PE*
+
+1. **Obligatorie**, de regulă, înaintea:
+   - numelor de persoane: *Îl aștept **pe Ion**.*
+   - pronumelor personale accentuate: *Îl ajut **pe el**.*
+   - pronumelor *cine*, *cineva*, *nimeni*: ***Pe cine** cauți?*
+   - demonstrativelor: *Îl iau **pe acesta**.* (dar, cu sens neutru: *Știu **asta**.*)
+   - numeralelor cu sens hotărât: *Îi ajut **pe cei doi**.*
+   - pronumelui relativ *care*.
+2. **Posibilă** la substantive comune care denumesc persoane: *Aștept **medicul**.* / *Îl aștept **pe medic**.*
+3. **Exclusă**, de regulă, la nume de lucruri și la *ce*, *ceva*, *nimic*: *Citesc **o carte**.*
+
+**Greșeală frecventă — *care* fără *pe*:**
+- Greșit: *cartea care am citit-o* / Corect: *cartea **pe care** am citit-o*
+- Forma *care* fără prepoziție este, de regulă, subiect: *cartea **care** mi-a plăcut*.
+
+---
+
+### D. DUBLAREA COMPLEMENTULUI DIRECT
+
+Același CD poate apărea de două ori: o dată prin substantiv sau pronume accentuat și o dată prin forma neaccentuată (*îl*, *o*, *îi*, *le* etc.). Este un singur CD.
+- **Anticipare:** ***O** ajut **pe mama**.*
+- **Reluare:** ***Cartea** am citit-**o** ieri.*
+- **De regulă, dublarea este obligatorie** la pronumele personal accentuat (*Îl ajut pe el*, nu *Ajut pe el*) și la *pe care* (*cartea pe care am citit-o*, nu *cartea pe care am citit*).
+- De regulă nu se dublează substantivul cu sens nehotărât și pronumele *cine*, *cineva*, *nimeni*: *Citesc o carte.*
+
+---
+
+### E. TOPICĂ ȘI PUNCTUAȚIE
+
+- CD stă de obicei după verb. Așezat înainte, este adesea reluat.
+- Nu se desparte de verb printr-o virgulă. Un element izolat dintre ele stă între două virgule: *Am citit, în vacanță, trei romane.*
+
+---
+
+### F. CONFUZII FRECVENTE
+
+1. **CD sau subiect?** Verbul se acordă cu subiectul.
+   - *Librarul vinde **cărți**.* → CD / *Se vând **cărți**.* → subiect
+   - *Îmi place **cartea**.* → subiect (*îmi plac cărțile*)
+   - ***Mă** doare **capul**.* → *capul* = subiect; *mă* = CD
+2. **CD sau complement prepozițional cu *pe*?** Numai CD poate fi dublat prin *îl*, *o*, *îi*, *le*.
+   - *Îl supăr **pe Radu**.* → CD
+   - *Mă supăr **pe Radu**.* → complement prepozițional
+   - La fel, cer complement prepozițional: *a se baza pe*, *a conta pe*, *a se bizui pe*, *a se enerva pe*.
+3. **CD sau circumstanțial?**
+   - *A citit **două cărți**.* → CD (*ce?*; *le-a citit*)
+   - *A mers **două ore**.* → circumstanțial de timp (*cât timp?*)
+
+---
+
+### G. MODEL DE ANALIZĂ
+
+*Pe Ioana am așteptat-o ieri două ore în fața școlii.*
+
+- **am așteptat** — predicat verbal; subiect inclus (*eu* sau *noi*)
+- **pe Ioana ... -o** — complement direct, reluat prin *-o* (*pe cine?*)
+- **ieri** — circumstanțial de timp (*când?*)
+- **ore** — circumstanțial de timp (*cât timp?*); **două** — atribut adjectival
+- **în fața școlii** — circumstanțial de loc (*unde?*)
 
 #### `LES-S18-CD-02` — Completiva directă
 
@@ -2833,7 +5209,7 @@ Prepoziția *pe* este obligatorie înaintea complementului direct exprimat prin:
 
 ---
 
-### A. TERMENI REGENTI
+### A. TERMENI REGENȚI
 
 1. **Verb tranzitiv (la mod personal sau nepersonal):**
    - *Văd / că ai terminat tema./*
@@ -2885,52 +5261,15 @@ Când este introdusă prin pronume relative cu prepoziția *pe*, completiva dire
 ### E. TOPICĂ ȘI PUNCTUAȚIE
 
 - **Postpusă regentei:** De regulă **nu se desparte prin virgulă** (*Știu ce vrei*, *Vreau să merg*).
-- **Antepusă regentei:** Se desparte prin virgulă când este reluată prin clitic pronominal (*Ce ai promis ieri,/ **aceea** să respecți.*).
+- **Antepusă regentei:** Se desparte prin virgulă când este reluată printr-un pronume demonstrativ (*Ce ai promis ieri,/ **aceea** să respecți.*).
 
 ---
 
-### F. CONFUSII FRECVENTE: CD vs. SUBIECTIVĂ (SB)
+### F. CONFUZII FRECVENTE: CD vs. SUBIECTIVĂ (SB)
 
 - Verbele impersonale reflexive sau expresiile impersonale cer **Subiectivă**, nu Completivă Directă:
   - *Se știe / că a reușit./* → **SB** (*se știe* este verb reflexiv impersonal).
   - *Știu / că a reușit./* → **CD** (*știu* este verb personal tranzitiv: *eu știu ce?*).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S18-CD`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția completivă directă (CD) este subordonata care îndeplinește la nivel de frază rolul de **complement direct** al verbului tranzitiv din regentă. Răspunde la întrebările *pe cine?*, *ce?*.
-
----
-
-### A. TERMENI REGENTI
-
-1. **Verb tranzitiv la mod personal:** *Știu / ce ai făcut./*
-2. **Verb tranzitiv la mod nepersonal (infinitiv, gerunziu, supin):**
-   - *Dorind / să afle adevărul,/ a pus întrebări.*
-   - *Avea de demonstrat / că are dreptate./*
-3. **Locuțiune verbală tranzitivă:**
-   - *A adus la cunoștință / că meciul s-a amânat./*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Conjuncții: *că, să, ca... să, dacă, de*;
-- Pronume relative: *cine, ce, care, cât, ceea ce*;
-- Adverbe relative: *unde, când, cum, cât* (*Nu știu / unde a plecat./*).
-
----
-
-### C. TOPICĂ ȘI PUNCTUAȚIE
-
-- De regulă stă după regentă și **nu se desparte prin virgulă** (*Am auzit că ai reușit*).
-- Dacă este antepusă, se desparte prin virgulă dacă se dorește sublinierea ei (*Ce-ai spus,/ n-am înțeles.*).
 
 ### `SES-S18-CI` — S18 — Complementul indirect
 
@@ -2942,47 +5281,76 @@ Când este introdusă prin pronume relative cu prepoziția *pe*, completiva dire
 
 - **tip:** lecție
 - **parent:** `SES-S18-CI`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[MOR-002]], [[MOR-005]], [[MOR-009]]
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Complementul indirect (CI) este partea secundară de propoziție care arată obiectul în legătură cu care se face acțiunea, fără ca acțiunea să fie îndreptată direct spre el. Răspunde la întrebările *cui?*, *despre cine/ce?*, *la cine/ce?*, *de cine/ce?*, *față de cine/ce?*
+- **Definiție:** Complementul indirect (CI) este partea secundară de propoziție în cazul **dativ, fără prepoziție**, care arată cui i se adresează sau i se atribuie acțiunea ori însușirea. Răspunde la întrebarea *cui?*. Grupurile cu prepoziție cerută de termenul regent (*mă gândesc la tine*, *mă bazez pe el*) sunt **complemente prepoziționale**; vezi lecția „Complementul prepozițional”.
 
 ---
 
-### A. CAZURILE ȘI FORMELE DE EXPRIMARE
+### A. TERMENI REGENȚI
 
-#### 1. Cazul Dativ (fără prepoziție):
-- *Îi ofer flori mamei.* (substantiv, D)
-- *Le dau lor un premiu.* (pronume, D)
-- *Reușita se datorează muncii.* (prepoziție *datorită* + D)
-
-#### 2. Cazul Acuzativ (cu prepoziție):
-- *Mă gândesc la tine.* (prep. *la*)
-- *Mă bazez pe el.* (prep. *pe*, verb reflexiv-intranzitiv)
-- *Mă tem de examen.* (prep. *de*)
-
-#### 3. Cazul Genitiv (cu locuțiune prepozițională):
-- *Câinele s-a năpustit asupra hoțului.*
-- *Ne-am opus împotriva deciziei.*
+- **Verb:** *Îi ofer flori mamei.* / *Reușita se datorează muncii.*
+- **Locuțiune verbală:** *Arbitrul a pus capăt discuției.*
+- **Adjectiv:** *Este un sfat util tuturor.*
+- **Adverb (mai rar):** *Juriul a interpretat regula favorabil echipei noastre.*
+- **Interjecție:** *Bravo ție!* / *Vai mie!*
 
 ---
 
 ### B. MIJLOACE DE EXPRIMARE
 
-1. Substantiv (orice caz cu prepoziție sau D fără prepoziție);
-2. Pronume personal, reflexiv, demonstrativ, interogativ-relativ;
-3. Numeral;
-4. Verb la infinitiv (*M-am săturat a tot aștepta*) sau supin (*M-am plictisit de așteptat*);
-5. Propoziție completivă indirectă: *M-am gândit / la ce mi-ai spus./*
+1. **Substantiv în dativ:** *Îi ofer flori mamei.*
+2. **Pronume în dativ:** *Le dau lor un premiu.* (personal) / *Își acordă o șansă.* (reflexiv) / *Nu i-am spus nimănui.* (negativ) / *Cui i-ai scris?* (interogativ)
+3. **Numeral în dativ:** *Le-am oferit amândurora premii.*
+4. **Propoziție completivă indirectă:** *I-am mulțumit / cui m-a ajutat./*
+
+**Formele neaccentuate** de dativ sunt *îmi, îți, îi, își, ne, vă, le*. În grupuri apar forme scurte: ***Mi**-l dă.* / ***I**-a scris.* / ***Ni** le-a trimis.*
 
 ---
 
-### C. ATENȚIE — DATIVUL POSESIV
+### C. DUBLAREA COMPLEMENTULUI INDIRECT
 
-Dativul reflexiv *îmi*, *îți*, *își* pe lângă un substantiv este **atribut pronominal în dativ posesiv**, nu complement indirect:
-- *Eu **îmi** spăl cămașa.* (reflexiv, atribut pronominal al lui *cămașa*)
+Același complement indirect poate apărea de două ori: ***Îi** ofer flori **mamei**.* Ambele forme sunt complemente indirecte ale aceluiași verb și numesc aceeași persoană.
+
+- **De regulă, dublarea este necesară** când complementul este un pronume personal accentuat pe lângă un verb (*Îmi spune mie*, nu *Spune mie*) sau un nume de persoană așezat înaintea verbului (*Elevului i-am dat cartea*).
+- **Dublarea este frecventă, dar nu obligatorie** când numele de persoană stă după verb: *Le-am mulțumit părinților.* / *Am mulțumit părinților.*
+- **Dublarea lipsește adesea** la numele de lucruri: *Reușita se datorează muncii.*
+
+---
+
+### D. TOPICĂ ȘI PUNCTUAȚIE
+
+- Complementul indirect stă de obicei după verb, dar poate fi așezat și înaintea lui, pentru subliniere.
+- Forma neaccentuată stă, de regulă, înaintea verbului. La imperativul afirmativ și la gerunziu trece după el: *Spune-i!* / *spunându-i*.
+- Verbul nu se desparte prin virgulă de complementul indirect. Un element izolat dintre ele se pune între două virgule: *I-am dat, firește, colegului cartea.*
+- Complementele indirecte de același fel se despart prin virgulă sau se leagă prin *și*: *Le-am scris mamei, tatei și bunicilor.*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **CI sau dativ posesiv:** *Îmi cumpăr o cămașă.* (*cui?* → CI) / *Îmi spăl cămașa.* (= cămașa **mea** → atribut pronominal). Dativul posesiv poate fi reflexiv (*Își spală mâinile*) sau personal (*I-am cunoscut fratele*). Testul: se poate înlocui cu *meu, tău, său, lui*.
+2. **CI sau atribut în genitiv:** *I-am dat **elevului** cartea.* (*cui?* → dativ, CI) / *Cartea **elevului** este nouă.* (*a cui?* → genitiv, atribut). *Am dat cartea elevului* poate avea ambele înțelesuri; în *I-am dat elevului cartea*, dublarea prin *i-* și topica arată că este vorba de CI.
+3. **CI sau complement direct:** *Ne scrie.* (*cui?* → CI) / *Ne vede.* (*pe cine?* → CD).
+4. **CI sau subiect:** *Adolescenților le plac melodiile.* → *melodiile* = subiect; *adolescenților*, *le* = CI.
+5. **Dativ cu prepoziție:** *datorită*, *mulțumită*, *grație*, *conform*, *contrar* cer dativul, dar grupul nu este CI: *Datorită ție am reușit.* (circumstanțial de cauză) / *A acționat conform legii.* (circumstanțial de mod).
+6. **Dativ pe lângă un substantiv:** este atribut, nu CI: *Acordarea de premii elevilor a durat o oră.*
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Elevii i-au oferit profesoarei un buchet de flori.*
+
+- *Elevii* – subiect, substantiv în nominativ;
+- *au oferit* – predicat verbal;
+- *i-* – complement indirect, pronume personal, formă neaccentuată, dativ; dublează *profesoarei*;
+- *profesoarei* – complement indirect (*cui i-au oferit?*), substantiv în dativ;
+- *un buchet* – complement direct (*ce au oferit?*), substantiv în acuzativ;
+- *de flori* – atribut substantival prepozițional al lui *buchet*, substantiv în acuzativ.
 
 #### `LES-S18-CI-02` — Completiva indirectă
 
@@ -2997,7 +5365,7 @@ Dativul reflexiv *îmi*, *îți*, *își* pe lângă un substantiv este **atribu
 
 ---
 
-### A. TERMENI REGENTI
+### A. TERMENI REGENȚI
 
 1. **Verb sau locuțiune verbală (tranzitivă sau intranzitivă) care cere Dativul:**
    - *I-am oferit ajutorul / cui a solicitat./*
@@ -3013,10 +5381,10 @@ Dativul reflexiv *îmi*, *îți*, *își* pe lângă un substantiv este **atribu
 
 ### B. ELEMENTE INTRODUCTIVE DE RELAȚIE
 
-- **Pronume relative la cazul Dativ:** *cui, căruia, căreia, cărora, celor ce*;
+- **Pronume relative la cazul Dativ:** în special *cui*;
   - *I-am povestit întâmplarea / cui a vrut să asculte./*
-  - *Am trimis scrisori / cărora s-au înscris la curs./*
-- **Pronume nehotărâte la cazul Dativ:** *oricui, fiecăruia*;
+  - *Am trimis o scrisoare / cui s-a înscris la curs./*
+- **Pronume nehotărâte cu valoare relativă, la Dativ:** *oricui*;
   - *Îi acord atenție / oricui îmi solicită sprijinul./*
 - **Adjective pronominale relative/nehotărâte în Dativ:**
   - *I-am dat cartea / cărui elev a cerut-o./*
@@ -3030,7 +5398,7 @@ Dativul reflexiv *îmi*, *îți*, *își* pe lângă un substantiv este **atribu
   - *Îi acordăm respect învingătorului. (CI)* → *Îi acordăm respect / cui a câștigat competiția./ (CI)*
   - *Răspunde numai colegului. (CI)* → *Răspunde numai / cui îl întreabă./ (CI)*
 - **Contragere (Propoziție Completivă Indirectă → Complement Indirect):**
-  - *Cine muncește / i se cuvine răsplata./ (CI)* → *Muncitorului i se cuvine răsplata. (CI)*
+  - *Cui a câștigat / i-am oferit premiul./ (CI)* → *I-am oferit premiul câștigătorului. (CI)*
   - *Am urat succes / cui pleca la drum./ (CI)* → *Am urat succes călătorului. (CI)*
 
 ---
@@ -3048,11 +5416,11 @@ La fel ca la complementul indirect în Dativ din propoziție, completiva indirec
 ### E. TOPICĂ ȘI PUNCTUAȚIE
 
 - **Postpusă regentei:** De regulă, nu se desparte prin virgulă dacă este neizolată (*Dăruiește cartea cui dorește să citească*). Dacă este anticipată insistent sau adăugată ca o lămurire suplimentară, poate fi izolată prin virgulă.
-- **Antepusă regentei:** Se desparte **obligatoriu prin virgulă** dacă este reluată în regentă prin pronume clitic (*Cui mă roagă,/ îi răspund cu plăcere.*).
+- **Antepusă regentei:** Poate fi detașată prin virgulă când este pusă în relief (*Cui mă roagă, îi răspund cu plăcere*). Dublarea printr-un clitic nu impune singură virgula.
 
 ---
 
-### F. CONFUSII FRECVENTE ȘI CAPCANE DE ANALIZĂ
+### F. CONFUZII FRECVENTE ȘI CAPCANE DE ANALIZĂ
 
 1. **Completiva indirectă (Dativ) vs. Completiva prepozițională (Acuzativ):**
    - *I-am mulțumit / cui m-a salvat./* (CI: răspunde la *cui?*, cere cazul Dativ).
@@ -3060,40 +5428,6 @@ La fel ca la complementul indirect în Dativ din propoziție, completiva indirec
 2. **Completiva indirectă vs. Propoziția subiectivă:**
    - *Cui învață / **îi** place cartea./* → *îi place* este un verb personal cu subiectul *cartea*; subordonata 1 răspunde la *cui?* și este **completivă indirectă**.
    - *Cine învață / are de toate./* → subordonata 1 răspunde la *cine are?* și este **propoziție subiectivă**.
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S18-CI`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția completivă indirectă (CI) este subordonata care îndeplinește la nivel de frază rolul de **complement indirect în Dativ** al verbului din regentă. Răspunde la întrebarea *cui?*.
-
----
-
-### A. TERMENI REGENTI
-
-1. **Verb care cere Dativul:** *I-am oferit sprijin / cui a solicitat./*
-2. **Adjectiv care cere Dativul:** *El este recunoscător / cui l-a ajutat./*
-3. **Adverb sau interjecție:** *Bravo / cui a răspuns corect!*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Pronume relative la cazul Dativ: *cui, căruia, căreia, cărora, celor ce*;
-- Pronume nehotărâte: *oricui*.
-
----
-
-### C. DUBLA EXPRIMARE
-
-La fel ca la complementul indirect în Dativ, completiva indirectă este frecvent anticipată sau reluată în regentă printr-o formă clitică de Dativ:
-- *Cui muncește,/ **îi** dăm răsplată.* (reluare prin *îi*).
-- ***I**-am trimis cartea / cui m-a rugat./* (anticipare prin *i-*).
 
 ### `SES-S19` — S19 — Complementul prepozițional
 
@@ -3105,45 +5439,82 @@ La fel ca la complementul indirect în Dativ, completiva indirectă este frecven
 
 - **tip:** lecție
 - **parent:** `SES-S19`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[MOR-009]]
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Complementul prepozițional (CP) este complementul indirect exprimat **obligatoriu cu o prepoziție sau locuțiune prepozițională** specifică verbului regent. Prepoziția este impusă de verb și nu poate fi schimbată.
+- **Definiție:** Complementul prepozițional (CP) este partea secundară de propoziție introdusă printr-o **prepoziție sau locuțiune prepozițională cerută de termenul regent**. Răspunde la întrebări care cuprind prepoziția: *la cine?*, *la ce?*, *de cine?*, *despre ce?*, *pe cine?*, *asupra cui?*. Este distinct de complementul indirect, care stă în dativ, fără prepoziție. Manualele mai vechi îl includeau la complementul indirect.
 
 ---
 
-### A. DIFERENȚA FAȚĂ DE COMPLEMENTUL INDIRECT SIMPLU
+### A. DIFERENȚA FAȚĂ DE COMPLEMENTUL INDIRECT
 
-- **Complementul indirect** la Dativ (fără prepoziție): *Îi ofer mamei flori.* (prepoziția nu este cerută de verb)
-- **Complementul prepozițional**: prepoziția este cerută lexical de verb și nu poate lipsi:
+- **Complementul indirect:** regentul cere dativul, fără prepoziție: *Îi ofer mamei flori.* (*cui?*)
+- **Complementul prepozițional:** regentul cere o anumită prepoziție:
   - *Mă gândesc **la** tine.* (nu: *Mă gândesc tine*)
   - *Mă bazez **pe** el.*
   - *Se ocupă **de** copii.*
 
----
+Același verb le poate avea pe amândouă: *I-am povestit **Anei** (CI) **despre excursie** (CP).*
 
-### B. VERBE CU COMPLEMENT PREPOZIȚIONAL SPECIFIC
-
-- *a se gândi la*, *a se bucura de*, *a depinde de*, *a se ocupa de*, *a ține la*, *a aspira la*
-- *a se interesa de*, *a vorbi despre*, *a conta pe*, *a miza pe*
-- *a fi mândru de*, *a fi indiferent față de*, *a fi supărat pe*
+Schimbarea prepoziției poate modifica sensul: *Ține **la** echipă.* (îi este dragă) / *Ține **cu** echipa.* (o susține).
 
 ---
 
-### C. MIJLOACE DE EXPRIMARE
+### B. TERMENI REGENȚI
+
+- **Verb:** *a se gândi la*, *a se bucura de*, *a depinde de*, *a se teme de*, *a se ocupa de*, *a ține la*, *a aspira la*, *a se interesa de*, *a vorbi despre*, *a conta pe*, *a miza pe*, *a opta pentru*.
+- **Locuțiune verbală:** *Are grijă de fratele mai mic.*
+- **Adjectiv:** *mândru de*, *capabil de*, *dornic de*, *indiferent față de*, *supărat pe*. În *Ana este mândră de tine*, regentul este adjectivul *mândră*, nu verbul *este*: grupul rămâne și fără verb (*o mamă mândră de copiii ei*).
+- **Interjecție (rar):** *Vai de leneși!*
+
+---
+
+### C. CAZURI ȘI MIJLOACE DE EXPRIMARE
+
+Cazul este impus de prepoziție: **acuzativ** (*Mă tem de examen*) sau **genitiv** (*Câinele s-a năpustit asupra hoțului*; *Au votat împotriva deciziei*).
 
 1. **Substantiv:** *Se gândește la examen.*
-2. **Pronume:** *Se gândește la tine.*
-3. **Verb la infinitiv:** *S-a hotărât să plece.* / *Se bucură de a câștiga.*
-4. **Propoziție completivă prepozițională:** *Se gândește / la ce i-ai spus./*
+2. **Pronume:** *Mă bazez pe tine.* / *Nu se teme de nimic.*
+3. **Numeral:** *Mă bazez pe amândoi.*
+4. **Verb la infinitiv sau la supin:** *Se teme de a vorbi în public.* / *M-am plictisit de așteptat.*
+5. **Propoziție completivă prepozițională:** *Se gândește / la ce i-ai spus./*
 
 ---
 
-### D. ATENȚIE
+### D. TOPICĂ ȘI PUNCTUAȚIE
 
-Complementul prepozițional NU trebuie confundat cu **circumstanțialul de loc** (*Merg la școală* — unde?) sau cu **circumstanțialul de mod** (*Se comportă cu demnitate* — cum?). Criteriul este că prepoziția complementului prepozițional este **cerută lexical** de verb, nu facultativă.
+- Stă de obicei după regent. Poate fi mutat înainte, pentru subliniere, fără virgulă: *Pe tine mă bazez.*
+- Verbul nu se desparte prin virgulă de complementul prepozițional. Un element izolat dintre ele se pune între două virgule: *Mă gândesc, firește, la tine.*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+Aceeași prepoziție poate introduce funcții diferite. Contează regentul și întrebarea.
+
+1. **Circumstanțial de loc:** *Se gândește la școală.* (*la ce?* → CP) / *Merge la școală.* (*unde?* → CL). Testul: locul se poate înlocui cu *acolo*.
+2. **Circumstanțial de timp:** *Se gândește la prânz.* (la masa de prânz → CP) / *Se întoarce la prânz.* (*când?* → CT).
+3. **Circumstanțial de cauză:** *Se teme de frig.* (*de ce anume?* → CP) / *Tremură de frig.* (= din cauza frigului → CZ).
+4. **Circumstanțial de scop:** *A optat pentru excursie.* (*pentru ce?* → CP) / *Economisește pentru excursie.* (*cu ce scop?* → CS).
+5. **Circumstanțial de mod:** *Se ocupă cu pictura.* (*cu ce?* → CP) / *Pictează cu răbdare.* (*cum?* → CM).
+6. **Complement direct cu *pe*:** *Îl ajut pe Ion.* → CD, pentru că numele se poate înlocui cu *îl*: *Îl ajut.* / *Mă bazez pe Ion.* → CP, pentru că *pe* se păstrează: *Mă bazez pe el.*
+7. **Atribut prepozițional:** *Se teme de câini.* (regent verb → CP) / *Teama de câini i-a trecut.* (regent substantiv → AT).
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Ana este mândră de fratele ei / și se bazează pe sfaturile lui./*
+
+- *Ana* – subiect, substantiv în nominativ;
+- *este mândră* – predicat nominal: *este* = verb copulativ, *mândră* = nume predicativ, adjectiv;
+- *de fratele* – complement prepozițional al adjectivului *mândră* (*de cine?*), substantiv în acuzativ;
+- *ei* – atribut pronominal genitival al lui *fratele*;
+- *se bazează* – predicat verbal; subiectul subînțeles este *Ana*;
+- *pe sfaturile* – complement prepozițional al verbului *se bazează* (*pe ce?*), substantiv în acuzativ;
+- *lui* – atribut pronominal genitival al lui *sfaturile*.
 
 #### `LES-S19-02` — Completiva prepozițională
 
@@ -3154,11 +5525,11 @@ Complementul prepozițional NU trebuie confundat cu **circumstanțialul de loc**
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Propoziția completivă prepozițională (CP) îndeplinește la nivel de frază rolul unui **complement prepozițional**, constituind obiectul obligatoriu cerut cu prepoziție de un verb, adjectiv sau adverb din regentă. Răspunde la întrebări prepoziționale: *la ce?*, *la cine?*, *despre ce?*, *despre cine?*, *pentru ce?*, *de cine/ce?*, *cu cine/ce?*.
+- **Definiție:** Propoziția completivă prepozițională (CP) îndeplinește la nivel de frază rolul unui **complement prepozițional**, corespunzând unui grup prepozițional cerut de un verb, adjectiv sau adverb din regentă. Răspunde la întrebări prepoziționale: *la ce?*, *la cine?*, *despre ce?*, *despre cine?*, *pentru ce?*, *de cine/ce?*, *cu cine/ce?*.
 
 ---
 
-### A. TERMENI REGENTI ȘI VERBE CU REGIM PREPOZIȚIONAL
+### A. TERMENI REGENȚI ȘI VERBE CU REGIM PREPOZIȚIONAL
 
 1. **Verbe și locuțiuni verbale cu prepoziție obligatorie:**
    - *a se gândi la, a spera la, a visa la*;
@@ -3170,7 +5541,7 @@ Complementul prepozițional NU trebuie confundat cu **circumstanțialul de loc**
    - *apt pentru, dornic de, capabil de, mândru de, sigur de, mulțumit de*:
    - *Este capabil / să rezolve problema fără ajutor./*
 3. **Adverbe sau interjecții:**
-   - *Departe de a crede așa ceva, a ascultat în tăcere.*
+   - *Vai / de cine nu învață la timp!/*
 
 ---
 
@@ -3179,7 +5550,7 @@ Complementul prepozițional NU trebuie confundat cu **circumstanțialul de loc**
 - **Conjuncții subordonatoare:** *că, să, ca să, dacă, de*;
   - *Mă gândesc / să plec în excursie./*
   - *Mă mir / că a sosit atât de repede./*
-  - *Mă întreb / dacă va reuși la examen./*
+  - *Mă îndoiesc / că va reuși la examen./*
 - **Pronume și adjective pronominale relative precedate de prepoziție:** *la ce, despre cine, cu cine, pe ce, de ceea ce*;
   - *Mă bazez / pe ce mi-ai promis ieri./*
   - *Vorbim / despre cine a câștigat concursul./*
@@ -3206,51 +5577,14 @@ Complementul prepozițional NU trebuie confundat cu **circumstanțialul de loc**
 
 ---
 
-### E. CONFUSII FRECVENTE ȘI DIFERENȚIERE SINTACTICĂ
+### E. CONFUZII FRECVENTE ȘI DIFERENȚIERE SINTACTICĂ
 
 1. **CP vs. Completivă Indirectă (CI):**
    - Completiva indirectă cere cazul **Dativ fără prepoziție** (*cui?*): *I-am mulțumit / cui m-a sprijinit./*
-   - Completiva prepozițională cere **prepoziție + Acuzativ** (*la ce? de ce?*): *Mă gândesc / la cine m-a sprijinit./*
+   - Completiva prepozițională corespunde unui complement cu prepoziție. Poate avea un relativ precedat de prepoziție (*Mă gândesc la cine m-a sprijinit*) sau poate fi introdusă printr-o conjuncție (*Se teme că va întârzia*).
 2. **CP vs. Circumstanțiale de loc sau mod cu prepoziții similare:**
    - *Mă gândesc / la ce s-a întâmplat./* (CP: *la* e cerut de verbul *a se gândi*, nu e locație fizică).
-   - *Am alergat / până la cealaltă clădire./* (CL: indică o limită în spațiul fizic).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S19`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția completivă prepozițională (CP) este subordonata care îndeplinește la nivel de frază funcția de **complement prepozițional** cerut lexical de verbul din regentă. Răspunde la întrebări prepoziționale: *la ce?*, *de ce?*, *despre ce?*, *cu cine?*, *pentru ce?*.
-
----
-
-### A. TERMENI REGENTI
-
-Verbe sau locuțiuni verbale care cer în mod obligatoriu o prepoziție:
-- *a se gândi la*, *a se bucura de*, *a se teme de*, *a se mira de*, *a discuta despre*, *a se baza pe*.
-- *Exemple:*
-  - *Mă gândesc / să plec în excursie./*
-  - *Se bucură / că a luat examenul./*
-  - *Se teme / să nu greșească./*
-  - *Mă bazez / pe ce mi-ai promis./*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Conjuncții: *că, să, ca... să, dacă*;
-- Pronume relative precedate de prepoziție: *la ce, de cine, despre care, pe cine*;
-- Adverbe relative: *la cum a procedat*.
-
----
-
-### C. DIFERENȚIERE SINTACTICĂ
-
-Nu se confundă cu circumstanțialele de loc sau mod. Prepoziția din regentă este strâns legată de verbul regent (*a se gândi la* = trăsătură a verbului, nu o locație fizică).
+   - *Am alergat / până unde se termina strada./* (CL: indică o limită în spațiul fizic).
 
 ### `SES-S20-MOD` — S20 — Circumstanțialul de mod
 
@@ -3262,42 +5596,82 @@ Nu se confundă cu circumstanțialele de loc sau mod. Prepoziția din regentă e
 
 - **tip:** lecție
 - **parent:** `SES-S20-MOD`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[MOR-007]]
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Circumstanțialul de mod (CM) este partea secundară de propoziție care arată **modul în care se desfășoară** acțiunea sau gradul/intensitatea unei însușiri. Răspunde la întrebările *cum?*, *în ce fel?*, *cât?*, *în ce măsură?*
+- **Definiție:** Circumstanțialul de mod (CM), numit și „complement circumstanțial de mod”, este partea secundară de propoziție care arată **modul în care se desfășoară** acțiunea sau măsura ori gradul unei acțiuni sau însușiri. Răspunde la întrebările *cum?*, *în ce fel?*, *cât?*, *în ce măsură?*.
 
 ---
 
-### A. MIJLOACE DE EXPRIMARE
+### A. TERMENI REGENȚI
 
-1. **Adverb de mod:** *Scrie frumos.* / *Merge agale.*
-2. **Locuțiune adverbială de mod:** *Lucrează pe furiș.* / *Cântă de minune.*
-3. **Substantiv la Acuzativ:** *Doarme buștean.* / *Tace chitic.*
-4. **Adjectiv provenit din adverb (invariabil):** *Vorbește prostește.*
+- **Verb sau locuțiune verbală:** *Scrie frumos.* / *Și-a adus aminte cu greu.*
+- **Adjectiv:** *Era vizibil emoționată.*
+- **Adverb:** *Aleargă mai repede decât mine.*
+- **Interjecție predicativă:** *Hai repede!*
+
+---
+
+### B. FELURI
+
+1. **Propriu-zis** (*cum?*, *în ce fel?*): *Merge agale.*
+2. **De măsură sau de cantitate** (*cât?*, *cu cât?*, *în ce măsură?*): *S-a schimbat mult.* / *Biletul s-a scumpit cu zece lei.*
+3. **Comparativ:** numește termenul cu care se face comparația:
+   - *El este mai înalt decât fratele său.* (*decât fratele său* = CM comparativ)
+   - *Aleargă la fel de repede ca tine.* (*ca tine* = CM comparativ)
+
+În comparații, după *decât* și *ca*, pronumele personal stă în acuzativ: *mai înalt decât mine*, nu *decât eu*. În *Scrie mai bine decât tine* sunt două circumstanțiale: *mai bine* (propriu-zis) și *decât tine* (comparativ).
+
+---
+
+### C. MIJLOACE DE EXPRIMARE
+
+1. **Adverb de mod:** *Scrie frumos.* Poate proveni:
+   - din substantiv: *Doarme buștean.* / *Tace chitic.*
+   - din participiu: *Vorbește deschis.*
+   - prin derivare cu sufixul *-ește*: *Vorbește prostește.*
+2. **Locuțiune adverbială de mod:** *A intrat pe furiș.* / *Cântă de minune.*
+3. **Substantiv sau pronume cu prepoziție:** *Se comportă cu demnitate.* (acuzativ) / *A acționat conform legii.* (dativ) / *S-a comportat asemenea lui.* (dativ)
+4. **Numeral:** *A repetat de două ori.* / *Înaintau doi câte doi.*
 5. **Verb la gerunziu:** *Vine șchiopătând.*
-6. **Verb la participiu:** *Vorbește deschis.*
-7. **Verb la supin:** *E mai ușor de spus decât de făcut.*
-8. **Substantiv la Ac. cu prepoziție:** *Se comportă cu demnitate.* / *Lucrează cu sârguință.*
-9. **Comparativ de superioritate/inferioritate:** *Scrie mai bine decât tine.*
+6. **Verb la infinitiv:** *A plecat fără a saluta.*
+7. **Verb la supin:** *E mai ușor de spus decât de făcut.* (*decât de făcut* = CM comparativ; *de spus* = subiect)
+8. **Interjecție:** *Mașina mergea hopa-hopa.*
+9. **Propoziție circumstanțială de mod:** *A procedat / cum a știut./*
 
 ---
 
-### B. CIRCUMSTANȚIALUL DE MOD COMPARATIV
+### D. TOPICĂ ȘI PUNCTUAȚIE
 
-În structuri de tip comparativ, complementul față de care se face comparația este tot CM:
-- *El este mai înalt decât fratele său.* (*decât fratele său* = CM comparativ)
-- *Aleargă la fel de repede ca tine.* (*ca tine* = CM comparativ)
+- După verb, circumstanțialul strâns legat de el nu se desparte prin virgulă: *Lucrează cu răbdare.*
+- Între subiect și predicat se poate izola, dar nu este obligatoriu; dacă se izolează, se pun ambele virgule: *Elevii, în liniște, au ieșit.*
+- La începutul propoziției, de obicei nu cere virgulă dacă este scurt: *Încet se lăsa seara.* Construcția cu gerunziu așezată la început se desparte de regulă: *Șchiopătând, a ajuns la mal.*
 
 ---
 
-### C. ATENȚIE — CONFUZII FRECVENTE
+### E. CONFUZII FRECVENTE
 
-- Verbele la participiu pe lângă un verb sunt **CM**: *Vorbește răgușit.*
-- Verbele la participiu pe lângă un substantiv sunt **atribute adjectivale**: *Voce răgușită.*
-- Adverbele *bine*, *rău*, *repede* etc. pe lângă un verb = CM; pe lângă un substantiv = **atribute adverbiale**: *Omul bine îmbrăcat a plecat.*
+1. **Adverb sau adjectiv:** *Copilul scrie frumos.* (*cum scrie?* → adverb, CM) / *Copilul frumos scrie.* (*care copil?* → adjectiv, atribut). Testul este pluralul: *Copiii scriu frumos*, dar *copiii frumoși*.
+2. **Participiu devenit adverb:** *Ea vorbește răgușit.* (*cum?* → CM) / *Are o voce răgușită.* (acordat cu *voce* → atribut adjectival).
+3. **„Bine” sau „bun”:** pe lângă verb se folosește adverbul: *Cântă bine.* Pe lângă substantiv se folosește de regulă adjectivul: *un cântec bun*.
+4. **CM sau nume predicativ:** *Ana cântă bine.* (verb predicativ → CM) / *Ana este bine.* (*este* e copulativ și are nevoie de *bine* ca să formeze predicatul → nume predicativ).
+5. **CM sau atribut:** *Merge repede.* (regent verb → CM) / *Mersul repede obosește.* (regent substantiv → atribut adverbial). *Lucrează cu răbdare.* (CM) / *Un om cu răbdare reușește.* (atribut substantival prepozițional).
+6. **Gerunziul** nu este mereu CM: *Vine șchiopătând.* (*cum?* → CM) / *Neînvățând, a luat o notă mică.* (*din ce cauză?* → CZ).
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Ana desenează cu răbdare / și vorbește mai încet decât fratele ei./*
+
+- *Ana* – subiect, substantiv în nominativ;
+- *desenează*, *vorbește* – predicate verbale; subiectul subînțeles al lui *vorbește* este *Ana*;
+- *cu răbdare* – circumstanțial de mod propriu-zis (*cum desenează?*), substantiv în acuzativ cu prepoziție;
+- *mai încet* – circumstanțial de mod propriu-zis (*cum vorbește?*), adverb la comparativul de superioritate;
+- *decât fratele* – circumstanțial de mod comparativ, pe lângă *mai încet*, substantiv în acuzativ;
+- *ei* – atribut pronominal genitival al lui *fratele*.
 
 #### `LES-S20-MOD-02` — Circumstanțiala de mod
 
@@ -3326,7 +5700,7 @@ Nu se confundă cu circumstanțialele de loc sau mod. Prepoziția din regentă e
 
 ---
 
-### B. TERMENI REGENTI
+### B. TERMENI REGENȚI
 
 1. **Verb sau locuțiune verbală:** *A procedat / cum a știut mai bine./*
 2. **Adjectiv:** *Este frumos / cum rar se poate vedea./*
@@ -3337,11 +5711,11 @@ Nu se confundă cu circumstanțialele de loc sau mod. Prepoziția din regentă e
 
 ### C. ELEMENTE INTRODUCTIVE DE RELAȚIE
 
-- **Adverbe relative de mod:** *cum, precum, cât, precum și, cum și*;
+- **Adverbe relative de mod:** *cum, precum, cât*;
 - **Locuțiuni conjuncționale:** *după cum, după cât, pe cât, ca și cum, ca și când, de parcă, fără să, fără ca să*;
   - *A plecat din sală / fără să scoată vreun cuvânt./*
   - *M-a privit / de parcă mă vedea pentru prima oară./*
-- **Pronume / adjective pronominale relative precedate de prepoziție cu sens modal:** *după cum, prin ce*.
+- **Pronume / adjective pronominale relative precedate de prepoziție cu sens modal:** *prin ce*.
 
 ---
 
@@ -3365,43 +5739,14 @@ Nu se confundă cu circumstanțialele de loc sau mod. Prepoziția din regentă e
 
 ---
 
-### F. CONFUSII FRECVENTE ȘI CAPCANE
+### F. CONFUZII FRECVENTE ȘI CAPCANE
 
 1. **CM introdusă prin *cum* vs. Alte subordonate:**
    - *A procedat / cum a putut./* → **Circumstanțială de mod** (*cum?*).
    - *Cum nu a învățat,/ a luat notă mică./* → **Circumstanțială de cauză** (*cum* antepus = *fiindcă*).
    - *Văd / cum coboară trenul./* → **Completivă directă** (*ce văd?*).
-   - *Ziua / cum a fost ieri / nu se mai repetă./* → **Atributivă** (*care zi?*).
-2. **Construcția cu *fără să*:** Este întotdeauna o modală negativă: *A ieșit / fără să ceară voie./* (CM).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S20-MOD`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția circumstanțială de mod (CM) arată modul în care se desfășoară acțiunea din regentă sau gradul/intensitatea unei însușiri. Răspunde la întrebările *cum?*, *în ce fel?*, *cât?*.
-
----
-
-### A. TIPURI DE CIRCUMSTANȚIALE DE MOD
-
-1. **Modale propriu-zise:** *A procedat / cum l-a învățat tatăl său./*
-2. **Modale comparative:**
-   - De egalitate: *A alergat / cum aleargă un atlet./*
-   - De superioritate/inferioritate: *A vorbit mai mult / decât trebuia./*
-   - Condiționale: *Se uită la mine / ca și cum nu m-ar cunoaște./*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Adverbe relative: *cum, precum, cât, precum și*;
-- Locuțiuni conjuncționale: *după cum, pe cât, ca și cum, ca și când, fără să*.
-  - *A plecat / fără să spună nimic./*
+   - *O zi / cum a fost ieri / nu se mai repetă./* → **Atributivă** (*ce fel de zi?*).
+2. **Construcția cu *fără să*:** Poate introduce o modală negativă, dar și alte valori, precum cea concesivă, în funcție de context: *A ieșit / fără să ceară voie./* (CM).
 
 ### `SES-S20-TMP` — S20 — Circumstanțialul de timp
 
@@ -3413,39 +5758,93 @@ Nu se confundă cu circumstanțialele de loc sau mod. Prepoziția din regentă e
 
 - **tip:** lecție
 - **parent:** `SES-S20-TMP`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[MOR-007]]
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Circumstanțialul de timp (CT) este partea secundară de propoziție care arată **când**, **de când**, **până când** sau **cât timp** se desfășoară acțiunea. Răspunde la întrebările *când?*, *de când?*, *până când?*, *cât timp?*
+- **Definiție:** Circumstanțialul de timp (CT), numit și „complement circumstanțial de timp”, este partea secundară de propoziție care arată **când**, **de când**, **până când** sau **cât timp** se desfășoară acțiunea ori durează starea. Răspunde la întrebările *când?*, *de când?*, *până când?*, *cât timp?*, *cât de des?*
 
 ---
 
-### A. MIJLOACE DE EXPRIMARE
+### A. TERMENI REGENȚI
 
-1. **Adverb de timp:** *Ieri am plecat.* / *Mâine merg la școală.*
-2. **Locuțiune adverbială de timp:** *Din când în când mă vizitează.*
-3. **Substantiv la Acuzativ cu prepoziție:** *Merg la școală dimineața.* / *Plecăm în vacanță.*
-4. **Substantiv la Genitiv cu locuțiune prepozițională:** *Am sosit înaintea mamei.*
-5. **Numeral:** *Merg la școală odată cu Maria.*
-6. **Verb la infinitiv:** *S-a trezit înainte de a răsări soarele.*
-7. **Verb la gerunziu:** *Ajungând acasă, am sunat-o.*
-8. **Propoziție circumstanțială de timp:** *Când a sosit,/ toți s-au bucurat./*
+1. **Verb sau locuțiune verbală:** *Plecăm mâine.* / *Abia seara și-a adus aminte de temă.*
+2. **Adjectiv:** *Este un oraș aglomerat vara.*
+3. **Interjecție predicativă:** *Hai mâine la noi!*
 
 ---
 
-### B. SUBSTANTIVELE-ADVERBE DE TIMP
+### B. MIJLOACE DE EXPRIMARE
 
-Numele de anotimpuri, zilele săptămânii și părțile zilei sunt:
-- **Substantive** dacă: sunt subiecte (*Toamna e bogată*), au atribut (*Vara trecută a fost caldă*), sau sunt precedate de prepoziție (*La toamnă*).
-- **Adverbe de timp** (CT) dacă determină un verb fără prepoziție și fără atribut: *Toamna se numără bobocii.*
+1. **Adverb de timp:** *Ieri am plecat.*
+2. **Locuțiune adverbială de timp:** *Mă vizitează din când în când.* / *Și-a făcut ghiozdanul de cu seară.*
+3. **Substantiv la Acuzativ cu prepoziție:** *Vin după cină.* / *Plecăm în august.*
+4. **Substantiv la Acuzativ fără prepoziție:** *Anul trecut am fost la mare.* / *A citit două ore.*
+5. **Substantiv la Genitiv cu prepoziție sau locuțiune prepozițională:** *Am sosit înaintea mamei.* / *În timpul verii citesc mult.*
+6. **Pronume cu prepoziție sau locuțiune prepozițională:** *Am ajuns după tine.* / *Am plecat odată cu ei.*
+7. **Numeral cu prepoziție:** *Vine la opt.*
+8. **Adjectiv cu prepoziția *de*:** *Se cunosc de mici.* (= de când erau mici)
+9. **Verb la infinitiv:** *S-a trezit înainte de a răsări soarele.*
+10. **Verb la gerunziu:** *Ajungând acasă, am sunat-o.*
+11. **Propoziție circumstanțială de timp:** *Când a sosit,/ toți s-au bucurat./*
 
 ---
 
-### C. LOCUȚIUNI ADVERBIALE DE TIMP
+### C. SUBSTANTIV SAU ADVERB DE TIMP?
 
-- *din când în când*, *zi de zi*, *an de an*, *de cu seară*, *pe urmă*, *la început*, *în veci*, *din vreme în vreme*
+Pentru anotimpuri, zilele săptămânii și părțile zilei:
+- **Adverb de timp (CT):** determină un verb, fără prepoziție și fără atribut: *Toamna se numără bobocii.* / *Luni avem test.*
+- **Substantiv:** este subiect (*Toamna e bogată*), are atribut sau are prepoziție.
+- **Atenție:** și substantivul poate fi CT, dacă răspunde la întrebarea *când?*: *Toamna trecută am plantat un nuc.* / *La toamnă mergem la liceu.*
+
+---
+
+### D. LOCUȚIUNI ADVERBIALE DE TIMP
+
+- *din când în când*, *din vreme în vreme*, *zi de zi*, *an de an*, *de cu seară*, *pe urmă*, *la început*, *în veci*
+
+---
+
+### E. TOPICĂ ȘI PUNCTUAȚIE
+
+- **La început**, circumstanțialul scurt stă de obicei fără virgulă: *Ieri am plecat.* Construcția cu gerunziu se desparte de regulă prin virgulă: *Ajungând acasă, am sunat-o.*
+- **Între subiect și predicat** se poate izola, dar cu ambele virgule: *Maria, ieri, a plecat.*
+- **După verb**, dacă este strâns legat de el, nu se desparte: *Am plecat ieri.*
+
+---
+
+### F. CONFUZII FRECVENTE
+
+1. **CT vs. complement direct:**
+   - *A citit două ore.* → **CT** (cât timp? = *timp de două ore*).
+   - *A citit două cărți.* → **CD** (ce a citit?).
+   - *A pierdut două ore.* → **CD** (ce a pierdut?).
+2. **CT vs. subiect:**
+   - *Toamna plouă des.* → **CT** (când plouă?).
+   - *Toamna e frumoasă.* → **subiect** (ce e frumoasă?).
+3. **CT vs. atribut:**
+   - *Vin mâine.* → **CT** (când vin?).
+   - *Cursul de mâine se amână.* → **AT** (care curs?).
+4. **CT vs. complement prepozițional:**
+   - *Plecăm la vară.* → **CT** (când plecăm?).
+   - *Mă gândesc la vară.* → **CP** (la ce mă gândesc?).
+5. **CT vs. circumstanțial de loc:**
+   - *A sosit înaintea mea.* → **CT** (când?).
+   - *Un munte se înalță înaintea mea.* → **CL** (unde?).
+
+---
+
+### G. MODEL DE ANALIZĂ
+
+*Sâmbăta trecută Andrei a alergat două ore prin parc.*
+- *sâmbăta* = CT (când?), substantiv în Acuzativ, fără prepoziție;
+- *trecută* = atribut adjectival (care sâmbătă?);
+- *Andrei* = subiect;
+- *a alergat* = predicat verbal;
+- *ore* = CT (cât timp?);
+- *două* = atribut adjectival, exprimat prin numeral;
+- *prin parc* = CL (unde?).
 
 #### `LES-S20-TMP-02` — Circumstanțiala de timp
 
@@ -3501,50 +5900,19 @@ Numele de anotimpuri, zilele săptămânii și părțile zilei sunt:
 
 ### D. TOPICĂ ȘI PUNCTUAȚIE
 
-- **Antepusă regentei:** Se desparte **obligatoriu prin virgulă** de regentă (*Când s-a luminat de ziuă,/ am pornit la drum.*).
+- **Antepusă regentei:** Se desparte de regulă prin virgulă de regentă (*Când s-a luminat de ziuă,/ am pornit la drum.*). O temporală strâns legată de regentă poate să nu fie izolată: *Când îl văd mă bucur*.
 - **Postpusă regentei:** Nu se desparte prin virgulă când este o determinare temporală strânsă (*Am ajuns acasă când s-a înserat.*). Dacă este izolată, adăugată explicativ sau introdusă prin *înainte să / după ce*, se poate despărți prin virgulă.
 - **Intercalată în regentă:** Se izolează între virgule: *Profesorul,/ când a intrat în clasă,/ a salutat călduros.*
 
 ---
 
-### E. CONFUSII FRECVENTE ȘI CAPCANE
+### E. CONFUZII FRECVENTE ȘI CAPCANE
 
 1. **CT introdusă prin *când* vs. Atributivă (AT):**
    - *Am sosit / când s-a dat startul./* → **CT** (termenul regent este un verb: *am sosit când?*).
    - *Îmi amintesc ziua / când ne-am cunoscut./* → **AT** (termenul regent este substantivul *ziua*: *care zi?*).
 2. **CT vs. Completivă directă (CD):**
    - *Știu / când vei veni./* → **CD** (termenul regent este verbul tranzitiv *știu*: *ce știu?*).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S20-TMP`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția circumstanțială de timp (CT) indică momentul, durata sau frecvența acțiunii din regentă în raport cu desfășurarea altei acțiuni. Răspunde la întrebările *când?*, *de când?*, *până când?*, *cât timp?*.
-
----
-
-### A. RAPORTURI TEMPORALE
-
-1. **Simultaneitate:** Acțiunile se desfășoară în același timp:
-   - *În timp ce citea,/ asculta muzică./*
-   - *Când a sosit profesorul,/ elevii s-au ridicat./*
-2. **Anterioritate:** Acțiunea din subordonată are loc înainte de acțiunea din regentă:
-   - *După ce a terminat tema,/ a ieșit în curte./*
-3. **Posterioritate:** Acțiunea din subordonată are loc după cea din regentă:
-   - *A plecat / înainte de a se lumina de ziuă./*
-   - *Așteaptă / până când va sosi trenul./*
-
----
-
-### B. ELEMENTE DE RELAȚIE
-
-- Adverbe relative de timp: *când, cât*;
-- Conjuncții și locuțiuni conjuncționale: *după ce, până ce, în timp ce, îndată ce, de îndată ce, pe măsură ce, ori de câte ori*.
 
 ### `SES-S20-LOC` — S20 — Circumstanțialul de loc
 
@@ -3556,39 +5924,85 @@ Numele de anotimpuri, zilele săptămânii și părțile zilei sunt:
 
 - **tip:** lecție
 - **parent:** `SES-S20-LOC`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[MOR-007]]
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Circumstanțialul de loc (CL) este partea secundară de propoziție care arată **locul** unde se desfășoară acțiunea sau unde se găsește obiectul. Răspunde la întrebările *unde?*, *de unde?*, *până unde?*, *încotro?*
+- **Definiție:** Circumstanțialul de loc (CL), numit și „complement circumstanțial de loc”, este partea secundară de propoziție care arată **locul** unde se desfășoară acțiunea sau unde se află cineva ori ceva, precum și direcția, punctul de plecare sau limita mișcării. Răspunde la întrebările *unde?*, *de unde?*, *până unde?*, *încotro?*
 
 ---
 
-### A. MIJLOACE DE EXPRIMARE
+### A. CE POATE ARĂTA
 
-1. **Adverb de loc:** *Stă sus.* / *Vine de departe.*
-2. **Locuțiune adverbială de loc:** *Se joacă de jur împrejur.* / *A plecat de acasă.*
-3. **Substantiv la Acuzativ cu prepoziție:** *Merg la școală.* / *Vine din pădure.*
-4. **Substantiv la Genitiv cu locuțiune prepozițională:** *Mașina s-a oprit în fața casei.*
-5. **Pronume la Acuzativ cu prepoziție:** *Mă duc la el.*
-6. **Verb la supin:** *Andrei se întoarce de la pescuit.*
-7. **Propoziție circumstanțială de loc:** *Mă duc / unde mi-ai spus./*
+1. **Locul propriu-zis:** *Copiii se joacă în curte.* (unde?)
+2. **Direcția:** *Barca se îndreaptă spre mal.* (încotro?)
+3. **Punctul de plecare:** *Vine din pădure.* (de unde?)
+4. **Limita:** *Am mers până la pod.* (până unde?)
 
 ---
 
-### B. ATENȚIE — ACUZATIVUL DE SCOP VS. LOC
+### B. TERMENI REGENȚI
 
-Cu verbe de mișcare, distincția se face prin întrebare:
-- *Ei au plecat la scăldat.* — **Scop** (cu ce scop au plecat? la scăldat)
-- *Ei vin de la scăldat.* — **Loc** (de unde vin? de la scăldat)
+1. **Verb sau locuțiune verbală:** *Locuiesc la Iași.* / *A luat-o la fugă spre casă.*
+2. **Adjectiv:** *Am văzut un sat așezat lângă pădure.*
+3. **Interjecție predicativă:** *Hai acasă!*
 
 ---
 
-### C. DATIVUL LOCATIV (ARHAIC/POPULAR)
+### C. MIJLOACE DE EXPRIMARE
 
-Anumite construcții populare/arhaice folosesc Dativul pentru loc:
-- *Stai locului!* / *Ține-te drumului!* / *Du-te naibii!*
+1. **Adverb de loc, cu sau fără prepoziție:** *Stă sus.* / *Vine de departe.*
+2. **Locuțiune adverbială de loc:** *De jur împrejur erau flori.* / *L-am căutat peste tot.*
+3. **Substantiv la Acuzativ cu prepoziție:** *Merg la școală.*
+4. **Substantiv la Genitiv cu prepoziție sau locuțiune prepozițională:** *Avionul zboară deasupra orașului.* / *Mașina s-a oprit în fața casei.*
+5. **Pronume la Acuzativ sau la Genitiv, cu prepoziție ori locuțiune prepozițională:** *Mă duc la el.* / *S-a așezat în fața lui.*
+6. **Numeral cu prepoziție:** *S-a așezat între cei doi.*
+7. **Verb la supin:** *Andrei se întoarce de la pescuit.*
+8. **Substantiv la Dativ, fără prepoziție (dativul locativ):** *Stai locului!* Construcția este rară și apare în expresii fixe.
+9. **Propoziție circumstanțială de loc:** *Mă duc / unde mi-ai spus./*
+
+---
+
+### D. TOPICĂ ȘI PUNCTUAȚIE
+
+- **După verb**, circumstanțialul de loc strâns legat de el nu se desparte prin virgulă: *Locuiesc la Iași.*
+- **La început**, dacă este scurt, stă de obicei fără virgulă: *În curte se joacă doi copii.*
+- **Între subiect și predicat** se poate izola, dar cu ambele virgule: *Copiii, în curte, construiau o cazemată.*
+- Când al doilea circumstanțial îl precizează pe primul, de regulă se izolează: *Acolo, pe deal, se vede o stână.*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **CL vs. complement prepozițional:** înlocuiește grupul cu *acolo*.
+   - *Merg la Ana.* → **CL** (unde merg? *Merg acolo.*)
+   - *Mă gândesc la Ana.* → **CP** (la cine mă gândesc? *Acolo* nu se potrivește.)
+2. **CL vs. circumstanțial de scop,** după verbe de mișcare:
+   - *Au plecat la piață.* → **CL** (unde au plecat?)
+   - *Au plecat la scăldat.* → **CS** (cu ce scop? ca să se scalde)
+   - *Vin de la scăldat.* → **CL** (de unde vin?)
+3. **CL vs. atribut:** caută termenul regent.
+   - *Merg la munte.* → **CL** (determină verbul *merg*).
+   - *Casa de la munte e veche.* → **AT** (care casă? determină substantivul *casa*).
+4. **CL vs. complement direct:**
+   - *Urcă pe scări.* → **CL** (pe unde urcă?)
+   - *Urcă scările.* → **CD** (ce urcă?)
+5. **CL vs. nume predicativ:**
+   - *Cheia este în ușă.* → **CL** (*este* = se află, predicat verbal).
+   - *Cheia este din fier.* → **nume predicativ** (*este* = verb copulativ; *din fier* arată cum este cheia, nu unde se află).
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*După ore elevii au mers din curtea școlii până la muzeu.*
+- *după ore* = CT (când?);
+- *elevii* = subiect;
+- *au mers* = predicat verbal;
+- *din curtea* = CL (de unde?), substantiv în Acuzativ cu prepoziție, arată punctul de plecare;
+- *școlii* = atribut substantival genitival (a cui curte?);
+- *până la muzeu* = CL (până unde?), substantiv în Acuzativ cu prepoziție, arată limita.
 
 #### `LES-S20-LOC-02` — Circumstanțiala de loc
 
@@ -3612,7 +6026,7 @@ Anumite construcții populare/arhaice folosesc Dativul pentru loc:
 
 ---
 
-### B. TERMENI REGENTI
+### B. TERMENI REGENȚI
 
 1. **Verb sau locuțiune verbală de mișcare sau stare:** *A mers / unde l-au purtat pașii./*
 2. **Adjectiv:** *Satul este așezat / unde se întâlnesc două râuri./*
@@ -3640,7 +6054,7 @@ Anumite construcții populare/arhaice folosesc Dativul pentru loc:
   - *Mă întorc acasă. (CL)* → *Mă întorc / de unde am plecat ieri./ (CL)*
   - *Aleargă spre pădure. (CL)* → *Aleargă / încotro se văd copacii înalți./ (CL)*
 - **Contragere (Propoziție Circumstanțială de loc → Circumstanțial de loc):**
-  - *Ne-am campat / unde era iarba mai verde./ (CL)* → *Ne-am campat într-o poiană verde. (CL)*
+  - *Am campat / unde era iarba mai verde./ (CL)* → *Am campat într-o poiană verde. (CL)*
   - *Au mers / până unde se deschidea valea./ (CL)* → *Au mers până la marginea văii. (CL)*
 
 ---
@@ -3648,47 +6062,17 @@ Anumite construcții populare/arhaice folosesc Dativul pentru loc:
 ### E. TOPICĂ ȘI PUNCTUAȚIE
 
 - **Postpusă regentei:** De regulă nu se desparte prin virgulă când determină nemijlocit verbul regent (*Am mers unde mi-a spus*). Se desparte dacă are rol explicativ sau este izolată.
-- **Antepusă regentei:** Se desparte **obligatoriu prin virgulă**, mai ales dacă este reluată în regentă prin adverb corelativ (*Unde nu e cap,/ vai de picioare.*).
+- **Antepusă regentei:** Se desparte de regulă prin virgulă, mai ales dacă este reluată în regentă prin adverb corelativ (*Unde nu e cap,/ vai de picioare.*).
 
 ---
 
-### F. CONFUSII FRECVENTE ȘI CAPCANE
+### F. CONFUZII FRECVENTE ȘI CAPCANE
 
 1. **CL introdusă prin *unde* vs. Atributivă (AT):**
    - *Am ajuns / unde ne-am propus./* → **CL** (determină verbul *am ajuns*: *unde am ajuns?*).
    - *Am vizitat muzeul / unde s-a semnat tratatul./* → **AT** (determină substantivul *muzeul*: *care muzeu?*).
 2. **CL vs. Propoziție Subiectivă (SB):**
-   - *Unde a fost pădure / se înalță acum un cartier./* → Subordonata 1 este **subiectivă** pe lângă expresia impersonală sau verbul reflexiv pasiv (răspunde la *ce se înalță?*).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S20-LOC`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția circumstanțială de loc (CL) arată locul, punctul de plecare, direcția sau limita în spațiu a acțiunii din propoziția regentă. Răspunde la întrebările *unde?*, *de unde?*, *până unde?*, *încotro?*.
-
----
-
-### A. ELEMENTE DE RELAȚIE
-
-- Adverbe relative de loc: *unde, de unde, până unde, încotro*;
-- Adverbe nehotărâte: *oriunde, orincotro*;
-- Pronume relative cu prepoziții de loc: *spre cine, la care*.
-- *Exemple:*
-  - *Mă duc / unde mi-ai arătat./*
-  - *S-a întors / de unde a plecat./*
-  - *Merge / oriîncotro vede cu ochii./*
-
----
-
-### B. CORELATIVE ÎN REGENTĂ
-
-Adesea în propoziția regentă există un adverb corelativ: *acolo, de acolo, într-acolo*:
-- *Unde este voință,/ **acolo** este și reușită.*
+   - *Unde a fost pădure / se înalță acum un cartier./* → Subordonata 1 este **circumstanțială de loc** (arată unde se înalță cartierul). Subiectul regentei este *un cartier*. Nu se decide tipul subordonatei numai după conector.
 
 ### `SES-S21-CAU` — S21 — Circumstanțialul de cauză
 
@@ -3700,45 +6084,83 @@ Adesea în propoziția regentă există un adverb corelativ: *acolo, de acolo, �
 
 - **tip:** lecție
 - **parent:** `SES-S21-CAU`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[MOR-007]]
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Circumstanțialul de cauză (CC) este partea secundară de propoziție care arată **cauza** sau **motivul** pentru care se desfășoară acțiunea. Răspunde la întrebările *din ce cauză?*, *de ce?*, *pentru ce?*
+- **Definiție:** Circumstanțialul de cauză (CZ), numit și „complement circumstanțial de cauză”, este partea secundară de propoziție care arată **cauza** sau **motivul** unei acțiuni, al unei stări ori al unei însușiri. Răspunde la întrebările *din ce cauză?*, *din ce motiv?*, *de ce?*, *pentru ce?*
 
 ---
 
-### A. MIJLOACE DE EXPRIMARE
+### A. TERMENI REGENȚI
 
-1. **Substantiv la Genitiv cu locuțiune prepozițională:**
-   - *Din cauza poleiului am alunecat.*
-   - *Din pricina ploii nu am ieșit.*
-2. **Substantiv la Acuzativ cu prepoziție:**
-   - *N-am intrat în clasă de rușine.*
-   - *Plânge de bucurie.*
-3. **Substantiv la Dativ cu prepoziție:**
-   - *Datorită ție am reușit.*
-   - *Mulțumită efortului său a câștigat.*
-4. **Pronume la Genitiv:**
-   - *Din cauza lui am întârziat.*
-5. **Verb la infinitiv:**
-   - *A fost certat pentru a nu fi ascultat.*
-6. **Verb la gerunziu:**
-   - *Nerepetând zilnic, ia note mici.*
-7. **Propoziție circumstanțială de cauză:** *Deoarece a întârziat,/ nu a mai intrat./*
+1. **Verb sau locuțiune verbală:** *A lipsit din cauza bolii.* / *Și-a ieșit din fire din cauza zgomotului.*
+2. **Adjectiv:** *Era palid de spaimă.*
 
 ---
 
-### B. LOCUȚIUNI ADVERBIALE DE CAUZĂ
+### B. MIJLOACE DE EXPRIMARE
+
+1. **Substantiv sau pronume la Genitiv cu locuțiune prepozițională:** *Din pricina poleiului am alunecat.* / *Din cauza lui am întârziat.*
+2. **Substantiv la Acuzativ cu prepoziție:** *Plânge de bucurie.* / *A greșit din grabă.* / *L-au lăudat pentru curaj.*
+3. **Substantiv sau pronume la Dativ cu prepoziție:** *Mulțumită efortului său a câștigat.* / *Datorită ție am reușit.*
+4. **Adjectiv cu prepoziția *de*:** *De bună ce era, toți o iubeau.* (= pentru că era bună)
+5. **Verb la infinitiv perfect, cu *pentru*:** *A fost mustrat pentru a fi plecat fără voie.*
+6. **Verb la gerunziu:** *Nerepetând zilnic, ia note mici.*
+7. **Verb la supin:** *Îl dureau ochii de prea mult citit.*
+8. **Locuțiune adverbială de cauză:** *Ploua tare. De aceea am rămas acasă.*
+9. **Propoziție circumstanțială de cauză:** *Deoarece a întârziat,/ nu a mai intrat./*
+
+---
+
+### C. „DATORITĂ” SAU „DIN CAUZA”?
+
+- **Regula de caz:** *datorită*, *mulțumită*, *grație* cer **Dativul** (*datorită antrenorului*). *Din cauza*, *din pricina* cer **Genitivul** (*din cauza unui accident*). *Din cauză de* cere **Acuzativul** (*A lipsit din cauză de boală*).
+- **Recomandarea de stil:** pentru un rezultat favorabil se preferă *datorită*, *mulțumită*, *grație*: *Datorită antrenorului am câștigat.* Pentru unul nefavorabil se preferă *din cauza*, *din pricina*: *Din cauza ceții am întârziat.*
+
+---
+
+### D. LOCUȚIUNI ADVERBIALE DE CAUZĂ
 
 - *de aceea*, *de asta*, *din această cauză*, *pentru aceea*
+- Ele reiau o cauză deja exprimată: *Pentru că ploua,/ de aceea am rămas acasă./*
+- *De aceea* și *pentru aceea* pot anunța și un scop. Atunci sunt CS: *De aceea am venit,/ ca să te ajut./*
 
 ---
 
-### C. ATENȚIE
+### E. TOPICĂ ȘI PUNCTUAȚIE
 
-Adjectivul în construcții de tip *De bună ce era, toți o iubeau* — adjectivul **de bună** este circumstanțial de cauză (din ce cauză o iubeau toți? — pentru că era bună).
+- **După verb**, circumstanțialul strâns legat de el nu se desparte prin virgulă: *Tremură de frig.*
+- **La început**, dacă este scurt, stă de obicei fără virgulă: *Din cauza ploii am rămas acasă.* Construcția cu gerunziu se desparte de regulă prin virgulă: *Neînvățând lecția, a luat o notă mică.*
+- **Între subiect și predicat** se poate izola, dar cu ambele virgule: *Meciul, din cauza ploii, s-a amânat.*
+
+---
+
+### F. CONFUZII FRECVENTE
+
+1. **Cauză vs. scop:** încearcă *fiindcă* și *ca să*.
+   - *L-au lăudat pentru curaj.* → **CZ** (fiindcă a fost curajos).
+   - *Se antrenează pentru victorie.* → **CS** (ca să obțină victoria).
+2. **Cauză vs. complement prepozițional:** încearcă *din cauza*.
+   - *Tremură de frig.* → **CZ** (din cauza frigului).
+   - *Se teme de frig.* → **CP** (prepoziția *de* este cerută de verb).
+3. **Cauză vs. mod:**
+   - *A tăcut de teamă.* → **CZ** (din ce cauză?).
+   - *A vorbit cu teamă.* → **CM** (cum a vorbit?).
+4. **Cauză vs. atribut:**
+   - *Plânge de bucurie.* → **CZ**.
+   - *Avea lacrimi de bucurie.* → **AT** (ce fel de lacrimi?).
+
+---
+
+### G. MODEL DE ANALIZĂ
+
+*Din cauza ploii Mara a renunțat la plimbare.*
+- *din cauza ploii* = CZ (din ce cauză?), substantiv în Genitiv cu locuțiunea prepozițională *din cauza*;
+- *Mara* = subiect;
+- *a renunțat* = predicat verbal;
+- *la plimbare* = CP (la ce a renunțat?), prepoziția *la* este cerută de verb.
 
 #### `LES-S21-CAU-02` — Circumstanțiala de cauză
 
@@ -3760,11 +6182,11 @@ Adjectivul în construcții de tip *De bună ce era, toți o iubeau* — adjecti
 
 ---
 
-### B. TERMENI REGENTI
+### B. TERMENI REGENȚI
 
 1. **Verb sau locuțiune verbală:** *A întârziat / din cauză că a ratat autobuzul./*
-2. **Adjectiv:** *Era fericit / că luase nota maximă la examen./*
-3. **Interjecție predicativă:** *Păcat / că nu ai putut veni cu noi!/*
+2. **Adjectiv:** *Era palid / fiindcă nu dormise./*
+3. **Interjecție predicativă:** *Bravo / că ai reușit!/*
 
 ---
 
@@ -3776,7 +6198,7 @@ Adjectivul în construcții de tip *De bună ce era, toți o iubeau* — adjecti
 - **Adverbe relative cu valoare cauzală:**
   - *cum* (întotdeauna antepus regentei: *Cum nu a învățat,/ nu a promovat testul./*);
   - *unde* (*Unde era obosit,/ a adormit pe loc./*);
-- **Conjuncții nespecializate:** *că, de* (*M-am săturat / de cât am așteptat./*);
+- **Conjuncții nespecializate:** *că, de* (*A plâns / că a pierdut./*);
 - **Corelative în regentă:** *de aceea, pentru aceea, din această cauză, de aia*.
 
 ---
@@ -3786,57 +6208,30 @@ Adjectivul în construcții de tip *De bună ce era, toți o iubeau* — adjecti
 - **Expansiune (Circumstanțial de cauză → Propoziție Circumstanțială de cauză):**
   - *A lipsit din cauza bolii. (CZ)* → *A lipsit / pentru că a fost bolnav./ (CZ)*
   - *Tremura de frig. (CZ)* → *Tremura / fiindcă era un ger cumplit./ (CZ)*
-  - *Fii atent la greșeli! din neatenție a pierdut. (CZ)* → *A pierdut / din pricină că a fost neatent./ (CZ)*
+  - *A pierdut din neatenție. (CZ)* → *A pierdut / din pricină că a fost neatent./ (CZ)*
 - **Contragere (Propoziție Circumstanțială de cauză → Circumstanțial de cauză):**
   - *S-a oprit / fiindcă era epuizat./ (CZ)* → *S-a oprit din cauza epuizării. (CZ)*
   - *Pentru că ploua torențial,/ au anulat meciul./ (CZ)* → *Din cauza ploii torențiale au anulat meciul. (CZ)*
 
 ---
 
-### E. TOPICĂ ȘI PUNCTUAȚIE (REGULĂ STRICTĂ)
+### E. TOPICĂ ȘI PUNCTUAȚIE
 
-- Propoziția circumstanțială de cauză introdusă prin conjuncțiile cauzale *deoarece, fiindcă, întrucât, căci, din cauză că* **se desparte obligatoriu prin virgulă** de propoziția regentă, indiferent de topica acesteia (antepusă sau postpusă):
+- Cauzala se desparte de regulă prin virgulă de regentă, mai ales când este antepusă sau explicativă. Când exprimă motivul esențial, strâns legat de regentă, poate să nu fie izolată: *Nu a venit pentru că era bolnav*. Exemple cu detașare:
   - *Nu a venit la antrenament,/ **fiindcă** a fost răcit.*
   - ***Deoarece** a nins abundent,/ drumul s-a blocat.*
-- **Particularitatea conjuncției *căci*:** Nu poate sta niciodată la începutul frazei; propoziția introdusă prin *căci* este întotdeauna postpusă și precedată de virgulă (*Învață cu tragere de inimă,/ căci își dorește victoria.*).
+- **Particularitatea conjuncției *căci*:** În interiorul frazei, propoziția introdusă prin *căci* este de regulă postpusă și precedată de virgulă (*Învață cu tragere de inimă,/ căci își dorește victoria.*). *Căci* poate apărea și la început de enunț, ca legătură explicativă cu enunțul anterior.
 
 ---
 
-### F. CONFUSII FRECVENTE ȘI CAPCANE
+### F. CONFUZII FRECVENTE ȘI CAPCANE
 
 1. **Circumstanțiala de cauză (CZ) vs. Circumstanțiala de scop (CS):**
-   - **Cauza (privire spre trecut):** arată de ce s-a produs acțiunea (*Aleargă / fiindcă a întârziat./* = întârzierea a avut loc deja).
+   - **Cauza:** arată motivul acțiunii sau al unei afirmații, nu obligatoriu un fapt trecut (*Aleargă / fiindcă a întârziat./* = întârzierea a avut loc deja).
    - **Scopul (privire spre viitor):** arată ce urmărește acțiunea (*Aleargă / ca să prindă autobuzul./* = prinderea autobuzului este o țintă viitoare).
 2. ***Cum* cauzal vs. *Cum* modal:**
    - *Cum era frig,/ a pus haina.* (antepus = *fiindcă* → **CZ**).
    - *A procedat / cum a știut.* (postpus = modalitate → **CM**).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S21-CAU`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția circumstanțială de cauză (CZ) exprimă cauza, motivul sau originea acțiunii sau stării din propoziția regentă. Răspunde la întrebările *din ce cauză?*, *de ce?*, *pentru ce?*.
-
----
-
-### A. ELEMENTE DE RELAȚIE
-
-- Conjuncții cauzale specializate: *deoarece, fiindcă, întrucât, căci*;
-- Locuțiuni conjuncționale cauzale: *din cauză că, din pricină că, pentru că, de vreme ce, din moment ce, odată ce*;
-- Adverbe relative cu valoare cauzală: *cum* (antepus regentei: *Cum nu învățase,/ a luat notă mică./*), *unde* (*Unde era obosit,/ a adormit imediat./*).
-
----
-
-### B. TOPICĂ ȘI PUNCTUAȚIE
-
-- Propoziția cauzală introdusă prin *deoarece, fiindcă, întrucât, din cauză că* **se desparte obligatoriu prin virgulă** de regentă, indiferent dacă stă înainte sau după aceasta:
-  - *N-a venit,/ fiindcă a fost bolnav./*
-  - *Pentru că ploua,/ a deschis umbrela./*
 
 ### `SES-S21-SCOP` — S21 — Circumstanțialul de scop
 
@@ -3848,46 +6243,80 @@ Adjectivul în construcții de tip *De bună ce era, toți o iubeau* — adjecti
 
 - **tip:** lecție
 - **parent:** `SES-S21-SCOP`
-- **status:** `partial`
+- **status:** `present`
 - **source:** [[MOR-007]]
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Circumstanțialul de scop (CS) este partea secundară de propoziție care arată **scopul** sau **finalitatea** acțiunii. Răspunde la întrebările *cu ce scop?*, *în ce scop?*, *pentru ce?*
+- **Definiție:** Circumstanțialul de scop (CS), numit și „complement circumstanțial de scop”, este partea secundară de propoziție care arată **scopul** sau **finalitatea** acțiunii. Răspunde la întrebările *cu ce scop?*, *în ce scop?*, *pentru ce?*
 
 ---
 
-### A. MIJLOACE DE EXPRIMARE
+### A. TERMENI REGENȚI
 
-1. **Substantiv la Acuzativ cu prepoziție:**
-   - *Mama face economii pentru casă.*
-   - *Muncesc pentru un viitor mai bun.*
-2. **Substantiv la Genitiv cu locuțiune prepozițională:**
-   - *Muncim în scopul promovării.*
-   - *Recapitularea se face în favoarea noastră.*
-3. **Verb la infinitiv:**
-   - *Mergem la bibliotecă pentru a studia.*
-   - *A venit să ne ajute.*
-4. **Verb la supin:**
-   - *Bunicii s-au dus la prășit.*
-   - *Mergem la vânat.*
-5. **Verb la gerunziu:** mai rar, în construcții eliptice.
-6. **Propoziție circumstanțială de scop (finală):** *Am plecat / ca să reușesc./* / *Muncesc / pentru a câștiga./*
+1. **Verb:** *A plecat la pescuit.*
+2. **Locuțiune verbală:** *A luat-o la fugă pentru a prinde trenul.*
+3. **Interjecție predicativă:** *Hai la plimbare!*
 
 ---
 
-### B. ADVERBE DE SCOP
+### B. MIJLOACE DE EXPRIMARE
 
-- *anume*, *expres*, *dinadins*, *înadins*, *intenționat*: *A venit anume să îți spună.*
+1. **Substantiv la Acuzativ cu prepoziție:** *Muncesc pentru un viitor mai bun.* / *A venit în vizită.* / *Umbla după câștig.*
+2. **Substantiv la Genitiv cu locuțiune prepozițională:** *Muncim în scopul promovării.* / *S-au întâlnit în vederea semnării contractului.*
+3. **Verb la infinitiv, cu *pentru* sau *spre*:** *Mergem la bibliotecă pentru a studia.* / *S-a oprit spre a se odihni.*
+4. **Verb la supin, cu *la* sau *pentru*:** *Bunicii s-au dus la prășit.* / *S-au adunat pentru cosit.*
+5. **Adverb sau locuțiune adverbială de scop:** *A venit anume / ca să ne vadă./* / *Pentru aceea te-am chemat,/ ca să-mi răspunzi./*
+6. **Propoziție circumstanțială de scop (finală):** *Muncesc / ca să câștig./*
 
 ---
 
-### C. ATENȚIE — ACUZATIVUL DE SCOP VS. LOC
+### C. ADVERBE ȘI LOCUȚIUNI CARE ANUNȚĂ SCOPUL
 
-Cu verbe de mișcare + supin:
-- *Au plecat la cumpărături.* — CL (unde au plecat?)
-- *Au plecat **pentru** cumpărături.* — CS (cu ce scop au plecat?)
-- *Au venit de la cumpărături.* — CL (de unde au venit?)
+- *anume*, *înadins*, *de aceea*, *pentru aceea*
+- Stau de obicei în regenta unei propoziții de scop, pe care o anunță.
+- *De aceea* și *pentru aceea* pot relua și o cauză. Atunci sunt CZ: *Ploua. De aceea am rămas acasă.*
+
+---
+
+### D. TOPICĂ ȘI PUNCTUAȚIE
+
+- **După verb**, circumstanțialul de scop strâns legat de el nu se desparte prin virgulă: *A venit pentru a ne ajuta.*
+- **La început**, dacă este scurt, stă de obicei fără virgulă: *Pentru victorie se antrenează zilnic.* Construcția cu infinitiv, mai dezvoltată, se desparte de regulă: *Pentru a ajunge la timp, am plecat devreme.*
+- **Între subiect și predicat** se poate izola, dar cu ambele virgule: *Mihai, pentru a reuși, exersează zilnic.*
+
+---
+
+### E. CONFUZII FRECVENTE
+
+1. **Scop vs. loc:** după verbele de mișcare, prepoziția *la* poate introduce scopul sau locul.
+   - *Au plecat la cumpărături.* → **CS** (cu ce scop au plecat? ca să cumpere)
+   - *Au plecat la piață.* → **CL** (unde au plecat?)
+   - *Au venit de la cumpărături.* → **CL** (de unde au venit?)
+2. **Scop vs. cauză:** amândouă pot răspunde la *pentru ce?*. Încearcă *ca să* și *fiindcă*.
+   - *A venit pentru a ne ajuta.* → **CS** (ca să ne ajute).
+   - *A fost mustrat pentru a fi plecat fără voie.* → **CZ** (fiindcă a plecat).
+3. **Scop vs. complement prepozițional:** verifică dacă prepoziția este cerută de verb.
+   - *Au plecat la pescuit.* → **CS** (cu ce scop au plecat?)
+   - *Au renunțat la pescuit.* → **CP** (la ce au renunțat? *a renunța* cere prepoziția *la*)
+4. **Scop vs. atribut:** caută termenul regent.
+   - *Economisește pentru excursie.* → **CS** (determină verbul *economisește*).
+   - *Banii pentru excursie sunt la mama.* → **AT** (care bani? determină substantivul *banii*).
+5. **Scop vs. consecință:**
+   - *A plecat devreme pentru a prinde trenul.* → **CS** (ca să prindă trenul).
+   - *E prea bătrân pentru a mai călători.* → **circumstanțial consecutiv** (este atât de bătrân, încât nu mai poate călători). Semnul este construcția *prea... pentru a*.
+
+---
+
+### F. MODEL DE ANALIZĂ
+
+*Sâmbătă frații mei au plecat pe lac la pescuit.*
+- *sâmbătă* = CT (când?), adverb de timp;
+- *frații* = subiect;
+- *mei* = atribut adjectival, exprimat prin adjectiv posesiv;
+- *au plecat* = predicat verbal;
+- *pe lac* = CL (unde?);
+- *la pescuit* = CS (cu ce scop?), verb la supin.
 
 #### `LES-S21-SCOP-02` — Circumstanțiala de scop
 
@@ -3904,12 +6333,12 @@ Cu verbe de mișcare + supin:
 
 ### A. TRĂSĂTURI SPECIFICE ȘI ORIENTAREA TEMPORALĂ
 
-- Spre deosebire de cauză (care a avut loc deja în trecut), scopul este întotdeauna **orientat spre viitor**, reprezentând o intenție mentală sau un rezultat dorit:
+- Scopul este **prospectiv în raport cu acțiunea regentei**, reprezentând un rezultat urmărit. Cauza exprimă motivul, fără a fi obligatoriu situată în trecut:
   - *Muncim astăzi (prezent) / ca să ne bucurăm de roade mâine (viitor intenționat)./*
 
 ---
 
-### B. TERMENI REGENTI
+### B. TERMENI REGENȚI
 
 1. **Verb sau locuțiune verbală:** *A învățat zi și noapte / ca să ia nota zece./*
 2. **Interjecție predicativă:** *Hai în casă / ca să nu ne prindă ploaia!/*
@@ -3920,7 +6349,7 @@ Cu verbe de mișcare + supin:
 
 - **Conjuncții subordonatoare specifice:** *să, ca să, ca... să*;
 - **Locuțiuni conjuncționale finale:** *pentru ca să, cu scopul să, în ideea să, cu intenția să*;
-- **Adverbe relative:** *unde* (rar/popular: *A venit / unde să ne ajute./*);
+- **Conjuncția *de*** (popular: *Du-te / de-l cheamă!/*);
 - **Corelative în regentă:** *anume, de aceea, pentru aceea, într-adins*:
   - *A venit devreme **anume** / ca să prindă loc în față./*
 
@@ -3942,12 +6371,12 @@ Cu verbe de mișcare + supin:
 
 - **Postpusă regentei și introdusă prin *să*:** De regulă **nu se desparte prin virgulă** dacă determină direct verbul regent (*A venit să mă vadă*).
 - **Introdusă prin *ca să*, *pentru ca să*:** Se desparte frecvent prin virgulă, mai ales dacă este mai dezvoltată (*A plecat din timp,/ ca să nu întârzie la conferință.*).
-- **Antepusă regentei:** Se desparte **obligatoriu prin virgulă** (*Ca să înveți bine,/ trebuie să fii consecvent.*).
+- **Antepusă regentei:** De regulă se desparte prin virgulă (*Ca să înveți bine,/ trebuie să fii consecvent.*). Nu se deduce folosirea virgulei doar din prezența lui *ca să*: *Am venit ca să discutăm* nu cere virgulă.
 - **Disjuncția *ca... să*:** Când subiectul sau alt termen este intercalat între *ca* și *să*, propoziția rămâne unitară: *A făcut totul / **ca** prietenii săi **să** fie în siguranță./*
 
 ---
 
-### F. CONFUSII FRECVENTE ȘI CAPCANE DE ANALIZĂ
+### F. CONFUZII FRECVENTE ȘI CAPCANE DE ANALIZĂ
 
 1. **CS vs. Propoziție completivă directă (CD) cu *să*:**
    - *Vreau / să citesc cartea./* → **CD** (*ce vreau?* verbul *a vrea* este tranzitiv).
@@ -3955,39 +6384,9 @@ Cu verbe de mișcare + supin:
 2. **CS vs. Propoziție completivă prepozițională (CP) cu *să*:**
    - *Mă gândesc / să plec./* → **CP** (*la ce mă gândesc?*).
    - *Mă grăbesc / să ajung la timp./* → **CS** (*cu ce scop mă grăbesc?*).
-3. **Tabel comparativ Cauză vs. Scop:**
+3. **Cauză vs. scop:**
    - *A tremurat de frică.* → *pentru că s-a speriat* (CZ = motivul inițial).
    - *A tremurat să se încălzească.* → *ca să se încălzească* (CS = ținta urmărită).
-
-
-
-- **tip:** lecție
-- **parent:** `SES-S21-SCOP`
-- **status:** `present`
-- **source:** —
-
-### Conținut extras și normalizat
-
-- **Definiție:** Propoziția circumstanțială de scop (CS / finală) exprimă scopul, obiectivul sau finalitatea urmărită prin realizarea acțiunii din propoziția regentă. Răspunde la întrebările *cu ce scop?*, *în ce scop?*, *pentru ce?*.
-
----
-
-### A. ELEMENTE DE RELAȚIE
-
-- Conjuncții subordonatoare specifice: *să, ca să, ca... să*;
-- Locuțiuni conjuncționale finale: *pentru ca să, cu scopul să, în ideea să*.
-- *Exemple:*
-  - *Învață zilnic / ca să ia examenul./*
-  - *A venit devreme / pentru ca să prindă loc în sală./*
-  - *A făcut economii / ca să-și cumpere un computer./*
-
----
-
-### B. TOPICĂ ȘI PUNCTUAȚIE
-
-- Când este postpusă regentei și legată prin *să*, de regulă nu se desparte prin virgulă (*A venit să mă vadă*).
-- Când este introdusă prin *ca să*, *pentru ca să* sau când este așezată înaintea regentei, **se desparte obligatoriu prin virgulă**:
-  - *Ca să reușești,/ trebuie să muncești.*
 
 ## `CUR-06` — 6. ORTOGRAFIE ȘI PUNCTUAȚIE
 
@@ -4010,27 +6409,77 @@ Cu verbe de mișcare + supin:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Semnele de ortografie se utilizează la nivelul cuvântului pentru a asigura scrierea corectă a acestuia, marcând legătura dintre elemente componente, căderea accidentală a unor sunete sau abrevierile convenționale.
+- **Definiție:** Semnele de ortografie se folosesc la nivelul cuvântului. Ele arată că două elemente se scriu împreună, că un sunet a căzut în vorbire sau că un cuvânt este prescurtat.
+- **Care sunt:** cratima, apostroful, punctul de abreviere, bara oblică, linia de pauză (în unele compuse) și blancul.
 
 ---
 
-### A. PRINCIPALELE SEMNE DE ORTOGRAFIE
+### A. CRATIMA (-)
 
-1. **Cratima (liniuța de unire):**
-   - Leagă două cuvinte rostite fără pauză în aceeași silabă (*să-i*, *ne-am*);
-   - Leagă termenii cuvintelor compuse (*floarea-soarelui*, *locotenent-colonel*);
-   - Atașează articolul hotărât la neologisme sau sigle (*site-ul*, *SMS-ul*);
-   - Leagă prefixul *ex-* (*ex-ministru*).
-2. **Apostroful:**
-   - Semn exclusiv ortografic ce marchează elidarea accidentală a unui sunet, silabe sau cifre (*domnu’ Trandafir*, *anul ’44*, *’neața*).
-3. **Punctul de abreviere:**
-   - La sfârșitul abrevierilor care nu păstrează ultima literă (*nr.*, *str.*, *art.*, *etc.*) și în abrevierile compuse (*C.F.R.*, *I.S.J.*).
-4. **Bara oblică:**
-   - În unități de măsură compuse (*km/h*, *m/s*) și formule consacrate (*c/val.*).
-5. **Linia de pauză:**
-   - În structuri compuse complexe (*Războiul româno-ruso-turc*).
-6. **Blancul (pauza albă):**
-   - Distinge cuvintele scrise separat de omofonele legate (*o dată* vs. *odată*; *ce le* vs. *cele*).
+1. **Leagă cuvinte rostite împreună:** *să-i*, *ne-am*, *s-a*, *dintr-un*, *văzându-l*.
+2. **Leagă termenii unor compuse:** *floarea-soarelui*, *locotenent-colonel*, *nord-est*.
+3. **Leagă articolul și terminațiile** de sigle și de împrumuturile al căror final se scrie altfel decât se rostește: *SMS-ul*, *CFR-ul*, *site-ul*.
+4. **Leagă prefixul *ex-*** („fost”): *ex-ministru*.
+5. **Desparte cuvintele în silabe:** *car-te*, *soa-re*.
+
+În *trei-patru zile* (aproximativ trei sau patru), cratima este considerată semn de punctuație.
+
+---
+
+### B. APOSTROFUL (’)
+
+Arată că un sunet, o silabă sau niște cifre lipsesc **accidental**, mai ales în vorbirea familiară:
+- *dom’le* (domnule), *domnu’ Trandafir* (domnul), *’neața* (bună dimineața), *anul ’44* (1944).
+
+**Cratimă sau apostrof?** Cratima leagă două cuvinte alăturate: *n-am*, *într-o*. Apostroful nu leagă, ci arată că lipsește ceva: *las’ că vin eu*.
+
+---
+
+### C. PUNCTUL DE ABREVIERE (.)
+
+| Se scrie | Când | Exemple |
+| --- | --- | --- |
+| cu punct | abrevierea păstrează începutul cuvântului | *pag.*, *str.*, *art.*, *etc.*, *prof.* |
+| cu punct după fiecare literă | se prescurtează un grup de cuvinte | *ș.a.m.d.*, *d.p.d.v.*, *a.c.* |
+| fără punct | abrevierea păstrează finalul cuvântului | *dl* (domnul), *dna* (doamna) |
+| fără punct | simboluri: unități de măsură, puncte cardinale | *km*, *kg*, *N*, *S* |
+| fără puncte, de regulă | sigle | *CFR*, *ONU*, *ISJ* |
+
+Excepții: *nr.* (numărul) și *dr.* (doctor) se scriu cu punct, deși păstrează ultima literă a cuvântului *număr*, respectiv *doctor*.
+
+---
+
+### D. BARA OBLICĂ, LINIA DE PAUZĂ, BLANCUL
+
+- **Bara oblică (/)** apare la unități de măsură compuse și în unele abrevieri: *km/h*, *m/s*, *c/val* (contravaloare). Se scrie fără spații.
+- **Linia de pauză (–)** leagă termeni dintre care cel puțin unul are deja cratimă: *relațiile ruso – nord-coreene*.
+- **Blancul** (spațiul dintre cuvinte) deosebește cuvintele separate de cele scrise legat: *o dată* (o singură dată) / *odată* (cândva); *ce le spui* / *cele două*.
+
+---
+
+### E. CONFUZII FRECVENTE
+
+Testul: desfă grupul sau înlocuiește-l. Dacă găsești două cuvinte rostite legat, scrie cu cratimă.
+
+- *S-a întors.* (el *s-a* întors, eu *m-am* întors) / *casa sa* (= casa lui)
+- *Ne-am întâlnit.* (voi *v-ați* întâlnit) / *un neam vechi* (substantiv)
+- *I-a dat o carte.* (eu *i-am* dat) / *Ia cartea!* (verbul *a lua*)
+- *Să-i spui.* (= să îi) / *frații săi* (= ai lui)
+- Greșit: *întradevăr*, *dintro*, *SMSul* / Corect: *într-adevăr*, *dintr-o*, *SMS-ul*
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+**Corectează:** *Dl. Pop nea spus că odată sa rătăcit la 2 km. de casă.*
+
+1. *Dl.* → *Dl*: abrevierea păstrează finalul cuvântului.
+2. *nea* → *ne-a*: pronume + verb auxiliar (*v-a spus*).
+3. *odată* rămâne legat: înseamnă „cândva”.
+4. *sa* → *s-a*: pronume + verb auxiliar (*m-am rătăcit*).
+5. *km.* → *km*: simbolurile se scriu fără punct.
+
+**Corect:** *Dl Pop ne-a spus că odată s-a rătăcit la 2 km de casă.*
 
 #### `LES-S23-02` — Semnele de punctuație
 
@@ -4041,23 +6490,75 @@ Cu verbe de mișcare + supin:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Semnele de punctuație sunt semne grafice convenționale care organizează textul la nivelul propoziției, frazei și discursului, marcând pauzele, intonația, ritmul vorbirii și ierarhia sintactică.
+- **Definiție:** Semnele de punctuație sunt semne grafice care organizează propoziția, fraza și textul. Ele marchează pauzele, intonația și legăturile dintre părțile enunțului.
 
 ---
 
-### A. SEMNELE DE PUNCTUAȚIE ȘI FUNCȚIILE LOR
+### A. SEMNELE ȘI ROLUL LOR
 
-1. **Punctul (.):** Finalul enunțului asertiv independent.
-2. **Virgula (,):** Separă părți de propoziție omogene, izolează vocative, interjecții, apoziții, construcții incidente și delimitează propoziții coordonate sau subordonate.
-3. **Punctul și virgula (;):** Pauză intermediară între virgulă și punct, separând unități sintactice ample în cadrul frazei.
-4. **Două puncte (:):** Anunță o vorbire directă, o enumerare explicativă sau o concluzie.
-5. **Semnul întrebării (?):** Marchează enunțul interogativ direct.
-6. **Semnul exclamării (!):** Marchează enunțul exclamativ sau imperativ.
-7. **Ghilimelele („ ”):** Încadrează un citat, reproducerea exactă a spuselor cuiva sau un termen folosit cu sens figurat / ironic.
-8. **Linia de dialog (—):** Marchează începutul replicii unui personaj.
-9. **Linia de pauză (—):** Izolează construcțiile explicative sau incidente.
-10. **Parantezele rotunde și drepte ( ), [ ]:** Izolează precizări suplimentare sau detalii secundare.
-11. **Punctele de suspensie (...):** Indică o pauză meditativă sau o întrerupere a fluxului gândirii.
+| Semnul | Rolul | Exemplu |
+| --- | --- | --- |
+| Punctul . | încheie un enunț enunțiativ | *Plouă.* |
+| Semnul întrebării ? | încheie o întrebare directă | *Vii cu noi?* |
+| Semnul exclamării ! | marchează o exclamație, un îndemn, o strigare | *Ce frumos!* |
+| Virgula , | separă sau izolează părți ale enunțului | *Ana, vino!* |
+| Punctul și virgula ; | desparte unități mai ample | *Ploua mărunt; drumul era pustiu.* |
+| Două puncte : | anunță o enumerare, o explicație, vorbirea directă | *Am cumpărat: mere, pere, nuci.* |
+| Punctele de suspensie ... | arată o întrerupere sau o ezitare | *Aș vrea să... nu știu.* |
+| Ghilimelele „ ” | încadrează un citat, un titlu, un cuvânt ironic | *Am recitit „Luceafărul”.* |
+| Linia de dialog — | deschide replica | *— Bună ziua!* |
+| Linia de pauză — | izolează o explicație sau un comentariu | *Fratele meu — cel mic — desenează.* |
+| Parantezele ( ) | închid o precizare | *Eminescu (1850–1889) a fost poet.* |
+
+---
+
+### B. VIRGULA OBLIGATORIE
+
+1. **Între termeni de același fel, fără *și*, *sau*, *ori*:** *Am mere, pere și nuci.*
+2. **La vocativ:** *Maria, vino aici!* / *Vino, Ioana, să vezi!*
+3. **La apoziția izolată**, de ambele părți: *Ana, sora mea, a plecat.*
+4. **La construcțiile incidente:** *Filmul, cred eu, ți-ar plăcea.*
+5. **Înainte de *dar, iar, însă, ci***, la granița dintre termenii legați: *Am citit, dar nu am memorat.*
+
+---
+
+### C. VIRGULA INTERZISĂ
+
+1. **Între subiect și predicat:** Greșit: *Elevii din prima bancă, au răspuns.* / Corect: *Elevii din prima bancă au răspuns.*
+2. **Între verb și complementul direct așezat după el:** *Citesc o carte.* De regulă, la fel la completiva directă: *Știu că vii.*
+3. **Înainte de *și*, *sau*, *ori* folosite o singură dată:** *L-am chemat și a venit.*
+
+De regulă, virgula poate apărea în aceste locuri numai dacă ține de un element izolat, pus între **două** virgule: *Ana, sora mea, a plecat.* / *Dan, vărul meu, și Ana au venit.*
+
+---
+
+### D. VIRGULA POSIBILĂ
+
+- **Circumstanțialul de la începutul enunțului:** scurt, stă de obicei fără virgulă (*Ieri am plecat.*); mai dezvoltat, se poate despărți (*În ultima zi de vacanță, am mers la mare.*).
+- **Circumstanțialul dintre subiect și predicat:** *Maria ieri a plecat.* / *Maria, ieri, a plecat.* Se pun ambele virgule sau niciuna.
+
+---
+
+### E. DIALOGUL, GHILIMELELE ȘI COMBINAREA SEMNELOR
+
+- Vorbele autorului se despart de replică: *— Vin imediat, spuse Dan.* După *?* sau *!* nu se mai pune virgulă: *— Vii? întrebă Dan.*
+- **Punctul și ghilimelele:** punctul stă înăuntru când citatul este un enunț întreg, anunțat prin două puncte (*A spus: „Vin mâine.”*), și în afară când ghilimelele închid doar o parte din enunț (*Am recitit „Luceafărul”.*).
+- **Linia de interval** (–), mai scurtă, leagă limitele: *2–7 septembrie*.
+- Semnele *?* și *!* se pot combina: *Ce ai făcut?!*
+- După *?* și *!* nu se mai pune punct. Dacă enunțul se încheie cu o abreviere, se scrie un singur punct: *Am luat caiete, creioane etc.*
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+**Pune semnele potrivite:** *Andrei colegul meu a întrebat Mergem la film sau la teatru*
+
+1. *colegul meu* este apoziție → două virgule.
+2. Urmează vorbirea directă → două puncte și ghilimele.
+3. Replica este o întrebare → semnul întrebării.
+4. *sau* apare o singură dată → fără virgulă.
+
+**Corect:** *Andrei, colegul meu, a întrebat: „Mergem la film sau la teatru?”*
 
 #### `LES-S23-03` — Scrierea cuvintelor compuse
 
@@ -4068,33 +6569,77 @@ Cu verbe de mișcare + supin:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Scrierea cuvintelor compuse reprezintă aplicarea normelor ortografice (DOOM) privind redactarea într-un singur cuvânt (sudare), cu cratimă sau în cuvinte separate a termenilor compuși.
+- **Definiție:** Cuvintele compuse sunt formate din două sau mai multe cuvinte care au împreună un singur sens. Ele se scriu **legat**, **cu cratimă** sau **separat**. Forma corectă se verifică în DOOM 3, fiindcă regulile au excepții.
 
 ---
 
 ### A. SCRIEREA CU CRATIMĂ
 
-Se scriu cu cratimă:
 1. **Substantive compuse:**
-   - Substantiv + adjectiv: *vorbă-lungă*, *rea-voință*;
-   - Substantiv + substantiv în apoziție: *câine-lup*, *bloc-turn*, *locotenent-colonel*;
-   - Nume de plante și animale: *floarea-soarelui*, *gura-leului*, *ciuboțica-cucului*, *pasărea-paradisului*.
-2. **Puncte cardinale compuse:** *nord-est*, *sud-vest*, *nord-vest*.
-3. **Repetiții și aproximări:** *trei-patru*, *încet-încet*, *mai-mai*.
+   - doi termeni care denumesc împreună același lucru: *câine-lup*, *bloc-turn*, *redactor-șef*;
+   - substantiv și adjectiv, cu sens nou: *bună-credință*, *rea-voință*, *bun-simț*, *vorbă-lungă*;
+   - nume de plante și de animale: *floarea-soarelui*, *gura-leului*, *pasărea-paradisului*;
+   - nume cu *prim-*: *prim-ministru*, *prim-plan*.
+2. **Adjective compuse:** *alb-negru*, *instructiv-educativ*, *anglo-american*, *nou-născut*, *bine-cunoscut* (celebru), *așa-zis*.
+3. **Adverbe compuse:** *astă-seară*, *azi-noapte*, *mâine-dimineață*, *încet-încet*.
+4. **Punctele cardinale:** *nord-est*, *sud-vest*.
+5. **Numeralele cu sens aproximativ:** *trei-patru zile*.
 
 ---
 
-### B. SCRIEREA ÎNTR-UN SINGUR CUVÂNT (SUDARE)
+### B. SCRIEREA ÎNTR-UN SINGUR CUVÂNT
 
-Se scriu fără cratimă:
-- *bunăvoință*, *untdelemn*, *botgros*, *dreptunghi*, *clarvăzător*, *altceva*, *doisprezece*, *oricum*, *devreme*, *deseori*, *bunăstare*.
+- **Substantive:** *bunăvoință*, *bunăstare*, *untdelemn*, *dreptunghi*, *scurtmetraj*.
+- **Adjective:** *atotputernic*, *binevoitor*, *binevenit*, *clarvăzător*, *cumsecade*.
+- **Pronume și adjective pronominale:** *altceva*, *oricine*, *fiecare*, *niciunul*, *vreun*.
+- **Numerale:** *doisprezece*, *douăzeci*.
+- **Adverbe:** *devreme*, *deseori*, *deloc*, *oricum*, *aseară*, *alaltăieri*, *întotdeauna*.
 
 ---
 
-### C. SCRIEREA SEPARATĂ (ALĂTURARE FĂRĂ CRATIMĂ)
+### C. SCRIEREA SEPARATĂ
 
-- Nume geografice compuse: *Baia Mare*, *Vatra Dornei*, *Turnu Măgurele*, *Marea Neagră*.
-- Prepoziții compuse: *de la*, *de pe*, *fără de*, *până la*.
+- **Multe nume de locuri:** *Baia Mare*, *Vatra Dornei*, *Marea Neagră*. Unele au însă cratimă (*Cluj-Napoca*) sau se scriu legat (*Câmpulung*).
+- **Numerale formate din mai multe cuvinte:** *douăzeci și unu*, *o sută cinci*.
+- **Unele prepoziții compuse și multe locuțiuni:** *de la*, *de pe*, *până la*, *de asemenea*.
+
+---
+
+### D. LEGAT SAU SEPARAT? SENSUL DECIDE
+
+| Compus | Cuvinte separate |
+| --- | --- |
+| *N-am **niciun** ban.* (zero) | *Nu e **nici un** geniu, **nici un** prost.* (enumerare negativă) |
+| *A fost **odată** un rege.* (cândva) | *Am citit **o dată**, nu de două ori.* (o singură dată) |
+| ***Altădată**, aici era un lac.* (odinioară) | *Vino **altă dată**.* (cu alt prilej) |
+| *S-a întâmplat **demult**.* (odinioară) | *N-a mai venit **de mult**.* (de multă vreme) |
+| *un copil **bine-crescut*** (cuviincios) | *un aluat **bine crescut*** (care a crescut bine) |
+| *Muncește pentru **bunăstarea** familiei.* (prosperitate) | *Casa e în **bună stare**.* (în condiție bună) |
+
+**Testul:** înlocuiește grupul cu un singur cuvânt. Dacă se poate (*odată* = cândva), ai de regulă un compus. Dacă fiecare cuvânt își păstrează sensul, scrie separat.
+
+---
+
+### E. GREȘELI FRECVENTE
+
+- Greșit: *bună-voință*, *rea voință* / Corect: *bunăvoință*, *rea-voință*
+- Greșit: *bunăcredință*, *bunsimț* / Corect: *bună-credință*, *bun-simț*
+- Greșit: *astă seară*, *a-seară* / Corect: *astă-seară*, *aseară*
+- Greșit: *deasemenea*, *de loc* (= nicidecum) / Corect: *de asemenea*, *deloc*
+- Greșit: *prim ministru*, *unt de lemn* / Corect: *prim-ministru*, *untdelemn*
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+**Corectează:** *Ieri seară, un tânăr binecrescut ne-a ajutat cu bună-voință și nu a cerut nici un ban.*
+
+1. *ieri seară* → *ieri-seară*: adverb compus, cu cratimă.
+2. *binecrescut* → *bine-crescut*: înseamnă „cuviincios”.
+3. *bună-voință* → *bunăvoință*: se scrie legat.
+4. *nici un* → *niciun*: înseamnă „zero”, nu este o enumerare.
+
+**Corect:** *Ieri-seară, un tânăr bine-crescut ne-a ajutat cu bunăvoință și nu a cerut niciun ban.*
 
 #### `LES-S23-04` — Scrierea cu literă mare
 
@@ -4105,25 +6650,81 @@ Se scriu fără cratimă:
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Scrierea cu literă mare (majusculă) marchează în text începutul unui enunț sau caracterul de nume propriu al unui cuvânt sau grup de cuvinte conform convențiilor ortografice academice.
+- **Definiție:** Litera mare (majuscula) marchează începutul unui enunț sau arată că un cuvânt ori un grup de cuvinte este nume propriu.
 
 ---
 
-### A. SCRIEREA CU MAJUSCULĂ LA ÎNCEPUT DE ENUNȚ
+### A. LA ÎNCEPUT DE ENUNȚ
 
-- Primul cuvânt dintr-o frază sau propoziție după punct, semnul întrebării, semnul exclamării sau puncte de suspensie (când acestea încheie un enunț).
-- Primul cuvânt dintr-o replică de dialog sau dintr-un citat marcat prin ghilimele după două puncte (*Profesorul a spus: „Învățați cu sârguință.”*).
+- La începutul textului și după punct, semnul întrebării, semnul exclamării sau puncte de suspensie, **când acestea încheie enunțul**: *A plouat. Acum e soare.*
+- La începutul unei replici sau al unui citat care formează un enunț: *Profesorul a spus: „Învățați cu sârguință.”*
+- Punctul unei abrevieri nu cere literă mare: *Am luat caiete, pixuri etc. pentru școală.*
+- După două puncte care anunță o enumerare se scrie cu literă mică: *Am cumpărat: mere, pere, nuci.*
 
 ---
 
-### B. SCRIEREA NUMELOR PROPRII
+### B. NUMELE PROPRII
 
-1. **Nume și prenume de persoane, supranume, porecle:** *Mihai Eminescu*, *Ștefan cel Mare*, *Mircea cel Bătrân*.
-2. **Nume geografice și astronomice:** *București*, *Dunărea*, *Carpați*, *Europa*, *Marea Neagră*, *Pământul*, *Luna*, *Marte*.
-3. **Denumiri de instituții și organizații de stat:** *Ministerul Educației*, *Parlamentul României*, *Academia Română*, *Organizația Națiunilor Unite*.
-   - Atenție: La instituții, toate cuvintele componente cu sens deplin se scriu cu majusculă (cu excepția prepozițiilor și conjuncțiilor).
-4. **Sărbători religioase și laice:** *Crăciun*, *Paște*, *Anul Nou*, *Ziua Națională a României*.
-5. **Epoci istorice și evenimente majore:** *Renașterea*, *Evul Mediu*, *Primul Război Mondial*, *Revoluția de la 1848*.
+| Ce denumesc | Exemple |
+| --- | --- |
+| persoane, supranume | *Mihai Eminescu*, *Ștefan cel Mare* |
+| personaje, divinități | *Făt-Frumos*, *Dumnezeu* |
+| locuri | *București*, *Dunărea*, *Marea Neagră*, *Cluj-Napoca* |
+| corpuri cerești | *Marte*, *Venus*, *Pământ* (planeta) |
+| instituții și organizații | *Academia Română*, *Ministerul Educației*, *Organizația Națiunilor Unite* |
+| sărbători | *Crăciun*, *Paște* sau *Paști*, *Anul Nou*, *Florii*, *1 Decembrie*, *1 Mai* |
+| epoci și evenimente istorice | *Antichitatea*, *Evul Mediu*, *Primul Război Mondial*, *Marea Unire* |
+| titluri de opere | *Amintiri din copilărie*, *O scrisoare pierdută* |
+
+- **În numele de instituții, de locuri și de evenimente**, toate cuvintele importante au literă mare. Prepozițiile, conjuncțiile și *cel, cea* rămân, de regulă, cu literă mică: *Universitatea din București*, *Revoluția de la 1848*.
+- **În titlurile de opere**, numai primul cuvânt are literă mare, plus numele proprii din titlu: *Moara cu noroc*, *Enigma Otiliei*.
+- **Formulele de politețe adresate unor înalte personalități** au ambele cuvinte cu literă mare: *Excelența Voastră*, *Majestatea Sa*.
+
+---
+
+### C. CE SE SCRIE CU LITERĂ MICĂ
+
+- **Zilele, lunile, anotimpurile:** *luni*, *decembrie*, *vara*.
+- **Popoarele, limbile și adjectivele de la nume de locuri:** *un român*, *limba română*, *bucureștean*.
+- **Funcțiile și titlurile:** *președintele*, *ministrul*, *domnul Ionescu*. În cereri și scrisori se scrie însă *Doamnă Directoare*.
+- **Numele comune de instituții:** *un minister*, *o școală*, *parlamentele europene*.
+
+---
+
+### D. ACELAȘI CUVÂNT, LITERĂ MARE SAU MICĂ
+
+| Cu literă mare | Cu literă mică |
+| --- | --- |
+| *Țările din **Nord** au ierni lungi.* (zonă geografică) | *Vântul bate dinspre **nord**.* (punct cardinal) |
+| *Sărbătorim **1 Decembrie**.* (sărbătoarea) | *Am ajuns pe **1 decembrie**.* (data) |
+| ***Pământul** are un satelit natural.* (planeta) | *A săpat **pământul**.* (solul) |
+| ***Constituția** României* (legea fundamentală) | *un om cu **constituție** robustă* (structura corpului) |
+| *James **Watt*** (inventatorul) | *un bec de zece **wați*** (unitatea de măsură) |
+
+**Testul:** cuvântul numește ceva unic, prin numele său, sau un obiect dintr-o categorie? Numai numele unic se scrie cu literă mare.
+
+---
+
+### E. GREȘELI FRECVENTE
+
+- Greșit: *Luni, 5 Mai* / Corect: *luni, 5 mai* (în interiorul enunțului)
+- Greșit: *limba Română* / Corect: *limba română*
+- Greșit: *Academia română*, *Marea neagră* / Corect: *Academia Română*, *Marea Neagră*
+- Greșit: *crăciun*, *paște* (sărbătorile) / Corect: *Crăciun*, *Paște*
+
+---
+
+### F. EXERCIȚIU REZOLVAT
+
+**Corectează:** *în Decembrie, elevii Români au vizitat muzeul literaturii române și au recitit „Amintiri Din Copilărie”.*
+
+1. *în* → *În*: începutul enunțului.
+2. *Decembrie* → *decembrie*: nume de lună.
+3. *Români* → *români*: numele popoarelor și adjectivele au literă mică.
+4. *muzeul literaturii române* → *Muzeul Literaturii Române*: nume de instituție.
+5. *„Amintiri Din Copilărie”* → *„Amintiri din copilărie”*: titlu de operă, numai primul cuvânt.
+
+**Corect:** *În decembrie, elevii români au vizitat Muzeul Literaturii Române și au recitit „Amintiri din copilărie”.*
 
 ## `FON-001` — FONETICĂ
 
@@ -4136,7 +6737,7 @@ Se scriu fără cratimă:
 
 - **Definiție:** Fonetica este ramura lingvisticii care studiază sunetele limbii din punct de vedere acustic, fiziologic (articulatoriu) și funcțional.
 - **Sunetul:** Unitatea auditivă și articulatorie minimală a limbii, produsă prin vibrația aparatului fonator.
-- **Litera:** Semnul grafic care notează în scris un sunet. Alfabetul limbii române cuprinde **31 de litere** care transcriu **34 de sunete**.
+- **Litera:** Semnul grafic care notează în scris un sunet. Alfabetul limbii române cuprinde **31 de litere**. Corespondența dintre litere și sunete depinde de context.
 
 ---
 
@@ -4155,28 +6756,26 @@ Se scriu fără cratimă:
 ### B. ACCENTUL ÎN LIMBA ROMÂNĂ
 
 - **Definiție:** Pronunțarea cu o intensitate acustică sporită a unei silabe dintr-un cuvânt (mai precis, a vocalei din acea silabă).
-- **Caracterul accentului:** În limba română accentul este **liber** (mobil) și nu este fixat pe o anumită silabă (*pái-spre-ze-ce*, *u-zí-nă*, *în-flă-că-rát*).
+- **Caracterul accentului:** În limba română accentul este **liber**, adică nu este fixat pe o anumită silabă (*pái-spre-ze-ce*, *u-zí-nă*, *în-flă-că-rát*), și **mobil**, adică se poate muta când cuvântul își schimbă forma (*nóră* – *nuróri*).
 - **Cuvinte clitice (fără accent propriu):** articolele, prepozițiile, conjuncțiile, formele scurte (clitice) ale pronumelor personale și reflexive, verbele auxiliare scurte.
 
 #### Rolul distinctiv (fonologic) al accentului:
 1. **Diferențiază timpul verbului:**
    - *el adúnă* (prezent) vs. *el adunắ* (perfect simplu);
-   - *el ádmiră* (prezent) vs. *el admirắ* (perfect simplu);
+   - *el admíră* (prezent) vs. *el admirắ* (perfect simplu);
    - *el áflă* (prezent) vs. *el aflắ* (perfect simplu).
 2. **Diferențiază persoana și timpul verbului:**
    - *tu aúzi* (prezent, pers. a II-a sg.) vs. *el auzí* (perfect simplu, pers. a III-a sg.);
    - *tu iéși* (prezent) vs. *el ieșí* (perfect simplu).
 3. **Diferențiază clasa morfologică:**
    - *véselă* (adjectiv) vs. *vesélă* (substantiv: set de vase);
-   - *áltoi* (substantiv) vs. *altói* (verb: persoana I);
+   - *altói* (substantiv) vs. *altoí* (infinitiv);
    - *báră* (substantiv) vs. *barắ* (verb: perfect simplu).
 4. **Diferențiază sensul lexical:**
    - *țárină* (ogor, moșie) vs. *țarínă* (soția țarului);
    - *tórturi* (prăjituri festive) vs. *tortúri* (chinuri, suferințe);
-   - *modéle* (manechine, tipare) vs. *módele* (obiceiuri vestimentare);
    - *cúrele* (tratamente medicale) vs. *curéle* (centuri de piele);
-   - *gámele* (serii de tonuri) vs. *gaméle* (vase militare de tablă);
-   - *directór* (funcție de conducere) vs. *diréctor* (în tehnică: undă ghid).
+   - *gámele* (serii de tonuri) vs. *gaméle* (vase pentru mâncare).
 
 Observație: Conform normelor academice actuale (DOOM), se accentuează pe prima silabă substantive feminine derivate precum: *dóctoriță*, *férfeniță*, *bívoliță*, *lápoviță*, *prépeliță*, *chécheriță*, *șlíboviță*, *gắrgăriță*, *mắgăriță*.
 
@@ -4214,7 +6813,7 @@ Grupul de trei sunete (o vocală și două semivocale) pronunțate în aceeași 
 - **Triftongi ascendenți:** semivocală + semivocală + vocală.
   - *a-ri-pioa-ră* [i-o-a], *cre-ioa-ne* [i-o-a].
 - **Triftongi centrați:** semivocală + vocală + semivocală.
-  - *le-oai-că* [e-a-i], *tră-iau* [i-a-u], *ve-neau* [e-a-u], *lu-poai-că* [o-a-i].
+  - *le-oai-că* [o-a-i], *tră-iau* [i-a-u], *ve-neau* [e-a-u], *lu-poai-că* [o-a-i].
 - **Triftongi de joncțiune:** formați prin cratimă între cuvinte diferite (*mi-ai dat*, *i-au spus*, *ți-ai luat*).
 
 #### 3. Hiatul
@@ -4222,8 +6821,8 @@ Grupul de trei sunete (o vocală și două semivocale) pronunțate în aceeași 
 - **Hiat cu vocale identice:**
   - *a-a:* *con-tra-ar-gu-ment*;
   - *e-e:* *a-le-e*, *li-ce-e*, *fe-e-ri-e*, *i-de-e*;
-  - *i-i:* *fi-in-ță*, *ști-in-ță*, *a-mi-i* (Atenție: *fii-că* conține diftong descendent [i-i], nu hiat);
-  - *o-o:* *al-co-ol*, *co-o-pe-ra-tiv*, *zoo-lo-gi-e*;
+  - *i-i:* *fi-in-ță*, *ști-in-ță*, *a-mi-i*. Pentru *fiică*, DOOM³ indică *fii-că*, iar Îndreptarul ortografic, ortoepic și de punctuație, ediția a VI-a, admite și *fi-i-că*;
+  - *o-o:* *al-co-ol*, *co-o-pe-ra-tiv*, *zo-o-lo-gi-e*;
   - *u-u:* *va-cu-um*, *a-si-du-u*, *a-tu-ul*.
 - **Hiat cu vocale diferite:**
   - *u-e:* *a-flu-ent*, *con-flu-en-ță*, *si-lu-e-tă*;
@@ -4250,11 +6849,11 @@ Grupul de trei sunete (o vocală și două semivocale) pronunțate în aceeași 
   - *cior-bă* [č o r b ă] — 6 litere, 5 sunete (*i* = literă ajutătoare);
   - *geam* [ğ a m] — 4 litere, 3 sunete (*e* = literă ajutătoare);
   - *chior* [k' o r] — 5 litere, 3 sunete (*h, i* = litere ajutătoare);
-  - *ghem* [g' e m] — 4 litere, 3 sunete (*h* = literă ajutătoare, *e* = vocală).
 - **Situația II (Vocală de sine stătătoare):** Când în silabă nu există o altă vocală, *i* și *e* sunt vocale depline:
   - *ce-re* [č e r e] — 4 litere, 4 sunete;
   - *ci-ne* [č i n e] — 4 litere, 4 sunete;
   - *chin* [k' i n] — 4 litere, 3 sunete (*h* = literă ajutătoare, *i* = vocală);
+  - *ghem* [g' e m] — 4 litere, 3 sunete (*h* = literă ajutătoare, *e* = vocală);
   - *ghid* [g' i d] — 4 litere, 3 sunete.
 - **Situația III (La final de cuvânt):**
   - *maci* [m a č] — 4 litere, 3 sunete (*i* este literă ajutătoare);
@@ -4279,11 +6878,11 @@ Grupul de trei sunete (o vocală și două semivocale) pronunțate în aceeași 
 ### F. FORMELE DE *I* FINAL (-I, -II, -III)
 
 1. **Substantive și adjective masculine în -i / -ii / -iii:**
-   - *Un copil* (consoană + *i* asilabic) → *Doi copii* (-ii: vocală + semivocală, diftong descendent) → *Copiii sunt veseli* (-iii: vocală + diftong ascendent).
+   - *Un copil* (singular; *i* este vocală în silaba *pil*) → *Doi copii* (plural nearticulat, doi *i*) → *Copiii sunt veseli* (plural articulat, trei *i*). Numărul literelor nu se confundă cu numărul silabelor.
    - *Propriu* → *Proprii* (nearticulat) → *Propriii săi copii* (articulat, 3 de *i*).
    - *Fru-moși* (1 *i*) → *Fru-mo-șii* (2 *i*, articulat).
 2. **Substantive feminine terminate în -ii la Genitiv-Dativ:**
-   - Formează la sfârșit diftong ascendent: *femeii*, *ploii*, *cheii*, *văii*, *oii*.
+   - Se scriu cu doi *i*: *femeii*, *ploii*, *cheii*, *văii*, *oii*. Ultimul *i* reprezintă articolul hotărât; pronunțarea se verifică pentru fiecare cuvânt, fără a presupune automat un diftong ascendent.
 3. **Verbe de conjugarea a IV-a la perfect simplu:**
    - Persoana I singular primește desinența *-i*, alăturată temei în *-i*: *eu venii*, *eu sosii*, *eu fugii* (diftong descendent).
    - Verbele terminate în doi de *i* la infinitiv (*a se sfii*, *a prii*, *a înmii*) primesc trei de *i* la pers. I sg. perfect simplu: *eu mă sfiii*, *eu înmiii*.
@@ -4296,7 +6895,7 @@ Grupul de trei sunete (o vocală și două semivocale) pronunțate în aceeași 
    - *disertație*, *disident*, *disidență*, *premisă*, *grimasă*, *schismă*, *trăsnet*, *trăsni*, *trăsnaie*, *smochine*, *smântână*, *smarald*, *smalț*, *snop*, *sesiune*.
 2. **Se scrie și se pronunță cu Z:**
    - *zmeu*, *zmeură*, *izmă*, *izlaz*, *cazma*, *caznă*, *pizmă*, *gleznă*, *cizmă*, *bezmetic*.
-3. **Pluralul cuvintelor terminate în X:**
+3. **Pluralul cuvintelor terminate în *-x* și *-xt*:**
    - *ortodox* → masc. pl. *ortodocși* / fem. pl. *ortodoxe*;
    - *complex* → masc. pl. *complecși* / fem. pl. *complexe*;
    - *perplex* → masc. pl. *perplecși* / fem. pl. *perplexe*;
@@ -4331,12 +6930,12 @@ Este principalul semn de ortografie și îndeplinește următoarele roluri:
 - **Rol fonetic:** Leagă două cuvinte rostite fără pauză în aceeași silabă (elidare vocalică sau pronunție în tempo rapid): *să-i spui*, *i-am dat*, *ne-am dus*, *cine-a venit*.
 - **Rol morfologic:**
   - În structura cuvintelor compuse: *câine-lup*, *prim-ministru*, *locotenent-colonel*, *rea-voință*, *sud-est*.
-  - Între prefixe/sufixe și baza derivată în cazuri speciale: *ex-ministru*, *pro-democrație*.
+  - Între prefixul *ex-* („fost”) și baza derivată: *ex-ministru*, *ex-președinte*.
   - Atașarea articolului hotărât enclitic sau a desinențelor la substantive neadaptate fonetic sau sigle: *show-ul*, *site-ul*, *SMS-ul*, *QR-ul*.
 - **Cratima ca semn de punctuație (excepții):**
   - În repetiții: *încet-încet*, *singur-singurel*.
   - În structura numeralelor aproximative: *șapte-opt elevi*, *zece-cincisprezece zile*.
-  - Între două limite numerice sau spațio-temporale: *traseul București-Ploiești*, *intervalul 8-16*.
+- **Atenție:** Între limitele unui interval se pune **linia de interval** (–), nu cratima: *traseul București–Ploiești*, *intervalul 8–16*, *2–7 septembrie*.
 
 #### 2. Apostroful
 Este **exclusiv semn de ortografie**; marchează absența accidentală a unor sunete, silabe sau a primelor cifre dintr-un an calendaristic:
@@ -4344,19 +6943,19 @@ Este **exclusiv semn de ortografie**; marchează absența accidentală a unor su
 
 #### 3. Punctul ca semn de ortografie
 Se folosește în scrierea abrevierilor care nu păstrează ultima literă a cuvântului inițial:
-- Abrevieri simple: *nr.* (numărul), *str.* (strada), *art.* (articolul), *etc.* (et cetera), *a.c.* (anul curent), *î.Hr.* (înainte de Hristos), *d.Hr.* (după Hristos).
-- Abrevieri compuse scrise cu puncte între litere: *C.F.R.*, *I.S.J.*, *M.A.I.*
+- Abrevieri simple: *pag.* (pagina), *str.* (strada), *art.* (articolul), *etc.* (et cetera), *a.c.* (anul curent), *î.Hr.* (înainte de Hristos), *d.Hr.* (după Hristos). Excepție: *nr.* (numărul) păstrează ultima literă, dar se scrie cu punct.
+- Abrevieri compuse, cu punct după fiecare literă: *ș.a.m.d.* (și așa mai departe), *d.p.d.v.* (din punct de vedere). Siglele se scriu de regulă fără puncte: *CFR*, *ISJ*, *MAI*.
 - În scrierea datei calendaristice: *22.IX.2026*.
 
 #### 4. Bara oblică (slash)
 Este semn de ortografie numai în notații convenționale de unități de măsură și formule tehnico-administrative:
 - Unități de măsură compuse: *km/h*, *m/s*, *g/mol*.
-- Formule administrative consacrate: *c/val.* (= contravaloare), *m/n* (= motonavă).
+- Formule administrative consacrate: *c/val* (= contravaloare), *m/n* (= motonavă).
 - În orice alt context (texte juridice: *Legea 550/2020*, intervale *noaptea 6/7*, alternative *profesor/elev*), bara oblică funcționează ca semn de punctuație.
 
 #### 5. Linia de pauză (ca semn de ortografie)
 Unește două cuvinte compuse sau un cuvânt simplu și unul compus într-o structură complexă:
-- *Războiul româno-ruso-turc*;
+- *Relațiile ruso – nord-coreene*;
 - *Direcția nord-est—sud-vest*.
 
 #### 6. Blancul (pauza albă dintre cuvinte)
@@ -4385,7 +6984,7 @@ Semnele de punctuație organizează textul la nivel de propoziție, frază și d
 
 Observație: În mod excepțional, virgula este considerată semn de ortografie în două situații particulare:
 1. În locuțiuni adverbiale cu structură binară simetrică: *cu chiu, cu vai*; *de bine, de rău*; *de voie, de nevoie*.
-2. Între interjecțiile onomatopeice identice repetate consecutiv: *boc, boc!*; *cioc, cioc!*; *ham, ham!*; *trosc, pleosc!*.
+2. Între interjecțiile onomatopeice identice repetate consecutiv: *boc, boc!*; *cioc, cioc!*; *ham, ham!*.
 
 ---
 
@@ -4410,7 +7009,7 @@ Se bazează pe numărul și succesiunea consoanelor situate între două vocale:
 #### Regula 1: O singură consoană între două vocale (V - CV)
 Consoana trece întotdeauna în silaba următoare:
 - *ca-să*, *ma-re*, *pa-tă*, *lu-mă-na-re*, *re-ce*.
-- În locul vocalei putem avea un diftong sau triftong: *floa-re*, *vo-ioa-să*, *soare-le*.
+- În locul vocalei putem avea un diftong sau triftong: *floa-re*, *vo-ioa-să*, *soa-re-le*.
 - Literele *ch*, *gh* urmate de *e* sau *i* notează o singură consoană (ocluzivă palatală) și trec integral în silaba următoare: *u-re-che*, *ve-ghe*.
 
 #### Regula 2: Două consoane între două vocale (VC - CV)
@@ -4419,35 +7018,36 @@ Ruptura silabică se face, de regulă, între cele două consoane (prima consoan
 
 **Excepția Regulii 2 (Grupul ocluzivă/fricativă + lichidă):**
 Când a doua consoană este **R** sau **L**, iar prima consoană este una dintre următoarele: **B, C, D, F, G, H, P, T, V**, ambele consoane trec împreună în silaba următoare:
-- *B + L/R:* *ta-blă*, *o-blig*, *re-bre-an*;
+- *B + L/R:* *ta-blă*, *o-blig*, *fe-bră*;
 - *C + L/R:* *a-cla-ma*, *a-cru*, *so-cru*;
-- *D + L/R:* *co-dru*, *a-dras-tin*;
+- *D + L/R:* *co-dru*, *a-dre-să*;
 - *F + L/R:* *a-fla*, *a-fri-can*;
 - *G + L/R:* *a-glo-me-ra*, *ne-gru*;
 - *H + L/R:* *si-hlă*, *pe-hli-van*;
-- *P + L/R:* *a-plaud*, *a-pro-ape*;
+- *P + L/R:* *a-plaud*, *a-proa-pe*;
 - *T + L/R:* *a-tlet*, *li-tru*, *pa-tru*;
 - *V + L/R:* *e-vla-vi-e*, *co-vrig*.
 
-Atenție: Dacă prima consoană nu face parte din această serie (de exemplu este *m*, *n*, *r*, *s*), se aplică regula generală a împărțirii între consoane: *mâs-lă*, *mier-lă*, *gâr-lă*.
+Atenție: Dacă prima consoană nu face parte din această serie (de exemplu este *m*, *n*, *r*, *s*), se aplică regula generală a împărțirii între consoane: *is-lam*, *mier-lă*, *gâr-lă*.
 
-#### Regula 3: Trei sau mai multe consoane între două vocale
+#### Regula 3: Trei consoane între două vocale
 - **Cazul general (VC - CCV):** Prima consoană rămâne în silaba precedentă, iar următoarele două consoane trec în silaba următoare:
-  - *as-tru*, *mon-stru*, *om-let*, *lin-gvist*, *cin-ste*.
+  - *as-tru*, *cin-ste*, *lin-gvist*, *con-tra*.
 - **Excepția Regulii 3 (Grupuri cu repartiție VCC - CV):**
-  La grupurile de trei consoane în care prima consoană este **L, M, N, R, S, Ș**, iar a doua este **C, D, G, P, T**, despărțirea se face după **a doua consoană** (două consoane rămân în prima silabă, a treia trece în silaba următoare):
+  În anumite grupuri consemnate în DOOM³, despărțirea se face după **a doua consoană**. Exemple:
   - *l-p-t:* *sculp-tor*, *sculp-tu-ră*;
-  - *m-p-t:* *somp-tu-os*, *preemp-ți-u-ne*;
-  - *m-p-ț:* *redemp-ți-u-ne*;
-  - *n-c-t:* *punc-taj*, *func-ți-e*, *sanc-ți-u-ne*;
-  - *n-c-ș:* *linc-șii*;
-  - *n-d-v:* *sand-viș*;
+  - *m-p-t:* *simp-tom*, *somp-tu-os*;
+  - *m-p-ț:* *pre-emp-ți-u-ne*, *redemp-ți-u-ne*;
+  - *n-c-t:* *punc-taj*;
+  - *n-c-ț:* *func-ți-e*, *sanc-ți-u-ne*;
+  - *n-c-ș:* *sfinc-șii*;
+  - *n-d-v:* *sand-vici*;
   - *r-c-t:* *arc-tic*;
   - *r-t-f:* *jert-fă*;
-  - *s-t-m:* *ast-matic*.
+  - *s-t-m:* *ast-ma-tic*.
 
 #### Regula 4: Patru sau cinci consoane între două vocale
-Despărțirea se face de regulă după prima consoană (*in-struc-ți-e*, *con-struc-tor*) sau după a doua dacă este vorba despre cuvinte compuse (*opt-spre-ze-ce*).
+Despărțirea se face adesea după prima consoană (*in-struc-ți-e*, *con-struc-tor*). La anumite formații se ține cont și de structură, de exemplu *opt-spre-ze-ce*. Când există dubii, consultă indicația din DOOM³.
 
 ---
 
@@ -4462,7 +7062,7 @@ Despărțirea se face de regulă după prima consoană (*in-struc-ți-e*, *con-s
 
 ### C. DESPĂRȚIREA MORFOLOGICĂ (DUPĂ STRUCTURA CUVÂNTULUI)
 
-La cuvintele derivate cu prefixe și cuvintele compuse, DOOM permite în mod egal:
+Pentru anumite derivate prefixate și compuse, DOOM³ consemnează atât despărțirea după pronunțare, cât și pe cea după structură. Dicționarul indică variantele admise pentru cuvintele care ridică probleme:
 1. **Despărțirea fonetică (recomandată):** *de-spre*, *su-bli-ni-a*, *i-ne-gal*, *al-tun-de-va*.
 2. **Despărțirea morfologică (admisă):** *des-pre*, *sub-li-ni-a*, *in-e-gal*, *alt-un-de-va*.
 
@@ -4473,7 +7073,7 @@ La cuvintele derivate cu prefixe și cuvintele compuse, DOOM permite în mod ega
 1. **Interdicții absolute:**
    - Nu se lasă o singură literă (vocală) la sfârșit de rând sau la începutul rândului următor (ex. *a-ce-ea* se poate despărți doar *ace-ea*, nu *a-ceea*).
    - Nu se despart numele proprii de persoane de prenume sau de inițiale: *M. Eminescu*, *Mihai Eminescu* se scriu pe același rând.
-   - Nu se despart abrevierile, siglele și acronimele: *UNESCO*, *C.F.R.*, *ONU*, *km/h*.
+   - Nu se despart abrevierile, siglele și acronimele: *UNESCO*, *CFR*, *ONU*, *km/h*.
    - Nu se separă numeralele de substantivul determinat sau de unitatea de măsură: *10 kg*, *25 de elevi*, *anul 2026*.
    - Nu se despart cuvintele legate prin cratimă dacă prin aceasta s-ar crea ambiguitate ortografică.
 
@@ -4495,7 +7095,7 @@ La cuvintele derivate cu prefixe și cuvintele compuse, DOOM permite în mod ega
 
 ### A. VOCABULARUL FUNDAMENTAL (FONDUL PRINCIPAL LEXICAL)
 
-Cuprinde nucleul stabil al limbii (aproximativ 10% din totalul vocabularului, circa 1.500 de cuvinte esențiale), cunoscute și utilizate frecvent de toți vorbitorii nativi.
+Cuprinde nucleul stabil al limbii (circa 1.500 de cuvinte esențiale, o mică parte din totalul vocabularului), cunoscute și utilizate frecvent de toți vorbitorii nativi.
 - **Trăsături distinctive:**
   - Vechime maximă în limbă (în majoritate moștenite din latină sau autohtone);
   - Stabilitate semantică ridicată;
@@ -4508,14 +7108,14 @@ Cuprinde nucleul stabil al limbii (aproximativ 10% din totalul vocabularului, ci
   - Plante, arbori, fructe, alimente de bază (*grâu*, *stejar*, *măr*, *pâine*, *apă*, *lapte*, *sare*);
   - Acțiuni umane esențiale (*a fi*, *a avea*, *a mânca*, *a dormi*, *a merge*, *a vedea*, *a face*);
   - Diviziuni ale timpului, anotimpuri, părți ale zilei (*zi*, *noapte*, *an*, *vară*, *iarnă*, *dimineață*);
-  - Culori primare (*alb*, *negru*, *roșu*, *verde*, *galben*);
+  - Culori de bază (*alb*, *negru*, *roșu*, *verde*, *galben*);
   - Numeralele de la 1 la 10 și cuvintele gramaticale (pronume, prepoziții, conjuncții).
 
 ---
 
 ### B. MASA VOCABULARULUI
 
-Reprezintă restul de aproximativ 90% din cuvintele limbii (peste 140.000 de termeni) și se află într-o continuă dinamică:
+Reprezintă marea majoritate a cuvintelor limbii (peste 140.000 de termeni) și se află într-o continuă dinamică:
 
 #### 1. Arhaismele (termeni ieșiți din uzul curent):
 - **Arhaisme lexicale:** Cuvinte dispărute odată cu realitatea pe care o denumeau (*armaș*, *pârcălab*, *logofăt*, *jitnicer*, *hatman*, *spătar*, *ienicer*, *comis*, *paharnic*, *sâneață*).
@@ -4528,16 +7128,16 @@ Reprezintă restul de aproximativ 90% din cuvintele limbii (peste 140.000 de ter
 - **Regionalisme lexicale:** *curechi* (varză), *barabulă / crumpli* (cartof), *harbuz / lubeniță* (pepene), *păpușoi / cucuruz* (porumb), *ai* (usturoi), *bumb* (nasture), *lepedeu* (cearșaf), *omăt* (zăpadă), *tină* (noroi).
 - **Regionalisme fonetice:** *chiatră* (piatră), *chișior* (picior), *copchil* (copil), *gioc* (joc), *șinși* (cinci).
 - **Regionalisme morfologice:** Forme verbale populare regionale (*o fost*, *o văzut*, *am să viu*, *îi*, *îs*).
-- **Regionalisme sintactice:** Tipare specifice graiurilor locale (ex. lipsa acordului: *ea este deștepți*).
+- **Regionalisme sintactice:** Tipare specifice graiurilor locale (ex. lipsa acordului în graiurile sudice: *ei vine*, *ei merge*).
 
 #### 3. Neologismele și termenii tehnico-științifici:
-- Cuvinte împrumutate recent sau create pe teren românesc din rădăcini internaționale pentru a desemna concepte moderne: *ordinat*, *monitor*, *paradigmă*, *algoritm*, *fotosinteză*, *izotop*, *morfem*.
+- Cuvinte împrumutate recent sau create pe teren românesc din rădăcini internaționale pentru a desemna concepte moderne: *ordinator*, *monitor*, *paradigmă*, *algoritm*, *fotosinteză*, *izotop*, *morfem*.
 
 #### 4. Jargonul:
 - Limbaj convențional folosit de anumite grupuri sociale pentru a impresiona sau a se distinge, caracterizat prin abuzul de cuvinte străine neasimilate: *bonjour*, *mon cher*, *darling*, *bye-bye*, *trendy*, *cool*, *party*.
 
 #### 5. Argoul:
-- Limbaj codificat, cu caracter secret, utilizat inițial de grupuri delicvente (apoi preluat de elevi și studenți): *pârnaie* (închisoare), *baftă* (noroc), *nașpa* (urât, rău), *mișto* (frumos, bun), *a da țeapă* (a înșela), *profu / diriga* (profesorul / diriginta), *mate / info* (matematică / informatică), *a hali* (a mânca), *curcan / gabor* (polițist).
+- Limbaj codificat, cu caracter secret, utilizat inițial de grupuri delincvente (apoi preluat de elevi și studenți): *pârnaie* (închisoare), *baftă* (noroc), *nașpa* (urât, rău), *mișto* (frumos, bun), *a da țeapă* (a înșela), *profu / diriga* (profesorul / diriginta), *mate / info* (matematică / informatică), *a hali* (a mânca), *curcan / gabor* (polițist).
 
 ---
 
@@ -4545,20 +7145,20 @@ Reprezintă restul de aproximativ 90% din cuvintele limbii (peste 140.000 de ter
 
 #### 1. Sinonimele
 Cuvinte cu formă diferită și sens identic sau foarte apropiat:
-- **Sinonime totale:** Identitate semantică deplină (*azot* = *nitrogen*, *timp* = *vreme*, *stomatologie* = *dentistică*).
+- **Sinonime totale:** Identitate semantică deplină (*azot* = *nitrogen*, *stomatologie* = *dentistică*).
 - **Sinonime parțiale:** Se suprapun doar la anumite sensuri (*față* = *chip* = *obraz* = *figură*, dar nu și *față de masă*).
 
 #### 2. Antonimele
 Cuvinte cu sens diametral opus, aparținând aceleiași părți de vorbire:
 - Radicale diferite: *cald* vs. *rece*, *lumină* vs. *întuneric*, *bun* vs. *rău*, *a urca* vs. *a coborî*.
-- Formate prin prefixare negativă (*ne-*, *i-*, *in-*, *des-*): *cinstit* vs. *necinstit*, *legal* vs. *ilegal*, *articulat* vs. *dezarticulat*.
+- Formate prin prefixare negativă (*ne-*, *i-*, *in-*, *des-*): *cinstit* vs. *necinstit*, *legal* vs. *ilegal*, *a arma* vs. *a dezarma*.
 
 #### 3. Omonimele
-Cuvinte identice ca formă (pronunție și scriere), dar complet diferite ca sens și fără legătură etimologică între ele:
+Cuvinte identice ca formă (pronunție și scriere), dar complet diferite ca sens și, de regulă, fără legătură etimologică între ele:
 - **Omonime lexicale totale:** Au aceeași clasă morfologică și paradigme identice la singular și plural:
   - *lac* (apă stătătoare) — *lacuri* vs. *lac* (soluție chimică lucioasă) — *lacuri*;
   - *bancă* (instituție financiară) — *bănci* vs. *bancă* (mobilier pentru șezut) — *bănci*;
-  - *broască* (animal amfibiu) — *broaște* vs. *broască* (mecanism de încuietoare) — *broaște*;
+  - *liliac* (mamifer zburător) — *lilieci* vs. *liliac* (arbust cu flori parfumate) — *lilieci*;
   - *pană* (penaj de pasăre) — *pene* vs. *pană* (defecțiune tehnică) — *pene*.
 - **Omonime lexicale parțiale:** Au aceeași formă la singular, dar se diferențiază la plural prin forme distincte cu sensuri diferite:
   - *bandă:* *benzi* (fâșii de hârtie/stradă) vs. *bande* (grupuri de răufăcători);
@@ -4581,7 +7181,7 @@ Cuvinte cu formă sonoră foarte asemănătoare (diferite prin doar unul sau dou
 - *familial* (legat de familie: *climat familial*) vs. *familiar* (cunoscut, comun, fără formalități);
 - *solidar* (unit prin sentimente comune) vs. *solitar* (singuratic, izolat);
 - *aliniat* (așezat în linie dreaptă) vs. *alineat* (rând retras într-un text scris);
-- *a emigra* (a pleca definitiv din patria de origine) vs. *a imigra* (a se stabili într-o țară străină);
+- *a emigra* (a pleca din țara sa pentru a se stabili în alta) vs. *a imigra* (a se stabili într-o țară străină);
 - *a apropia* (a micșora distanța) vs. *a apropria* (a-și însuși un bun străin).
 
 #### 5. Cuvintele polisemantice vs. Omonime
@@ -4618,24 +7218,23 @@ Procedeu intern de formare a cuvintelor prin adăugarea de afixe (prefixe și su
 #### 1. Tipuri de derivare după mecanism:
 1. **Derivare progresivă:** Adăugarea de sufixe și/sau prefixe la cuvântul de bază.
 2. **Derivare regresivă:** Obținerea unui cuvânt nou prin eliminarea unui afix sau a unei desinențe de la sfârșitul unui cuvânt existent:
-   - Din nume de fructe spre nume de arbori/arbuști: *mandarină* → *mandarin*, *curmală* → *curmal*, *smochină* → *smochin*, *dudă* → *dud*;
-   - Din denumiri de științe spre nume de profesii: *neurologie* → *neurolog*, *chirurgie* → *chirurg*, *stomatologie* → *stomatolog*, *oftalmologie* → *oftalmolog*;
+   - Din nume de fructe spre nume de arbori/arbuști: *mandarină* → *mandarin*, *curmală* → *curmal*, *smochină* → *smochin*;
    - Substantive neutre formate din verbe: *a blestema* → *blestem*, *a suspina* → *suspin*, *a avânta* → *avânt*, *a dejuna* → *dejun*, *a deranja* → *deranj*, *a condensa* → *condens*;
    - Substantive feminine formate din verbe de conjugarea a IV-a: *a păzi* → *pază*, *a bârfi* → *bârfă*, *a clipi* → *clipă*.
-3. **Derivare parasintetică:** Adăugarea simultană a unui prefix și a unui sufix la rădăcină (*în- + frunz- + -i* = *a înfrunzi*; *des- + zăpez- + -i* = *a deszăpezi*; *îm- + bogăț- + -i* = *a îmbogăți*).
+3. **Derivare parasintetică:** Adăugarea simultană a unui prefix și a unui sufix la rădăcină (*în- + frunz- + -i* = *a înfrunzi*; *îm- + pădur- + -i* = *a împăduri*; *îm- + bogăț- + -i* = *a îmbogăți*).
 
 #### 2. Clasificarea sufixelor:
 - **După valoarea morfologică pe care o imprimă:**
   - **Sufixe substantivale:** *-ar* (*cronicar*), *-are* (*alergare*), *-eală* (*amețeală*), *-eață* (*dulceață*), *-ământ* (*jurământ*), *-ință* (*făgăduință*), *-ism* (*umanism*).
   - **Sufixe adjectivale:** *-iu* (*auriu*, *argintiu*, *plumburiu*), *-esc* (*tineresc*, *prietenesc*), *-os* (*lemnos*), *-tor* (*răcoritor*), *-atec/-atic* (*primăvăratic*).
-  - **Sufixe verbale:** *-i/-î* (*a izvorî*, *a brăzda*), *-ui* (*a bubui*), *-iza* (*a teroriza*, *a moderniza*), *-ăi* (*a behăi*), *-ona* (*a eșalona*).
+  - **Sufixe verbale:** *-a* (*a brăzda*), *-i/-î* (*a călători*, *a izvorî*), *-ui* (*a bubui*), *-iza* (*a teroriza*, *a moderniza*), *-ăi* (*a behăi*).
   - **Sufixe adverbiale:** *-ește* (*bărbătește*, *prietenește*), *-iș* (*pieptiș*, *curmeziș*, *pitiș*), *-âș* (*chiorâș*, *târâș*), *-mente* (*realmente*, *moralmente*).
   - **Sufixe diminutivale (după sens):** denumesc obiecte sau însușiri mai mici decât cele de bază (*pătuț*, *scăunel*, *băiețel*, *fetiță*, *albinuță*, *frumușel*, *încetișor*).
   - **Sufixe augmentative (după sens):** denumesc obiecte sau ființe supradimensionate (*căsoaie*, *băiețandru*, *băietan*, *prostoi*, *măturoi*, *iepuroi*, *buboi*, *lungan*).
   - **Sufixe colective:** denumesc grupuri de obiecte sau ființe: *-ime* (*studențime*, *școlărime*, *preoțime*), *-et* (*tineret*, *brădet*, *făget*), *-iș* (*pietriș*, *stufăriș*), *-iște* (*porumbiște*, *miriște*), *-ăraie* (*colbăraie*, *apăraie*).
-  - **Sufixe de agent:** indică profesia sau îndeletnicirea: *-ar* (*grădinar*, *zidar*, *strungar*), *-tor* (*scriitor*, *croitor*), *-giu* (*geamgiu*, *macaragiu*), *-ist* (*fotbalist*, *tractorist*), *-or* (*dirijor*, *contor*).
+  - **Sufixe de agent:** indică profesia sau îndeletnicirea: *-ar* (*grădinar*, *zidar*, *strungar*), *-tor* (*scriitor*, *croitor*), *-giu* (*geamgiu*, *macaragiu*), *-ist* (*fotbalist*, *tractorist*), *-or* (*dirijor*, *dresor*).
   - **Sufixe moționale:** formează femininul de la masculin sau invers (*profesor* → *profesoară*, *preot* → *preoteasă*, *tigru* → *tigroaică*, *cioară* → *cioroi*, *rață* → *rățoi*, *gâscă* → *gâscan*).
-  - **Sufixe pentru nume de locuitori:** *-ean* (*clujean*, *băcăuan*, *timișean*), *-an* (*dornean*, *bistrițean*), *-ot* (*cairot*, *sofiot*, *tokiot*), *-it* (*moscovit*), *-in* (*florentin*).
+  - **Sufixe pentru nume de locuitori:** *-ean* (*clujean*, *timișean*, *dornean*, *bistrițean*), *-an* (*băcăuan*), *-ot* (*cairot*, *sofiot*, *tokiot*), *-it* (*moscovit*), *-in* (*florentin*).
 
 #### 3. Clasificarea prefixelor:
 - **Prefixe negative / privative:** *ne-* (*neom*, *necinstit*), *in-/im-* (*incert*, *impar*), *i-* (*ilegal*, *ilicit*), *des-/dez-* (*desface*, *dezarma*).
@@ -4665,7 +7264,7 @@ Elementele componente se scriu într-un singur cuvânt:
 - **Fără cratimă:** *Baia Mare*, *Vatra Dornei*, *Turnu Măgurele*, *Marea Neagră*, *de la*, *de pe*.
 
 #### 3. Compunerea prin abreviere:
-- **Din inițiale (sigle):** *C.F.R.*, *O.N.U.*, *N.A.T.O.*, *I.P.J.*, *B.C.E.*
+- **Din inițiale (sigle):** *CFR*, *ONU*, *NATO*, *IPJ*, *BCE*
 - **Din fragmente de cuvinte (acronime):** *TAROM*, *AGERPRES*, *Romgaz*, *Plafar*, *Aprozar*.
 
 #### 4. Compunerea savantă (cu prefixoide și sufixoide):
@@ -4682,16 +7281,16 @@ Trecerea unui cuvânt de la o parte de vorbire la alta, dobândind proprietăți
 #### I. Substantivizarea (trecerea la clasa substantivului):
 1. **Din adjectiv (prin articulare):** *Frumosul* din artă încântă privirea; *Harnicul* are de toate; *leneșul* mai mult aleargă; *albastrul* cerului.
 2. **Din verb la participiu:** *Rănitul* a fost transportat la spital; *invitatul* a sosit; *înecatul* a fost salvat.
-3. **Din verb la gerunziu (prin desinențe acordate și articulare):** *Suferindul* a adormit; *aburinda* cafea.
+3. **Din verb la gerunziu (prin desinențe acordate și articulare):** *Suferindul* a adormit; un *intrând* în perete.
 4. **Din verb la supin:** *Cititul* cărților îmbogățește mintea; *culesul* viilor; *mersul* pe jos.
 5. **Din adverb (prin articulare):** *Aproapele* tău; *binele* făcut nu se uită; *răul* produs; drumul are un *încolo* și un *încoace*.
 6. **Din pronume:** *Eul* liric își exprimă trăirile; *sinele* profund; s-a supărat pentru un *nimic*.
 7. **Din numeral:** A luat un *zece* la examen; *dublul* sumei; *zecile* de spectatori.
-8. **Din interjecție:** *Un oftat* prelung; *tic-tacul* ceasornicului; *oful* inimii; *vaiul* celor necăjiți.
+8. **Din interjecție:** *Tic-tacul* ceasornicului; *oful* inimii; *vaiul* celor necăjiți.
 
 #### II. Adjectivizarea (trecerea la clasa adjectivului):
 1. **Din verb la participiu:** Fereastră *deschisă*; copil *lăudat*; carte *citită*.
-2. **Din verb la gerunziu (gerunziu acordat):** Mână *tremurândă*; steaguri *fluturânde*; răni *sângerânde*; ochi *scânteietori*.
+2. **Din verb la gerunziu (gerunziu acordat):** Mână *tremurândă*; steaguri *fluturânde*; răni *sângerânde*.
 3. **Din adverb (adjective invariabile):** Haine *gata*; fată *bine*; oameni *astfel*; zi *altfel*.
 4. **Din substantiv (nume de culori invariabile):** Rochie *bej*; ochi *maro*; cămăși *crem*; pantaloni *oranj*.
 5. **Din pronume:** Toate pronumele (posesive, demonstrative, nehotărâte, negative, relative, interogative, de întărire) devin **adjective pronominale** când determină un substantiv și se acordă cu el: *acest* om, cartea *mea*, *fiecare* elev, *niciun* motiv.
@@ -4707,7 +7306,7 @@ Trecerea unui cuvânt de la o parte de vorbire la alta, dobândind proprietăți
 #### IV. Prepoziționalizarea (trecerea la clasa prepoziției):
 1. **Din adverbe prin articulare enclitică (cer cazul Genitiv):** *Înaintea* casei, *înapoia* gardului, *împrejurul* curții, *deasupra* mesei, *dedesubtul* cărții, *înăuntrul* clădirii.
    - Observație de topică: Un enunț se poate termina cu un adverb (*Merg înainte*), dar **nu se poate termina niciodată** cu o prepoziție (*Merg înaintea...* necesită obligatoriu un substantiv/pronume în Genitiv).
-2. **Din substantive la Acuzativ/Dativ:** *Grație* sprijinului, *mulțumită* efortului, *datorită* profesorului (cer cazul Dativ).
+2. **Din substantive sau din adjective participiale:** *Grație* sprijinului, *mulțumită* efortului, *datorită* profesorului (cer cazul Dativ).
 
 #### V. Conjuncționalizarea:
 Adverbele relative (*unde*, *cum*, *când*, *cât*) devin conjuncții subordonatoare când își pierd rolul de circumstanțial:
@@ -4741,13 +7340,13 @@ Exprimă un număr abstract sau un număr determinat de obiecte:
 - **După structură:**
   - **Simple:** *unu*, *doi*, *trei*, *patru*, *cinci*, *șase*, *șapte*, *opt*, *nouă*, *zece*, *sută*, *mie*, *milion*, *miliard*.
   - **Compuse:**
-    - De la 11 la 19 (numeral + *-spre-* + *-zece*): *unsprezece*, *doisprezece/douăsprezece*, *treisprezece*, *patrusprezece*, *cincisprezece*, *șaisprezece*, *șaptesprezece*, *optsprezece*, *nouăsprezece*;
+    - De la 11 la 19 (numeral + *-spre-* + *-zece*): *unsprezece*, *doisprezece/douăsprezece*, *treisprezece*, *paisprezece*, *cincisprezece*, *șaisprezece*, *șaptesprezece*, *optsprezece*, *nouăsprezece*;
     - Zecile (numeral + *-zeci*): *douăzeci*, *treizeci*, *patruzeci*, *cincizeci*, *șaizeci*, *șaptezeci*, *optzeci*, *nouăzeci*;
     - Zecile combinate cu unități (legate prin conjuncția *și*): *douăzeci și unu*, *patruzeci și cinci*;
     - Sutele, miile, milioanele compuse: *o sută*, *două sute*, *o mie*, *trei mii*, *două milioane*.
 - **Prepoziția *de* la numerale:**
   - De la 1 la 19, numeralul se leagă direct de substantiv (*doi elevi*, *paisprezece cărți*).
-  - De la 20 în sus (cu excepția compuselor terminate în 1-19), legătura cu substantivul se realizează obligatoriu prin prepoziția *de*: *douăzeci de elevi*, *o sută de cărți*, dar *o sută paisprezece elevi*.
+  - De la 20 în sus (cu excepția numerelor peste 100 ale căror ultime două cifre sunt 01–19), legătura cu substantivul se realizează obligatoriu prin prepoziția *de*: *douăzeci de elevi*, *o sută de cărți*, dar *o sută paisprezece elevi*.
 - **Flexiunea cazuală la cardinal:**
   - Numeralul *unu/una* și *doi/două* au forme distincte de gen: *un băiat / o fată*, *doi băieți / două fete*, *doisprezece băieți / douăsprezece fete*.
   - La Genitiv-Dativ: *unui băiat / unei fete*, *ambilor / ambelor*, *la doi băieți* sau *a doi băieți* (marcare prepozițională analitică).
@@ -4783,7 +7382,8 @@ Exprimă ideea de însoțire, asociere sau grup:
    - Atribut adjectival (valoare adjectivală): *Ambii elevi au promovat examenul.*
    - Subiect (valoare substantivală): *Amândoi au sosit la timp.*
    - Complement direct: *I-am felicitat pe amândoi.*
-   - Complement indirect: *Mă bazez pe amândoi.* / *Le-am oferit amândurora premii.*
+   - Complement prepozițional: *Mă bazez pe amândoi.*
+   - Complement indirect: *Le-am oferit amândurora premii.*
    - Atribut substantival prepozițional / genitival: *Cărțile a tustrei sunt noi.* / *Succesul amândurora ne bucură.*
 
 ---
@@ -4852,7 +7452,7 @@ Cuvintele *un* și *o* sunt polivalente morfologic. Se disting prin context astf
 
 #### 3. Pronume personal (doar forma *o*)
 - Forma clitică neaccentuată de feminin Acuzativ: *O ajut pe bunica.*
-- Cu valoare neutră (fără funcție sintactică) în expresii și locuțiuni verbale: *a luat-o la sănătoasa*, *a dat-o în bară*, *a feclit-o*.
+- Cu valoare neutră (fără funcție sintactică) în expresii și locuțiuni verbale: *a luat-o la sănătoasa*, *a dat-o în bară*, *a sfeclit-o*.
 
 #### 4. Adjectiv pronominal nehotărât
 - Când apare în corelație binară cu *altul / alta*: *O studentă citea, alta desena.* / *Într-un loc plouă, în altul e soare.*
@@ -4920,7 +7520,7 @@ Formele *dânsul*, *dânsa*, *dânșii*, *dânsele* (G-D: *dânsului*, *dânsei*
   - Atribut pronominal prepozițional (*Cadoul de la tine mi-a plăcut*).
 - **Dativ:**
   - Complement indirect (*Le dau lor cărțile*);
-  - Dativ posesiv (echivalent cu un posesiv): *Își spală mâinile*; *Rochia-ți e splendidă*;
+  - Dativ posesiv (echivalent cu un posesiv): *I-am cunoscut fratele*; *Rochia-ți e splendidă*;
   - Dativ etic (fără funcție sintactică, nuanță afectivă): *Mi ți-l prinde și mi ți-l ceartă*;
   - Circumstanțial de mod (*S-a comportat asemenea lui*);
   - Circumstanțial de cauză (*Datorită ție am reușit*).
@@ -4937,8 +7537,9 @@ Exprimă respectul vorbitorului față de interlocutor sau față de o terță p
 - **Forme proprii:**
   - Persoana a II-a singular: *dumneata* (G-D: *dumitale*);
   - Persoana a II-a plural / adresare de politețe: *dumneavoastră* (invariabil cazual);
-  - Persoana a III-a: *dumnealui*, *dumneaei*, *dumnealor* (invariabile cazual); *dumneasa* (G-D: *dumisale*).
-- **Locuțiuni pronominale de politețe:** *Domnia Sa*, *Domnia Ta*, *Domnia Voastră*, *Luminăția Sa*, *Măria Sa*, *Excelența Sa*, *Sfinția Sa*.
+  - Persoana a III-a: *dumnealui*, *dumneaei*, *dumnealor* (invariabile cazual); *dumneasa* (G-D: *dumisale*) este învechit;
+  - Scrise cu literă mică și cu cratimă: *domnia-ta*, *domnia-sa*, *domnia-voastră* (G-D: *domniei-tale*, *domniei-sale*, *domniei-voastre*).
+- **Locuțiuni pronominale de politețe:** *Luminăția Sa*, *Măria Sa*, *Majestatea Sa*, *Excelența Sa*, *Sfinția Sa*. Scris *Domnia Sa*, titlul se referă la un domnitor sau la un boier.
 
 ---
 
@@ -5043,7 +7644,7 @@ Arată că acțiunea verbului se răsfrânge asupra subiectului care o săvârș
 - **Definiție:** Articolul este partea de vorbire flexibilă auxiliară (cuvânt-unealtă) lipsită de autonomie semantică și sintactică, care însoțește un substantiv sau o altă parte de vorbire substantivizată, arătând gradul de individualizare a obiectului denumit.
 - **Trăsături distinctive:**
   - Nu îndeplinește singur nicio funcție sintactică; se analizează întotdeauna împreună cu partea de vorbire pe care o însoțește;
-  - Este singura parte de vorbire care nu poate forma locuțiuni;
+  - Nu formează locuțiuni;
   - Este principalul instrument morfologic de realizare a **substantivizării** prin conversiune în limba română.
 
 ---
@@ -5061,10 +7662,10 @@ Arată că obiectul denumit este bine cunoscut vorbitorilor, fiind individualiza
   - **Genitiv-Dativ singular:** *-lui* (masculin/neutru: *omului*, *scaunului*), *-i* (feminin: *casei*, *mamei*);
   - **Genitiv-Dativ plural:** *-lor* (toate genurile: *oamenilor*, *caselor*, *scaunelor*).
 - **Articolul hotărât proclitic (*lui*):**
-  - Stă înaintea substantivelor proprii masculine de persoană terminate în consoană la Genitiv-Dativ: *cartea lui Mihai*, *i-am spus lui Andrei*.
+  - Stă înaintea numelor proprii masculine de persoană la Genitiv-Dativ: *cartea lui Mihai*, *i-am spus lui Andrei*.
   - Înaintea substantivelor feminine nume de persoană neadaptate sau terminate în consoană: *fusta lui Carmen*, *i-am dat lui Lili*.
   - Înaintea numelor lunilor anului: *zilele lui ianuarie*.
-  - Înaintea unor substantive de rudenie/apelative cu structură specială: *părerea lui nenea*, *lui tanti*, *lui Vodă*.
+  - Înaintea unor substantive de rudenie/apelative cu structură specială: *părerea lui nenea*, *lui tanti*, *lui vodă*.
 
 ---
 
@@ -5085,7 +7686,7 @@ Arată că obiectul denumit este prezentat în mod general, fără a fi individu
 
 Leagă un substantiv în cazul Genitiv sau un adjectiv posesiv de substantivul regent (obiectul posedat):
 - **Forme:**
-  - Masculin singular: *al* (*un caiet al elevului*);
+  - Masculin și neutru singular: *al* (*un coleg al elevului*, *un caiet al elevului*);
   - Feminin singular: *a* (*o carte a elevului*);
   - Masculin plural: *ai* (*niște colegi ai elevului*);
   - Feminin și Neutru plural: *ale* (*niște cărți ale elevului*, *stilouri ale băiatului*);
@@ -5105,7 +7706,7 @@ Leagă un substantiv în cazul Genitiv sau un adjectiv posesiv de substantivul r
 
 Face legătura dintre un substantiv regent și un adjectiv determinant sau ajută la substantivizarea acestuia:
 - **Forme:**
-  - Masculin singular: *cel* (N-Ac), *celui* (G-D) (*băiatul cel cuminte*, *băiatului celui cuminte*);
+  - Masculin și neutru singular: *cel* (N-Ac), *celui* (G-D) (*băiatul cel cuminte*, *băiatului celui cuminte*);
   - Feminin singular: *cea* (N-Ac), *celei* (G-D) (*fata cea silitoare*, *fetei celei silitoare*);
   - Masculin plural: *cei* (N-Ac), *celor* (G-D) (*băieții cei harnici*, *băieților celor harnici*);
   - Feminin și Neutru plural: *cele* (N-Ac), *celor* (G-D) (*fetele cele frumoase*, *locurile cele bune*).
@@ -5115,7 +7716,7 @@ Face legătura dintre un substantiv regent și un adjectiv determinant sau ajut�
   3. Intră în componența unor nume proprii istorice: *Ștefan cel Mare*, *Mircea cel Bătrân*.
   4. Ajută la substantivizarea adjectivelor sau numeralelor: *Cei buni vor învinge.*; *Cea de-a doua a renunțat.*
 - **Diferențierea față de pronumele demonstrativ:**
-  Când *cel*, *cea*, *cei*, *cele* sunt urmate direct de o prepoziție sau de pronumele relativ *care*, ele sunt **pronume demonstrative** (formă scurtă):
+  În *omul cel cu dare de mână*, *cel* leagă substantivul de o locuțiune adjectivală, deci este articol. Când *cel*, *cea*, *cei*, *cele* țin locul unui substantiv (= *acela*, *aceea*, *aceia*, *acelea*) și sunt urmate de o prepoziție sau de pronumele relativ *care*, ele sunt **pronume demonstrative** (formă scurtă):
   - *Cea / care vine / este colega mea./* (*cea* = pronume demonstrativ, subiect);
   - *Cel de acolo este fratele meu.* (*cel* = pronume demonstrativ).
 
@@ -5138,10 +7739,10 @@ Face legătura dintre un substantiv regent și un adjectiv determinant sau ajut�
 
 1. **Atribut adjectival:** *Carte frumoasă, cinste cui te-a scris.* (în acord în gen, număr și caz cu substantivul regent).
 2. **Nume predicativ:** *Cartea este frumoasă.* (cazul Nominativ, formează predicatul nominal împreună cu verbul copulativ).
-3. **Circumstanțial de timp:** *O cunosc de mică.* / *Iepurii au mâncat varza de verde.*
+3. **Circumstanțial de timp:** *O cunosc de mică.* (= de când era mică)
 4. **Circumstanțial de cauză:** *De bună ce era, toți o iubeau.*
 5. **Circumstanțial de mod:** *El era mai mult mort decât viu.*
-6. **Complement indirect:** *Din bun s-a făcut rău.* (Acuzativ cu prepoziție).
+6. **Complement prepozițional:** *Din bun s-a făcut rău.* (Acuzativ cu prepoziție).
 
 ---
 
@@ -5184,15 +7785,15 @@ Observație: Metodă practică de determinare a formelor și terminațiilor:
 - **Cu 2 terminații la singular:**
   - **Cu 4 forme flexionare:** *frumos, frumoasă, frumoși, frumoase*; *bun, bună, buni, bune*; *curat, curată, curați, curate*.
   - **Cu 3 forme flexionare:** *mic, mică, mici* (masc./fem. pl. identice); *adânc, adâncă, adânci*; *lung, lungă, lungi*; *larg, largă, largi*; *drag, dragă, dragi*; *auriu, aurie, aurii*; *românesc, românească, românești*.
-- **Cu 1 terminație la singular (adjective terminate la sg. în consoană sau în *-e*):**
-  - **Cu 2 forme flexionare (sg. vs. pl.):** *mare / mari*, *moale / moi*, *fierbinte / fierbinți*, *subțire / subțiri*, *limpede / limpezi*, *tulbure / tulburi*, *tare / tari*, *iute / iuți*, *dulce / dulci*, *dibaci / dibaci*.
-  - **Cu 3 forme flexionare:** *vechi, veche, vechi*.
+  - **Cu 2 forme flexionare:** *vechi, veche*; *dibaci, dibace*.
+- **Cu 1 terminație la singular (adjective terminate la sg. în *-e*):**
+  - **Cu 2 forme flexionare (sg. vs. pl.):** *mare / mari*, *moale / moi*, *fierbinte / fierbinți*, *subțire / subțiri*, *limpede / limpezi*, *tulbure / tulburi*, *tare / tari*, *iute / iuți*, *dulce / dulci*.
 
 ##### 2. Adjective invariabile:
 Adjective care au o singură formă pentru toate genurile, numerele și cazurile:
-- **Neologisme pentru denumirea culorilor:** *bej*, *mov*, *crem*, *havan*, *bleu*, *corai*, *gri*, *acaju* (= mahon), *lila*, *maro*, *kaki*, *roz*, *oliv*, *ecru*, *orange*, *indigo*, *bleumarin*.
-- **Neologisme terminate în *-ce*:** *atroce*, *feroce*, *locvace*, *perspicace*, *eficace*, *sagace*, *vivace*, *motrice*, *propice*, *ferice*.
-- **Cuvinte vechi, populare sau împrumuturi:** *coșcogea*, *dihai*, *ditamai*, *sadea*, *leoarcă*, *doldora*, *chic*, *gata*.
+- **Neologisme pentru denumirea culorilor:** *bej*, *mov*, *crem*, *havan*, *bleu*, *corai*, *gri*, *acaju* (= mahon), *lila*, *maro*, *kaki*, *roz*, *oliv*, *ecru*, *oranj*, *indigo*, *bleumarin*.
+- **Neologisme terminate în *-ce*:** *atroce*, *feroce*, *locvace*, *perspicace*, *eficace*, *sagace*, *vivace*, *motrice*, *propice*.
+- **Cuvinte vechi, populare sau împrumuturi:** *ferice*, *coșcogea*, *dihai*, *ditamai*, *sadea*, *leoarcă*, *doldora*, *chic*, *gata*.
 
 ---
 
@@ -5203,8 +7804,8 @@ Adjective care au o singură formă pentru toate genurile, numerele și cazurile
    - **Adjective participiale:** provenite din verbe la participiu acordate (*pomi înfloriți*, *cămăși spălate*);
    - **Adjective gerunziale (gerunzii acordate):** *cafea aburindă*, *mâini tremurânde*, *răni sângerânde*;
    - **Adjective provenite din adverbe (invariabile):** *așa*, *bine*, *aievea*, *gata*, *asemenea*, *anume*, *altfel* (ex: *om bine*, *haine gata*, *asemenea oameni*);
-   - **Adjective provenite din interjecții:** *halal fete*, *om așa și așa*;
-   - **Adjective provenite din numerale:** cardinale (1–19), ordinale, multiplicative, distributive când se acordă cu substantivul.
+   - **Adjective provenite din interjecții:** *halal fete*;
+   - **Numerale cu valoare adjectivală** (numite și adjective provenite din numerale): cardinale (1–19), ordinale, multiplicative, distributive când însoțesc un substantiv.
 
 ---
 
@@ -5251,7 +7852,7 @@ Nu pot avea grade de comparație următoarele categorii de adjective:
    - *Un înțelept tace.*
    - *Frumosul din artă ne impresionează.*
 2. **Adjectiv → Adverb:** când determină un verb și devine invariabil:
-   - *Scrie frumos.* (cum scrie? *frumos* = adverb de mod, complement de mod).
+   - *Scrie frumos.* (cum scrie? *frumos* = adverb de mod, circumstanțial de mod).
    - *Cântă clar.*
 ---
 
@@ -5274,14 +7875,14 @@ Nu pot avea grade de comparație următoarele categorii de adjective:
 - **Simple:** formate dintr-un singur cuvânt de bază (*copil*, *sat*, *floare*).
 - **Compuse:**
   - Sudate într-un singur cuvânt: *untdelemn*, *bunăvoință*, *botgros*, *scurtcircuit*.
-  - Cu cratimă: *câine-lup*, *floarea-soarelui*, *locțiitor-comandant*, *roșu-închis*.
+  - Cu cratimă: *câine-lup*, *floarea-soarelui*, *locotenent-colonel*, *roșu-închis*.
   - Prin alăturare fără cratimă: *Marea Neagră*, *Turnu Măgurele*, *Baia Mare*.
   - Abrevieri: *CFR*, *ONU*, *TAROM*.
 
 #### 2. După conținut și referință:
 - **Comune:** denumesc obiecte de același fel dintr-o clasă (*oraș*, *râu*, *elev*).
 - **Proprii:** individualizează un obiect, o persoană sau o localitate (*București*, *Dunărea*, *Mihai*).
-  - Unele substantive comune provin din substantive proprii: *volt*, *watt*, *zeplin*, *joben*, *recamier*, *amandină*, *newton*; ex: *Am cumpărat un Eminescu.* / *Am admirat un Grigorescu.*
+  - Unele substantive comune provin din substantive proprii: *volt*, *watt*, *zeplin*, *joben*, *recamier*, *newton*; ex: *Am cumpărat un Eminescu.* / *Am admirat un Grigorescu.*
 - **Concrete:** denumesc obiecte perceptibile prin simțuri (*copac*, *apă*, *voce*).
 - **Abstracte:** denumesc noțiuni, sentimente, idei (*iubire*, *gând*, *dreptate*).
 - **Colective:** au formă de singular și înțeles de plural (*echipă*, *turmă*, *stol*, *roi*, *popor*, *tineret*, *frunziș*, *armată*).
@@ -5297,21 +7898,20 @@ Nu pot avea grade de comparație următoarele categorii de adjective:
    - Notele muzicale: *do*, *re*, *mi*, *fa*, *sol*, *la*, *si*;
    - Literele alfabetului: *a*, *be*, *ce*, etc.;
    - Numele munților: *Carpați*, *Alpi*, *Ceahlău*, *Bucegi*;
-   - Numele punctelor cardinale: *nord*, *sud*, *est*, *vest*;
    - Monedele: *leu*, *dolar*, *euro*, *franc*, *ban*.
 
 2. **Sunt de genul FEMININ:**
    - Zilele săptămânii (*lunea*, *o miercuri*, *duminica*);
    - Anotimpurile (*o primăvară*, *vara*, *toamna*, *iarna*);
    - Părțile zilei (*dimineața*, *ziua*, *seara*, *noaptea*, *după-amiaza*);
-   - Numele de orașe, țări, insule terminate în *-a* (*Roma*, *Franța*, *Creta*; excepție: *Târgoviște* este tot feminin);
+   - Numele de orașe, țări, insule terminate în *-a* (*Roma*, *Viena*, *Londra*, *Franța*, *Creta*; excepție: *Târgoviște* este tot feminin);
    - Senzații și stări sufletești (*teamă*, *frică*, *sete*, *bucurie*, *tristețe*);
    - Nume de funcții / grade militare terminate în *-ă*: *santinelă*, *ordonanță*, *călăuză*.
 
 3. **Sunt de genul NEUTRU:**
-   - Nume de orașe, țări, continente care nu se termină în *-a* (*București*, *Paris*, *Viena*);
-   - Observație: *Londra* este un caz special — deși se termină în *-a*, este considerat feminin în română (*Londra frumoasă*);
+   - Nume de orașe, țări, continente care nu se termină în *-a* (*București*, *Paris*, *Berlin*);
    - Numele sporturilor: *fotbal*, *tenis*, *baschet*, *rugby* (excepție: *oina* — feminin);
+   - Numele punctelor cardinale: *nord*, *sud*, *est*, *vest*;
    - Orânduiri sociale: *sclavagism*, *feudalism*, *capitalism*;
    - Curente literare și culturale: *romantism*, *clasicism*, *realism*;
    - Simțurile omului: *văzul*, *auzul*, *mirosul*, *gustul*, *pipăitul*;
@@ -5345,7 +7945,7 @@ Formează genul opus prin derivare cu sufixe moționale:
 #### 2. Substantive epicene:
 Au o singură formă lexicală și un gen gramatical unic pentru a desemna ambele sexe (diferențierea se face prin determinanții *mascul / femelă*, *bărbat / femeie* sau din context):
 - **Animale:** *crocodil*, *elefant*, *rinocer*, *struț*, *viezure*, *păianjen* (masculine); *ciocârlie*, *libelulă*, *știucă*, *furnică*, *albină*, *nevăstuică*, *gazelă*, *panteră* (feminine).
-- **Persoane:** *sugar*, *făt*, *părinte*, *rector*, *soldat* (masculine); *victimă*, *călăuză*, *somitate*, *odalisca*, *rudă*, *star*, *persoană* (feminine).
+- **Persoane:** *sugar*, *făt*, *părinte*, *rector*, *soldat* (masculine); *victimă*, *călăuză*, *somitate*, *odaliscă*, *rudă*, *persoană* (feminine).
 
 ---
 
@@ -5354,21 +7954,21 @@ Au o singură formă lexicală și un gen gramatical unic pentru a desemna ambel
 #### 1. Substantive cu aceeași formă la singular și plural:
 - **Masculine terminate în *-i*:** *un pui / doi pui*, *un unchi / doi unchi*, *un tei / doi tei*, *un arici / doi arici*, *un ardei / doi ardei*, *un baci / doi baci*, *un broscoi / doi broscoi*;
 - **Feminine terminate în *-toare*:** *o muncitoare / două muncitoare*, *o lucrătoare / două lucrătoare*, *o învățătoare / două învățătoare*;
-- **Neutre terminate în *-e*:** *un nume / două nume*, *un prenume / două prenume*, *un codice / două codice*, *un pântece / două pântece*.
+- **Neutre terminate în *-e*:** *un nume / două nume*, *un prenume / două prenume*, *un codice / două codice*.
 
 #### 2. Substantive defective de singular (*Pluralia tantum*):
 Au formă numai de plural:
-- *blugi*, *câlți*, *lapți*, *icre*, *moaște*, *tăiței / tăieței*, *spaghete*, *ravioli*, *paste*, *crudități*, *citrice*, *cosmetice*, *rechizite*, *tipizate*, *confetti*, *graffiti*, *funeralii*, *condoleanțe*, *represalii*, *contrainformații*, *speze*, *tratative*, *devize* (calcul de cheltuieli), *urale*, *grâne / grâie*, *cârcei*, *oreion*, *rujeolă*.
+- *blugi*, *câlți*, *lapți*, *moaște*, *tăieței*, *spaghete*, *ravioli*, *paste*, *crudități*, *citrice*, *cosmetice*, *rechizite*, *confetti*, *funeralii*, *condoleanțe*, *represalii*, *contrainformații*, *speze*, *tratative*, *devize* (mijloace de plată în valută), *urale*, *grâne*.
 
 #### 3. Substantive defective de plural (*Singularia tantum*):
 Au formă numai de singular:
-- Noțiuni abstracte și calități: *curaj*, *astm*, *confort*, *haos*, *plictis*, *accept*, *cinste*, *răbdare*;
-- Materii și alimente: *miere*, *griș*, *fasole*, *mazăre*, *frică*, *foame*, *sete*, *aur*, *argint*, *cupru*, *oxigen*;
+- Noțiuni abstracte și calități: *curaj*, *astm*, *confort*, *haos*, *plictis*, *accept*, *cinste*, *răbdare*, *foame*, *sete*;
+- Materii și alimente: *miere*, *griș*, *fasole*, *mazăre*, *aur*, *argint*, *cupru*, *oxigen*;
 - Nume proprii de localități și ape: *Buzău*, *Brașov*, *Dunăre*, *Olt*.
 
 #### 4. Substantive feminine neologice terminate în *-ee*:
 - **Cu aceeași formă la singular și plural:**
-  - *o azalee / două azalee*, *o camee / două camee*, *o cornee / două cornee*, *o orhidee / două orhidee*, *o pigmee / două pigmee*, *o seboree / două seboree*, *o logoree / două logoree*, *o dispnee / două dispnee*, *o maree / două maree*, *o tranșee / două tranșee*, *o odisee / două odisee*, *o onomatopee / două onomatopee*, *o galinacee / două galinacee*, *o liliacee / două liliacee*, *o graminee / două graminee*.
+  - *o azalee / două azalee*, *o camee / două camee*, *o cornee / două cornee*, *o orhidee / două orhidee*, *o pigmee / două pigmee*, *o seboree / două seboree*, *o maree / două maree*, *o tranșee / două tranșee*, *o onomatopee / două onomatopee*, *o galinacee / două galinacee*, *o liliacee / două liliacee*, *o graminee / două graminee*.
 - **Cu pluralul în *-ei*:**
   - *o alee / două alei*
   - *o idee / două idei*
@@ -5380,19 +7980,18 @@ Au formă numai de singular:
 
 #### 5. Substantive cu forme duble:
 - **Duble de singular (variante libere):**
-  - *ax / axă*, *corigent / corijent*, *cearceaf / cearșaf*, *vodcă / votcă*, *zi / ziuă*, *urcior / ulcior*, *tumoră / tumoare*, *piuneză / pioneză*, *Isus / Iisus*.
+  - *corigent / corijent*, *cearceaf / cearșaf*, *vodcă / votcă*, *zi / ziuă*, *urcior / ulcior*, *tumoră / tumoare*, *piuneză / pioneză*, *Isus / Iisus*.
 - **Duble de plural cu sensuri diferite:**
   - *corn:* *corni* (arbori) / *coarne* (la animale) / *cornuri* (panificație);
-  - *coardă:* *corzi* (anatomie, instrumente muzicale) / *coarde* (geometrie, gimnastică);
-  - *nivel:* *niveluri* (stadiu, înălțime, treaptă) / *nivele* (unelte de măsură cu bulă);
-  - *arc:* *arcuri* (resorturi elastice) / *arce* (geometrie, tir cu arcul);
+  - *coardă:* *coarde* (*coardele vocale*, *cvartet de coarde*) / *corzi* (*corzi de vioară*, *a băga în corzi*);
+  - *arc:* *arcuri* (resorturi; arme de tras cu săgeți) / *arce* (porțiuni de curbă, în geometrie);
   - *ochi:* *ochi* (organul vederii) / *ochiuri* (la plasă, pe lac, ouă prăjite);
   - *element:* *elemente* (componente, chimice) / *elemenți* (la calorifer);
   - *bandă:* *benzi* (fâșii de drum, magnetice) / *bande* (grupuri de răufăcători).
 - **Duble de plural ca variante libere (ambele admise):**
   - *copertă:* *coperți / coperte*
-  - *cicatrice:* *cicatrici / cicatrice*
   - *râpă:* *râpi / râpe*
+  - *nivel* (înălțime, stadiu, treaptă): *niveluri / nivele* (instrumentul se numește *nivelă*, pl. *nivele*)
 
 ---
 
@@ -5405,7 +8004,7 @@ Au formă numai de singular:
 
 #### 2. Cazul ACUZATIV:
 - **Complement direct:** *O ajut pe mama.*
-- **Complement indirect prepozițional:** *Mă gândesc la examen.*
+- **Complement prepozițional:** *Mă gândesc la examen.*
 - **Complement de agent:** *Mașina este reparată de către mecanic.*
 - **Circumstanțial de loc:** *Merg la școală.*
 - **Circumstanțial de timp:** *Merg la școală odată cu Maria.*
@@ -5424,11 +8023,11 @@ Au formă numai de singular:
 - **Circumstanțial de cauză:** *Din cauza poleiului am alunecat.*
 - **Circumstanțial de scop:** *Muncește în scopul promovării.*
 - **Circumstanțial condițional:** *În locul tatălui, eu nu dădeam voie.*
-- **Complement indirect prepozițional:** *Câinele s-a năpustit asupra hoțului.*
+- **Complement prepozițional:** *Câinele s-a năpustit asupra hoțului.*
 
 #### 4. Cazul DATIV:
 - **Complement indirect:** *Îi ofer flori mamei.*
-- **Circumstanțial de loc (dativul locativ arhaic/popular):** *Stai locului!* / *Așterne-te drumului!* / *Du-te naibii!*
+- **Circumstanțial de loc (dativul locativ arhaic/popular):** *Stai locului!* / *Așterne-te drumului!*
 - **Circumstanțial de mod / concesiv:** *Contrar obiceiului, s-a culcat la amiază.*
 - **Atribut substantival prepozițional:** *Reușita grație mamei mă bucură.*
 - **Atribut în dativ (dativ adnominal / arhaic, fără prep.):** *Maria este nepoată mătușii mele.* / *Acordarea de premii elevilor.*
@@ -5482,6 +8081,7 @@ Grupuri unitare de cuvinte care se comportă ca un singur substantiv:
    - *e voie*, *e nevoie*, *e cazul*, *e vorba*, *e timpul*:
      - verbul *a fi* (*e*) = predicat verbal (verb impersonal);
      - substantivul (*voie*, *nevoie*, *cazul*, *vorba*, *timpul*) = subiect.
+   - Când urmează o propoziție (*E timpul / să plecăm./*), analiza școlară obișnuită ia expresia întreagă ca regent impersonal al subiectivei.
 
 4. **Distincția Acuzativ de scop vs. loc în structurile cu verb de mișcare:**
    - Circumstanțiale de scop: *Ei au plecat la scăldat / la arat / la vânat / la banchet.* (cu ce scop au plecat?)
@@ -5532,8 +8132,7 @@ Subiectul gramatical suportă acțiunea realizată de o altă persoană/entitate
 - *Mașina este reparată de către mecanic.* (*mașina* = subiect gramatical; *de către mecanic* = complement de agent).
 - Se formează din verbul auxiliar *a fi* (la modul și timpul cerut) + participiul acordat al verbului de conjugat (*reparată*, *reparați*).
 
-Observație:
-- Verbul *a fi* din componența pasivului este verb auxiliar, nu copulativ.
+Observație: Verbul *a fi* din componența pasivului este verb auxiliar, nu copulativ.
 - Doar verbele tranzitive pot forma diateza pasivă. Odată trecute la pasiv, devin intranzitive.
 
 #### 3. Diateza reflexivă:
@@ -5542,12 +8141,14 @@ Subiectul gramatical realizează acțiunea și tot el o suportă (sau participă
 - *Tu te gândești.*
 - *El își imaginează o lume mai bună.*
 
+Observație: Când se poate adăuga *pe sine* sau *sieși* ori când pronumele arată posesorul, pronumele reflexiv are funcție sintactică proprie, iar construcția nu mai ține de diateza reflexivă: *Copilul se spală.* (CD), *Își acordă o șansă.* (CI), *Își spală mâinile.* (atribut pronominal).
+
 ##### Tipuri de verbe reflexive:
 a) **Verbe reflexive impersonale:** urmate în mod regulat de o propoziție subiectivă (SB):
 - *se zice că...*, *se aude că...*, *se observă că...*, *se spune că...*, *se cunoaște că...*, *se înțelege că...*, *se știe că...*, *se presupune că...*
 
 b) **Verbe reflexive propriu-zise (inerente):** nu pot exista în limbă fără pronumele reflexiv:
-- *a se întâmpla*, *a se baza*, *a se cădea*, *a se ofili*, *a se bucura*, *a se cuveni*, *a se odihni*, *a se zvoni*.
+- *a se căi*, *a se sfii*, *a se întâmpla*, *a se cădea*, *a se cuveni*, *a se zvoni*.
 
 c) **Verbe a căror semnificație se schimbă complet prin adăugarea reflexivului:**
 - *a se uita* (= a privi) vs. *a uita* (= a nu-și mai aminti);
@@ -5679,10 +8280,10 @@ Numește acțiunea orientată spre un scop sau o destinație. Se formează din p
 2. **Nume predicativ:** *Dorința lui este de a reuși.*
 3. **Atribut verbal:** *Dorința de a reuși e mare.*
 4. **Complement direct:** *Știe a desena frumos.*
-5. **Complement indirect:** *M-am săturat a tot repeta.*
+5. **Complement prepozițional:** *M-am săturat de a tot repeta.*
 6. **Circumstanțial de timp:** *S-a trezit înainte de a răsări soarele.*
 7. **Circumstanțial de mod:** *A plecat fără a saluta.*
-8. **Circumstanțial de cauză:** *A fost certat pentru a nu fi ascultat.*
+8. **Circumstanțial de cauză:** *A fost mustrat pentru a fi plecat fără voie.*
 9. **Circumstanțial concesiv:** *Chiar fără a repeta, a luat notă mare.*
 10. **Circumstanțial consecutiv:** *E prea bătrân pentru a mai călători.*
 11. **Circumstanțial de scop:** *Mergem la bibliotecă pentru a studia.*
@@ -5690,24 +8291,23 @@ Numește acțiunea orientată spre un scop sau o destinație. Se formează din p
 #### Funcțiile Gerunziului:
 1. **Subiect:** *Se aude tunând.*
 2. **Complement direct:** *Aud tunând în depărtare.*
-3. **Complement indirect:** *M-am plictisit așteptând.*
-4. **Circumstanțial de mod:** *Vine șchiopătând.*
-5. **Circumstanțial de cauză:** *Nerepetând zilnic, ia note mici.*
-6. **Circumstanțial de timp:** *Ajungând acasă, am sunat-o pe mama.*
-7. **Circumstanțial condițional:** *Muncind cinstit, vei reuși în viață.*
-8. **Circumstanțial concesiv:** *Chiar învățând noaptea, tot n-a terminat.*
-9. **Atribut verbal:** *Se văd steaguri fluturând.* (sau atribut adjectival dacă e acordat: *mâini tremurânde*).
+3. **Circumstanțial de mod:** *Vine șchiopătând.*
+4. **Circumstanțial de cauză:** *Nerepetând zilnic, ia note mici.*
+5. **Circumstanțial de timp:** *Ajungând acasă, am sunat-o pe mama.*
+6. **Circumstanțial condițional:** *Muncind cinstit, vei reuși în viață.*
+7. **Circumstanțial concesiv:** *Chiar învățând noaptea, tot n-a terminat.*
+8. **Atribut verbal:** *O cutie conținând scrisori s-a pierdut.* (sau atribut adjectival dacă e acordat: *mâini tremurânde*).
 
 #### Funcțiile Supinului:
 1. **Subiect:** *De învățat e ușor, de aplicat e greu.*
 2. **Nume predicativ:** *Cartea este de citit.*
 3. **Atribut verbal:** *Uneltele de pescuit sunt pregătite.*
 4. **Complement direct:** *Am de rezolvat o problemă.*
-5. **Complement indirect:** *M-am săturat de așteptat.*
+5. **Complement prepozițional:** *M-am săturat de așteptat.*
 6. **Circumstanțial de scop:** *Bunicii s-au dus la prășit.*
 7. **Circumstanțial de loc:** *Andrei se întoarce de la pescuit.*
 8. **Circumstanțial consecutiv:** *Ea a slăbit de speriat.*
-9. **Circumstanțial de mod:** *E mai ușor de spus decât de făcut.*
+9. **Circumstanțial de mod:** *E mai ușor de spus decât de făcut.* (numai *decât de făcut*; *de spus* este subiect)
 
 ---
 
@@ -5739,11 +8339,11 @@ Fac legătura între subiect și numele predicativ în alcătuirea predicatului 
 Își modifică radicalul în cursul flexiunii: *a fi*, *a avea*, *a vrea*, *a da*, *a lua*, *a mânca*, *a bea*, *a sta*, *a usca*.
 
 #### 4. Verbe defective:
-Nu au toate timpurile sau formele flexionare (ex: lipsite de participiu): *a divide*, *a accede*, *a concede*, *a transcede*.
+Nu au toate timpurile sau formele flexionare (ex: lipsite de participiu): *a divide*, *a concede*, *a transcende*.
 
 #### 5. Verbe tranzitive vs. intranzitive:
 - **Tranzitive:** pot primi un complement direct (răspund la întrebarea *ce?* sau *pe cine?*): *a citi*, *a scrie*, *a învăța*, *a iubi*.
-- **Intranzitive:** nu pot primi un complement direct (verbele copulative, verbele de mișcare, verbele reflexive): *a merge*, *a veni*, *a sta*, *a deveni*, *a se gândi*.
+- **Intranzitive:** nu pot primi un complement direct (verbele copulative, cele mai multe verbe de mișcare, verbele reflexive cu pronume în acuzativ): *a merge*, *a veni*, *a sta*, *a deveni*, *a se gândi*.
 
 ---
 
@@ -5784,7 +8384,7 @@ Nu au toate timpurile sau formele flexionare (ex: lipsite de participiu): *a div
 
 ### Conținut extras și normalizat
 
-- **Definiție:** Adverbul este partea de vorbire neflexibilă care determină un verb (*merge încet*), o locuțiune verbală (*a luat-o la fugă speriat*), un adjectiv (*perete perfect drept*), un alt adverb (*merge destul de repede*) sau o interjecție (*hai mai repede*).
+- **Definiție:** Adverbul este partea de vorbire neflexibilă care determină un verb (*merge încet*), o locuțiune verbală (*a luat-o la fugă repede*), un adjectiv (*perete perfect drept*), un alt adverb (*merge destul de repede*) sau o interjecție (*hai mai repede*).
 
 ---
 
@@ -5794,7 +8394,7 @@ Nu au toate timpurile sau formele flexionare (ex: lipsite de participiu): *a div
 1. **Simple:** *așa*, *bine*, *cam*, *ieri*, *mâine*, *azi*, *ba*, *da*, *nu*, *târziu*, *repede*, *sus*, *jos*, *aici*, *acolo*.
 2. **Compuse:** *alaltăieri*, *oriunde*, *azi-noapte*, *totuși*, *oricând*, *după-amiază*, *dinadins*, *cândva*, *dinafară*, *astă-noapte*, *nicicând*, *nicăieri*.
 3. **Locuțiuni adverbiale:** grupuri unitare de cuvinte cu rol de adverb:
-   - *cu toate acestea*, *la pas*, *pe de rost*, *de aceea*, *în veci*, *cu toptanul*, *din când în când*, *în spate*, *în fată*, *în jos*, *de jur împrejur*, *fără doar și poate*, *cu grămada*, *la o adică*.
+   - *cu toate acestea*, *la pas*, *pe de rost*, *de aceea*, *în veci*, *cu toptanul*, *din când în când*, *în spate*, *în față*, *în jos*, *de jur împrejur*, *fără doar și poate*, *cu grămada*, *la o adică*.
 
 ---
 
@@ -5802,26 +8402,26 @@ Nu au toate timpurile sau formele flexionare (ex: lipsite de participiu): *a div
 
 ##### 1. Adverbe de loc:
 - **Simple:** *sus*, *jos*, *aici*, *acolo*, *aproape*, *departe*.
-- **Compuse:** *undeva*, *oriunde*, *orișiunde*, *fieunde*, *nicăieri*, *dinafară*, *înlăuntru*.
-- **Locuțiuni:** *din loc în loc*, *la stânga*, *în stânga*, *peste tot*, *în urmă*, *de jur împrejur*, *înainte*, *înapoi*.
+- **Compuse:** *undeva*, *oriunde*, *orișiunde*, *fieunde*, *nicăieri*, *dinafară*, *înlăuntru*, *înainte*, *înapoi*.
+- **Locuțiuni:** *din loc în loc*, *la stânga*, *în stânga*, *peste tot*, *în urmă*, *de jur împrejur*.
 - Observație: Structurile *nu știu unde*, *te miri unde*, *cine știe unde* au valoare de locuțiuni adverbiale de loc nehotărâte (= *undeva*).
 
 ##### 2. Adverbe de timp:
-- **Simple:** *acum*, *azi*, *ieri*, *mâine*, *târziu*, *devreme*, *odinioară*.
-- **Compuse:** *totdeauna*, *odată*, *cândva*, *niciodată*, *câteodată*, *oricând*, *alaltăieri*.
+- **Simple:** *acum*, *azi*, *ieri*, *mâine*, *târziu*, *odinioară*.
+- **Compuse:** *totdeauna*, *devreme*, *odată*, *cândva*, *niciodată*, *câteodată*, *oricând*, *alaltăieri*.
 - **Locuțiuni:** *din când în când*, *la început*, *din vreme în vreme*, *pe urmă*, *de cu seară*, *în veci*, *zi de zi*, *an de an*.
 - Observație: Structurile *nu știu când*, *te miri când*, *cine știe când* au valoare de locuțiuni adverbiale de timp nehotărâte (= *cândva*).
 
 ##### 3. Adverbe de mod:
-- **Simple:** *bine*, *așa*, *repede*, *agale*, *târâș*, *grăpiș*, *chiorâș*, *abia*, *totuși*, *deloc*.
-- **Compuse:** *defel*, *cumva*, *oricum*, *fiecum*, *deopotrivă*, *într-una*.
+- **Simple:** *bine*, *așa*, *repede*, *agale*, *târâș*, *grăpiș*, *chiorâș*, *abia*.
+- **Compuse:** *defel*, *deloc*, *totuși*, *cumva*, *oricum*, *fiecum*, *deopotrivă*, *întruna*.
 - **Locuțiuni:** *pe furiș*, *de-a valma*, *de prisos*, *pe alese*, *pe de rost*, *cu neputință*, *cu de-a sila*, *de voie, de nevoie*.
 - Observație: Structurile *nu știu cum*, *te miri cum*, *cine știe cum* au valoare de locuțiuni adverbiale de mod nehotărâte (= *cumva*).
 
 ##### 4. Adverbe și locuțiuni de cauză și scop:
 - Nu există adverbe simple propriu-zise de cauză în limba română, ci doar locuțiuni: *de aceea*, *de asta*, *pentru aceea*, *din această cauză*.
 - Adverbe de scop: *anume*, *expres*, *dinadins*, *înadins*, *intenționat*.
-- Observație: Când se află în regenta unei propoziții cauzale, locuțiunile sunt de cauză (complement de cauză). Când se află în regenta unei finale, sunt de scop (complement de scop).
+- Observație: Când se află în regenta unei propoziții cauzale, locuțiunile sunt de cauză (circumstanțial de cauză). Când se află în regenta unei finale, sunt de scop (circumstanțial de scop).
 
 ##### 5. Adverbe condiționale:
 - Îndeplinesc funcția de circumstanțial condițional: *altfel*, *astfel*, *altminteri*, *în acest caz*.
@@ -5844,7 +8444,7 @@ Ajută la formularea unei întrebări:
 
 ##### 2. Adverbe relative:
 Fac legătura între o propoziție subordonată și regenta ei, având funcție sintactică în propoziția pe care o introduc:
-- *Unde ai fost?* (adverb interogativ, complement de loc) → *Spune-mi / unde ai fost./* (adverb relativ, complement de loc în subordonată).
+- *Unde ai fost?* (adverb interogativ, circumstanțial de loc) → *Spune-mi / unde ai fost./* (adverb relativ, circumstanțial de loc în subordonată).
 - *Când sosește trenul?* (interogativ) → *Știu / când sosește trenul./* (relativ).
 
 ##### 3. Semiadverbe (adverbe fără funcție sintactică de sine stătătoare):
@@ -5855,12 +8455,12 @@ Au doar rol de nuanțare sau întărire a altor termeni:
 
 ### ADVERBE PREDICATIVE ȘI CONVERSIUNI
 
-1. **Adverbe predicative:** urmate obligatoriu de conjuncția *că* sau *să*, devin predicate verbale și cer o propoziție subiectivă (SB):
+1. **Adverbe predicative:** urmate de conjuncția *că*, devin predicate verbale și cer o propoziție subiectivă (SB):
    - *Desigur / că vom veni./* (*desigur* = predicat verbal; P2 = subiectivă).
    - *Probabil / că a întârziat./*
    - *Firește / că are dreptate./*
    - *Poate / că va înțelege./*
-   - Locuțiuni adverbiale predicative: *fără doar și poate*, *cu siguranță*, *de bună seamă*, *într-adevăr*.
+   - Locuțiuni adverbiale predicative: *fără doar și poate*, *cu siguranță*, *de bună seamă*.
 
 2. **Adverbul *poate*:**
    - Urmat de *că* este **adverb predicativ** cu funcție de predicat verbal, urmat de SB: *Poate / că va ploua./*
@@ -5901,7 +8501,7 @@ Au doar rol de nuanțare sau întărire a altor termeni:
 ### A. ROLUL SINTACTIC AL CONJUNCȚIILOR
 
 #### 1. În propoziție:
-Cinci conjuncții coordonatoare pot lega părți de propoziție de același fel (*și*, *sau*, *ori*, *fie*, *dar*):
+Conjuncțiile coordonatoare pot lega părți de propoziție de același fel (*și*, *nici*, *sau*, *ori*, *fie*, *dar*, *însă*, *ci* etc.):
 - Două subiecte: *Alina și Andrei citesc.*
 - Două complemente directe: *A scris o nuvelă și un roman.*
 - Două atribute: *Pădurea de brazi și de pini e deasă.*
@@ -5920,9 +8520,9 @@ Leagă:
 1. **Simple:** *și*, *dar*, *iar*, *însă*, *ci*, *ca*, *să*, *dacă*, *de*.
 2. **Compuse:** *ca să*, *deoarece*, *întrucât*, *fiindcă*, *deși*, *ci și*, *dar și*, *încât*, *ca... să*.
 3. **Locuțiuni conjuncționale:**
-   - **Terminate în conjuncție:** *pentru că*, *din pricină că*, *din cauză că*, *fără să*, *chiar dacă*, *în caz că*, *măcar că*, *chit că*.
+   - **Terminate în conjuncție:** *pentru că*, *din pricină că*, *din cauză că*, *fără să*, *chiar dacă*, *în caz că*, *măcar că*, *chit că*, *astfel încât*, *așa încât*.
    - **Terminate în pronumele *ce*:** *în timp ce*, *până ce*, *de vreme ce*, *odată ce*, *imediat ce*, *îndată ce*, *pe măsură ce*, *după ce*, *de îndată ce*.
-   - **Terminate în adverb:** *ca și cum*, *ca și când*, *astfel încât*, *așa încât*, *după cum*, *de parcă*.
+   - **Terminate în adverb:** *ca și cum*, *ca și când*, *după cum*, *de parcă*.
 
 ---
 
@@ -5940,18 +8540,18 @@ Asociază două acțiuni sau însușiri:
 Exprimă o opoziție parțială (acțiunile se opun, dar nu se exclud complet):
 - *dar*, *iar*, *însă*, *ci*, *numai că*, *or*, *și* (= *dar*).
 - Ex: *Te-am căutat, dar nu erai acasă.* / *A fost atent, numai că n-a înțeles.*
-- Observație: Înaintea conjuncțiilor adversative se pune **întotdeauna virgulă**!
+- Observație: Virgula marchează granița dintre termenii coordonați adversativ. *Însă* poate apărea în interiorul propoziției fără izolare: *El însă nu vine*.
 
 ##### 3. Disjunctive:
 Exprimă o alternativă în care acțiunile se exclud reciproc (doar una este posibilă):
 - *sau*, *ori*, *fie*, *ba..., ba...*, *când..., când...*, *aci..., aci...*.
-- Ex: *Vii acum sau pleci mai târziu?* / *Fie ploaie, fie vânt, noi plecăm.*
+- Ex: *Vii acum sau pleci mai târziu?* / *Fie citești, fie scrii.*
 
 ##### 4. Conclusive:
 A doua propoziție exprimă o concluzie sau o urmare firească a primei:
 - *deci*, *așadar*, *prin urmare*, *în concluzie*, *așa că*, *vasăzică*.
 - Ex: *A învățat temeinic, deci a promovat.* / *A plouat, așa că nu mai ieșim.*
-- Observație: Se despart prin virgulă de restul enunțului.
+- Observație: Propoziția conclusivă se desparte prin virgulă. În interiorul propoziției, *deci* nu se izolează întotdeauna: *Trebuie deci să plecăm.*
 
 ---
 
@@ -5960,14 +8560,14 @@ Leagă o propoziție subordonată de regenta ei.
 
 ##### 1. Nespecializate (pot introduce mai multe tipuri de subordonate):
 - **CĂ:** *Spune / că vine./* (CD) / *Ideea / că pleacă / mă întristează./* (AT) / *E sigur / că știe./* (SB).
-- **SĂ:** *Vreau / să citesc./* (CD) / *Mă tem / să nu întârzii./* (CI) / *E bine / să înveți./* (SB) / *A plecat / să cumpere pâine./* (CS).
-- **DACĂ / DE:** *Mă întreabă / dacă vin./* (CD) / *Dacă ai timp,/ vino pe la mine./* (CDȚ).
-- **CA... SĂ:** *A venit / ca să ne ajute./* (CS).
+- **SĂ:** *Vreau / să citesc./* (CD) / *Mă tem / să nu întârzii./* (CP) / *E bine / să înveți./* (SB) / *A plecat / să cumpere pâine./* (CS).
+- **DACĂ / DE:** *Mă întreabă / dacă vin./* (CD) / *Dacă ai timp,/ vino pe la mine./* (condițională).
+- **CA... SĂ:** *A plecat devreme / ca nimeni să nu-l vadă./* (CS).
 
 ##### 2. Specializate (introduc un tip specific de subordonată):
 - **Temporale:** *până ce*, *după ce*, *în timp ce*, *de îndată ce*, *imediat ce*, *de câte ori*, *ori de câte ori*.
 - **Cauzale:** *fiindcă*, *deoarece*, *întrucât*, *pentru că*, *din cauză că*, *din pricină că*, *căci*, *de vreme ce*.
-- **Concesive:** *deși*, *cu toate că*, *chiar dacă*, *măcar că*, *chit că*, *fără să*.
+- **Concesive:** *deși*, *cu toate că*, *chiar dacă*, *măcar că*, *chit că*.
 - **Consecutive:** *încât*, *astfel încât*, *așa încât*.
 - **Condiționale:** *în caz că*, *în caz dacă*.
 
@@ -6017,7 +8617,7 @@ Cele mai numeroase prepoziții din limba română cer cazul Acuzativ:
 #### 3. Prepoziții cu cazul DATIV:
 - Prepoziții neologice și vechi cu sens pozitiv: *grație*, *mulțumită*, *datorită* (+ Dativ fără articol genitival).
 - Prepoziții provenite din adverbe: *conform*, *contrar*, *potrivit*, *asemenea*, *aidoma*, *așijderea*.
-- Ex: *Reușita se datorează muncii.* / *A acționat contrar așteptărilor.*
+- Ex: *Datorită muncii a reușit.* / *A acționat contrar așteptărilor.*
 
 ---
 
@@ -6027,7 +8627,7 @@ Cele mai numeroase prepoziții din limba română cer cazul Acuzativ:
    Când determină forme scurte de pronume personal, prepozițiile de Genitiv se construiesc cu forme de Dativ enclitic:
    - *asupra-mi*, *asupra-ți*, *asupra-i*;
    - *împotrivă-ne*, *deasupra-vă*, *înainte-mi*.
-   - Ambele variante fonetice sunt admise în normă: *asupra-mi / asupră-mi*, *deasupra-ți / deasupră-ți*.
+   - Forma cu *-ă* (*asupră-mi*) este învechită; astăzi se scrie *asupra-mi*. La *împotriva* se folosesc ambele: *împotriva-i / împotrivă-i*.
 
 2. **Dubla întrebuințare (loc vs. timp):**
    Aceeași prepoziție sau locuțiune poate exprima spațiul sau timpul în funcție de termenul regent și subordonat:
@@ -6057,8 +8657,8 @@ Cele mai numeroase prepoziții din limba română cer cazul Acuzativ:
 
 ### A. CLASIFICAREA INTERJECȚIILOR
 
-1. **Simple:** *of*, *ah*, *vai*, *hai*, *bre*, *zău*, *uf*, *măi*, *ia*, *aoileu*, *pst*.
-2. **Compuse:** *iaca*, *heirup*, *tic-tac*, *hodoronc-tronc*, *ham-ham*, *haidem*, *trosc-pleosc*.
+1. **Simple:** *of*, *ah*, *vai*, *hai*, *bre*, *zău*, *uf*, *măi*, *ia*, *aoleu*, *pst*.
+2. **Compuse:** *heirup*, *tic-tac*, *hodoronc-tronc*, *ham-ham*, *trosc-pleosc*.
 3. **Locuțiuni interjecționale:**
    - *ia te uită*, *Doamne ferește*, *Doamne iartă-mă*, *ei bine*, *drăgăliță-Doamne*, *auzi colo*, *pe naiba*, *nu zău*, *păcatele mele*.
 
@@ -6146,14 +8746,14 @@ Deși în mod tradițional interjecția este lipsită de funcție sintactică de
 
 ### C. ELEMENTE REGENTE ALE PROPOZIȚIEI SUBIECTIVE
 
-Propoziția subiectivă determină întotdeauna un **termen impersonal** în regenta sa:
+Subiectiva poate depinde de un **verb personal** (*Cine muncește / câștigă./*) sau de o **construcție impersonală**. Mai jos sunt prezentate principalele construcții impersonale:
 
 #### 1. Adverbe și locuțiuni adverbiale predicative (urmate de *că* / *să*):
 Îndeplinesc funcția de predicat verbal:
 - Adverbe: *desigur*, *firește*, *probabil*, *pesemne*, *poate*, *bineînțeles*, *negreșit*.
   - *Desigur / că te voi ajuta./*
   - *Probabil / că a uitat./*
-- Locuțiuni adverbiale predicative: *cu siguranță*, *de bună seamă*, *fără doar și poate*, *într-adevăr*.
+- Locuțiuni adverbiale predicative: *cu siguranță*, *de bună seamă*, *fără doar și poate*.
   - *Fără doar și poate / că a meritat./*
 
 #### 2. Expresii verbale impersonale formate cu verbul *a fi*:
@@ -6172,7 +8772,7 @@ Propoziția subiectivă determină întotdeauna un **termen impersonal** în reg
 #### 4. Verbe pasive impersonale:
 - *este permis*, *este interzis*, *este dovedit*, *este stabilit*, *este știut*, *este hotărât*.
   - *Este interzis / să fumezi./*
-  - *Este dovedit / că pământul se învârte./*
+  - *Este dovedit / că Pământul se învârte./*
 
 #### 5. Expresii impersonale cu verb la supin:
 - *e de înțeles*, *e de prevăzut*, *e de admirat*, *e de mirare*, *e de necrezut*.

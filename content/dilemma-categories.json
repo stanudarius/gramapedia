@@ -1,0 +1,27 @@
+[
+  {
+    "slug": "lexicosemantica",
+    "name": "Lexicosemantică",
+    "description": "Claritate în vocabular: confuzii paronimice, pleonasme frecvente, utilizarea corectă a prepozițiilor și sensul precis al cuvintelor în limba română contemporană."
+  },
+  {
+    "slug": "sintaxa",
+    "name": "Sintaxă",
+    "description": "Construcția corectă a enunțului: acordul predicatului cu subiectul, utilizarea pronumelui relativ „care” / „pe care”, acordul adjectivului pronominal posesiv și topica propoziției."
+  },
+  {
+    "slug": "morfologie",
+    "name": "Morfologie",
+    "description": "Formele corecte ale părților de vorbire: desinențe verbale, forme de plural problematice, alternanțe fonetice, scrierea numeralelor și a pronumelor."
+  },
+  {
+    "slug": "ortografie",
+    "name": "Ortografie",
+    "description": "Normele de scriere corectă conform DOOM3: scrierea cu cratimă, despărțirea în silabe, dublarea vocalelor sau a consoanelor și greșelile de tipar uzuale."
+  },
+  {
+    "slug": "punctuatie",
+    "name": "Punctuație",
+    "description": "Logica semnelor de punctuație: utilizarea virgulei la vocativ, izolarea apozițiilor și a incidentelor, virgula înainte de conjuncții și delimitarea frazei."
+  }
+]

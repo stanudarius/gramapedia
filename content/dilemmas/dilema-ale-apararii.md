@@ -1,9 +1,10 @@
 ---
+seo_title: Probele sunt ale apărării sau ai apărării?
 category: Morfologie
 prompt: Alege forma corectă a articolului posesiv genitival.
 question_title: >-
-  «Aceste probe sunt ale apărării» sau «Aceste probe sunt ai apărării»? Care
-  este forma corectă
+  „Aceste probe sunt ale apărării” sau „Aceste probe sunt ai apărării”? Care
+  este forma corectă?
 wrong: Aceste probe sunt ai apărării
 correct: Aceste probe sunt ale apărării
 short_rule: Aceste probe sunt ale apărării.
@@ -19,4 +20,4 @@ related_ids:
   - dilema-a-carei-masina
   - dilema-a-caror-vina
 ---
-«Ale» se acordă cu obiectul posedat feminin plural «probe».
+„Ale” se acordă cu obiectul posedat feminin plural „probe”.

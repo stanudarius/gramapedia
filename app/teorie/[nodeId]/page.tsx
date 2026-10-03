@@ -1,47 +1,75 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
-import { LearningHeader } from "@/components/learning-header";
-import { KnowledgeContent } from "@/components/knowledge-content";
-import { KnowledgeQuestionCard } from "@/components/knowledge-question-card";
-import { getQuestionsForNode, getReadableTheoryBody, getTheoryExcerpt, getTheoryNode, getTheoryNodes } from "@/lib/knowledge";
+import { notFound } from "next/navigation";
+import { ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
+import { RelatedDilemmas } from "@/components/dilemmas/related-dilemmas";
+import { JsonLd } from "@/components/json-ld";
+import { LearningHeader } from "@/components/learning/learning-header";
+import { KnowledgeContent } from "@/components/learning/knowledge-content";
+import { KnowledgeQuestionCard } from "@/components/quiz/knowledge-question-card";
+import { QuizSeriesScope } from "@/components/quiz/quiz-series-scope";
+import { getDilemmasForTheoryNode } from "@/lib/content/dilemma-lessons";
+import { getPracticeQuestions, getQuizCollectionPath } from "@/lib/content/quiz-collections";
+import { getReadableTheoryBody, getTheoryExcerpt, getTheoryNode, getTheoryNodes, getTheoryPages } from "@/lib/content/theory";
+import type { TheoryNode } from "@/lib/content/types";
+import { article, breadcrumbList } from "@/lib/seo/json-ld";
+import { pageMetadata } from "@/lib/seo/metadata";
+import { toSentenceCase, truncate } from "@/lib/text";
+
+type PageProps = { params: Promise<{ nodeId: string }> };
 
 export function generateStaticParams() {
-  return getTheoryNodes()
-    .filter((node) => /^(CUR|SES|LES|SUP|FON|ORT|SIL|LEX|MOR|SIN)-/.test(node.id))
-    .map((node) => ({ nodeId: node.id }));
+  return getTheoryPages().map((node) => ({ nodeId: node.id }));
 }
 
-export async function generateMetadata({ params }: { params: Promise<{ nodeId: string }> }): Promise<Metadata> {
-  const { nodeId } = await params;
-  const node = getTheoryNode(nodeId);
-  const description = node ? getTheoryExcerpt(node) : undefined;
-  return {
-    title: node?.title ?? "Teorie",
-    ...(description ? { description } : {}),
-    alternates: { canonical: `/teorie/${nodeId}/` },
-  };
+/** „5. SINTAXĂ” → „Sintaxă: lecții și grile”; a lesson gets „reguli și exemple” when there is room. */
+function getTitle(node: TheoryNode) {
+  const name = toSentenceCase(node.title.replace(/^\d+\. /, ""));
+  if (name.length > 35) return truncate(name, 65);
+  return `${name}: ${node.id.startsWith("CUR-") ? "lecții și grile" : "reguli și exemple"}`;
 }
 
-export default async function TheoryNodePage({ params }: { params: Promise<{ nodeId: string }> }) {
-  const { nodeId } = await params;
-  const node = getTheoryNode(nodeId);
-  if (!node) return null;
+function getDescription(node: TheoryNode) {
+  const excerpt = getTheoryExcerpt(node);
+  return excerpt.length >= 40 ? excerpt : `${getTitle(node)}. Lecții de gramatică română conform DOOM3, cu explicații și grile de antrenament.`;
+}
 
-  const allNodes = getTheoryNodes();
-  const nodeMap = new Map(allNodes.map((item) => [item.id, item]));
-  const children = node.childrenIds.map((id) => nodeMap.get(id)).filter(Boolean);
-  const sourceNodes = node.sourceIds.map((id) => nodeMap.get(id)).filter(Boolean);
-  const relatedQuestions = getQuestionsForNode(node.id).slice(0, 8);
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const node = getTheoryNode((await params).nodeId);
+  if (!node) notFound();
+
+  return pageMetadata({
+    path: `/teorie/${node.id}/`,
+    title: getTitle(node),
+    description: getDescription(node),
+    type: "article",
+  });
+}
+
+export default async function TheoryNodePage({ params }: PageProps) {
+  const node = getTheoryNode((await params).nodeId);
+  if (!node) notFound();
+
+  const nodes = new Map(getTheoryNodes().map((item) => [item.id, item]));
+  const parent = node.parentId && node.parentId !== "GRA-ROOT" ? nodes.get(node.parentId) : null;
+  const children = node.childrenIds.flatMap((id) => nodes.get(id) ?? []);
+  const sourceNodes = node.sourceIds.flatMap((id) => nodes.get(id) ?? []);
+  const relatedQuestions = getPracticeQuestions(node);
   const readableBody = getReadableTheoryBody(node);
 
   return (
     <main className="knowledge-page">
       <LearningHeader />
+      <JsonLd
+        graph={[
+          article({ path: `/teorie/${node.id}/`, headline: node.title, description: getDescription(node) }),
+          breadcrumbList({ name: "Teorie", path: "/teorie/" }, { name: node.title, path: `/teorie/${node.id}/` }),
+        ]}
+      />
       <div className="knowledge-shell knowledge-shell--detail">
         <div className="knowledge-breadcrumbs">
           <Link href="/teorie/"><ArrowLeft size={14} aria-hidden="true" /> Teorie</Link>
-          {node.parentId && nodeMap.has(node.parentId) ? <><span>/</span><Link href={node.parentId === "GRA-ROOT" ? "/teorie/" : `/teorie/${node.parentId}/`}>{nodeMap.get(node.parentId)?.title}</Link></> : null}
+          {parent ? <><span>/</span><Link href={`/teorie/${parent.id}/`}>{parent.title}</Link></> : null}
         </div>
         <section className="knowledge-detail-header">
           <div>
@@ -52,13 +80,15 @@ export default async function TheoryNodePage({ params }: { params: Promise<{ nod
         {children.length > 0 ? (
           <section className="knowledge-children" aria-label="Conținutul nodului">
             <div className="knowledge-child-grid">
-              {children.map((child) => child ? (
+              {children.map((child) => (
                 <Link className="knowledge-child-card" href={`/teorie/${child.id}/`} key={child.id}>
-                  <span className="knowledge-child-card__type">{child.type}</span>
-                  <strong>{child.title}</strong>
+                  <div className="knowledge-child-card__body">
+                    <span className="knowledge-child-card__type">{child.type}</span>
+                    <strong>{child.title}</strong>
+                  </div>
                   <ArrowRight size={16} aria-hidden="true" />
                 </Link>
-              ) : null)}
+              ))}
             </div>
           </section>
         ) : null}
@@ -71,31 +101,42 @@ export default async function TheoryNodePage({ params }: { params: Promise<{ nod
 
         {sourceNodes.length > 0 ? (
           <section className="knowledge-sources">
-            {sourceNodes.map((source) => source ? (
-              <Link className="knowledge-source-card knowledge-source-card--link" href={`/teorie/${source.id}/`} key={source.title}>
+            {sourceNodes.map((source) => (
+              <Link className="knowledge-source-card knowledge-source-card--link" href={`/teorie/${source.id}/`} key={source.id}>
                 <div className="knowledge-source-card__heading">
                   <h3>{source.title}</h3>
                   <ArrowUpRight size={18} aria-hidden="true" />
                 </div>
                 <p>{getTheoryExcerpt(source)}</p>
               </Link>
-            ) : null)}
+            ))}
           </section>
         ) : null}
+
+        <RelatedDilemmas
+          title="Dileme gramaticale asociate"
+          label="Dileme rezolvate pe această temă"
+          dilemmas={getDilemmasForTheoryNode(node.id, 3)}
+          hasAllLink
+        />
 
         {relatedQuestions.length > 0 ? (
-          <section className="knowledge-related-questions">
-            <div className="knowledge-question-grid">
-              {relatedQuestions.map((question) => <KnowledgeQuestionCard compact key={question.id} question={question} />)}
+          <section className="knowledge-related-questions" aria-label="Grile de antrenament asociate">
+            <div className="knowledge-section-header">
+              <h2>Grile asociate</h2>
+              <Link className="knowledge-text-link" href={getQuizCollectionPath(node.id)}>
+                Toate grilele temei <ArrowRight size={14} aria-hidden="true" />
+              </Link>
             </div>
-            <Link className="knowledge-text-link" href={`/grile/node/${node.id}/`}>Vezi toate grilele <CheckCircle2 size={15} aria-hidden="true" /></Link>
+            <QuizSeriesScope
+              className="knowledge-question-grid"
+              series={{ href: `/teorie/${node.id}/`, label: node.title, ids: relatedQuestions.map((question) => question.id) }}
+            >
+              {relatedQuestions.map((question) => <KnowledgeQuestionCard key={question.id} question={question} />)}
+            </QuizSeriesScope>
           </section>
         ) : null}
 
-        <div className="knowledge-detail-footer">
-          <Link className="knowledge-text-link" href="/teorie/"><ArrowLeft size={15} aria-hidden="true" /> Înapoi la teorie</Link>
-            <Link className="knowledge-icon-action" href="/grile/" aria-label="Grile de antrenament" title="Grile de antrenament"><CheckCircle2 size={17} aria-hidden="true" /></Link>
-        </div>
       </div>
     </main>
   );

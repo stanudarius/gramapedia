@@ -1,9 +1,10 @@
 ---
+seo_title: Fiecare dintre inculpați a fost sau au fost?
 category: Sintaxă
-prompt: Alege forma corectă după «fiecare dintre».
+prompt: Alege forma corectă după „fiecare dintre”.
 question_title: >-
-  «Fiecare dintre inculpați a fost audiat separat» sau «Fiecare dintre inculpați
-  au fost audiați separat»? Care este forma corectă
+  „Fiecare dintre inculpați a fost audiat separat” sau „Fiecare dintre inculpați
+  au fost audiați separat”? Care este forma corectă?
 wrong: Fiecare dintre inculpați au fost audiați separat
 correct: Fiecare dintre inculpați a fost audiat separat
 short_rule: Fiecare dintre inculpați a fost audiat separat.
@@ -19,4 +20,4 @@ related_ids:
   - dilema-conform-legii
   - dilema-contrar-asteptarilor
 ---
-«Fiecare» este singular și impune predicatul la singular.
+„Fiecare” este singular și impune predicatul la singular.

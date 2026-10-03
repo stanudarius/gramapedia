@@ -1,19 +1,9 @@
 "use client";
 
-import { useCallback, useMemo, useSyncExternalStore } from "react";
+import { useCallback, useMemo } from "react";
+import { createStoredValue } from "./stored-value";
 
-const STORAGE_KEY = "gramapedia:saved-grammar-cases";
-const EMPTY_STORAGE = "[]";
-
-const readStorage = () => {
-  if (typeof window === "undefined") return EMPTY_STORAGE;
-
-  try {
-    return window.localStorage.getItem(STORAGE_KEY) ?? EMPTY_STORAGE;
-  } catch {
-    return EMPTY_STORAGE;
-  }
-};
+const storedIds = createStoredValue("gramapedia:saved-grammar-cases", "[]");
 
 const parseSavedIds = (storedValue: string) => {
   try {
@@ -26,32 +16,19 @@ const parseSavedIds = (storedValue: string) => {
   }
 };
 
-const subscribe = (onStoreChange: () => void) => {
-  if (typeof window === "undefined") return () => undefined;
-
-  window.addEventListener("storage", onStoreChange);
-  return () => window.removeEventListener("storage", onStoreChange);
-};
-
 export function useSavedGrammarCases() {
-  const storedValue = useSyncExternalStore(subscribe, readStorage, () => EMPTY_STORAGE);
-  const savedIds = useMemo(() => parseSavedIds(storedValue), [storedValue]);
+  const storedValue = storedIds.useValue();
+  const savedIdSet = useMemo(() => new Set(parseSavedIds(storedValue)), [storedValue]);
 
-  const toggleSaved = useCallback((id: string) => {
-    const currentIds = parseSavedIds(readStorage());
+  /** Returns false when the browser refuses to store the change. */
+  const toggleSaved = useCallback((id: string): boolean => {
+    const currentIds = parseSavedIds(storedIds.read());
     const nextIds = currentIds.includes(id)
       ? currentIds.filter((currentId) => currentId !== id)
       : [...currentIds, id];
 
-    try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(nextIds));
-      window.dispatchEvent(new Event("storage"));
-    } catch {
-      return;
-    }
+    return storedIds.write(JSON.stringify(nextIds));
   }, []);
 
-  const savedIdSet = useMemo(() => new Set(savedIds), [savedIds]);
-
-  return { savedIds, savedIdSet, toggleSaved };
+  return { savedIdSet, toggleSaved };
 }

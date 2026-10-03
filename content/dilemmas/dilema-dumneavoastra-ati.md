@@ -1,9 +1,10 @@
 ---
+seo_title: Dumneavoastră ați semnat sau a semnat?
 category: Morfologie
-prompt: Alege forma corectă a acordului cu «dumneavoastră».
+prompt: Alege forma corectă a acordului cu „dumneavoastră”.
 question_title: >-
-  «Dumneavoastră ați semnat declarația?» sau «Dumneavoastră a semnat
-  declarația?»? Care este forma corectă
+  „Dumneavoastră ați semnat declarația?” sau „Dumneavoastră a semnat
+  declarația?”? Care este forma corectă?
 wrong: Dumneavoastră a semnat declarația?
 correct: Dumneavoastră ați semnat declarația?
 short_rule: Dumneavoastră ați semnat declarația?
@@ -19,4 +20,4 @@ related_ids:
   - dilema-a-carei-masina
   - dilema-a-caror-vina
 ---
-Pronumele de politețe «dumneavoastră» cere predicatul la persoana a II-a plural.
+Pronumele de politețe „dumneavoastră” cere predicatul la persoana a II-a plural.

@@ -1,9 +1,10 @@
 ---
+seo_title: Martorii sunt ai acuzării sau ale acuzării?
 category: Morfologie
 prompt: Alege forma corectă a articolului posesiv genitival.
 question_title: >-
-  «Acești martori sunt ai acuzării» sau «Acești martori sunt ale acuzării»? Care
-  este forma corectă
+  „Acești martori sunt ai acuzării” sau „Acești martori sunt ale acuzării”? Care
+  este forma corectă?
 wrong: Acești martori sunt ale acuzării
 correct: Acești martori sunt ai acuzării
 short_rule: Acești martori sunt ai acuzării.
@@ -20,4 +21,4 @@ related_ids:
   - dilema-a-carei-masina
   - dilema-a-caror-vina
 ---
-«Ai» se acordă cu obiectul posedat masculin plural «martori».
+„Ai” se acordă cu obiectul posedat masculin plural „martori”.
