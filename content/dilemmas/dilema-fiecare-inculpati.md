@@ -1,4 +1,5 @@
 ---
+seo_title: Fiecare dintre inculpați a fost sau au fost?
 category: Sintaxă
 prompt: Alege forma corectă după «fiecare dintre».
 question_title: >-

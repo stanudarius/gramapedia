@@ -1,4 +1,5 @@
 ---
+seo_title: Acuzatul ale cărui declarații se contrazic
 category: Morfologie
 prompt: Alege forma corectă pentru «ai cărui / ale cărui».
 question_title: >-

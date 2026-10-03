@@ -1,4 +1,5 @@
 ---
+seo_title: Inculpatul al cărui avocat a lipsit
 category: Morfologie
 prompt: Alege forma corectă pentru «al cărui / a cărui».
 question_title: >-

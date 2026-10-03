@@ -1,4 +1,5 @@
 ---
+seo_title: "Mass-media a transmis sau au transmis?"
 category: Sintaxă
 prompt: «Mass-media a transmis» sau «mass-media au transmis»?
 question_title: «Mass-media a transmis» sau «mass-media au transmis»? Care este forma corectă

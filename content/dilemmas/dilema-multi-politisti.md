@@ -1,4 +1,5 @@
 ---
+seo_title: Mulți dintre polițiști au participat sau a participat?
 category: Sintaxă
 prompt: Alege forma corectă după «mulți dintre».
 question_title: >-

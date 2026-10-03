@@ -1,4 +1,5 @@
 ---
+seo_title: Decizia este a instanței sau al instanței?
 category: Morfologie
 prompt: Alege forma corectă a articolului posesiv genitival.
 question_title: >-

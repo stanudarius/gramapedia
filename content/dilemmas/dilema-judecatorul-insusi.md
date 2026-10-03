@@ -1,4 +1,5 @@
 ---
+seo_title: Judecătorul însuși sau judecătorul însăși?
 category: Sintaxă
 prompt: Alege forma corectă a pronumelui de întărire.
 question_title: >-

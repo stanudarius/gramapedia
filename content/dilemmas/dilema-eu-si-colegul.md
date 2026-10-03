@@ -1,4 +1,5 @@
 ---
+seo_title: Eu și colegul meu vom depune sau veți depune?
 category: Sintaxă
 prompt: Alege forma corectă a predicatului pentru un subiect compus.
 question_title: >-

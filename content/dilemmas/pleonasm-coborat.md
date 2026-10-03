@@ -1,4 +1,5 @@
 ---
+seo_title: „A coborât jos” este un pleonasm?
 category: Lexicosemantică
 prompt: «A coborât jos» sau «a coborât»?
 question_title: «A coborât jos» sau «a coborât»? Care este forma corectă
@@ -13,6 +14,7 @@ correct_choice: A coborât.
 examples:
   - A coborât din tren la prima stație.
   - Soarele a coborât încet spre orizont.
+  - Suspectul a coborât scara în fugă.
 related_ids:
   - abuza-de
   - artificiu

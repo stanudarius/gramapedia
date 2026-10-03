@@ -1,12 +1,9 @@
-import fs from 'node:fs';
 import path from 'node:path';
-import matter from 'gray-matter';
+import { parseArgs } from 'node:util';
+import { comparePairs, createDraft, liveDir, pendingDir, readCards, slugify } from './dilemma-data.mjs';
+import { reportsDir, runCli, writeAtomic } from './cli-utils.mjs';
 
-const dilemmasDir = path.join(process.cwd(), 'content', 'dilemmas');
-const pendingDir = path.join(process.cwd(), 'content', 'pending-review');
-const gapOutputFile = path.join(process.cwd(), 'content', 'competitive-gap.json');
-
-// Proven high-demand Romanian grammar query pairs (dexonline Ghid + Bacalaureat / Evaluarea Națională + competitor listicles)
+// Editorial candidates for comparison. This list does not include measured search volume.
 export const COMPETITIVE_TARGET_LIST = [
   // High-volume Orthography & Morphology
   {
@@ -111,96 +108,35 @@ export const COMPETITIVE_TARGET_LIST = [
   }
 ];
 
-function clean(str) {
-  return (str || '').toLowerCase().replace(/[^a-zăâîșț]/gi, '');
+// Context-dependent alternatives need a writer to choose an unambiguous example first.
+const contextualTargets = new Set(['încontinuu (adverb)', 'demult (prepoziție + adjectiv)', 'dragile mele fete']);
+
+export function draftMissingTargets(targets) {
+  const { missing } = comparePairs(targets, readCards(pendingDir, { optional: true }));
+  let created = 0;
+  for (const item of missing) {
+    if (!item.rule || contextualTargets.has(item.wrong)) continue;
+    const file = createDraft({ ...item, slug: slugify(item.correct) }, { skipExisting: true });
+    if (file) created++;
+  }
+  return created;
 }
 
 export function analyzeGap() {
-  const liveFiles = fs.readdirSync(dilemmasDir).filter(f => f.endsWith('.md'));
-  const liveCards = liveFiles.map(f => {
-    const raw = fs.readFileSync(path.join(dilemmasDir, f), 'utf8');
-    const { data } = matter(raw);
-    return {
-      id: f.replace(/\.md$/, ''),
-      correct: data.correct || '',
-      wrong: data.wrong || '',
-      prompt: data.prompt || ''
-    };
-  });
-
-  const covered = [];
-  const missing = [];
-
-  for (const target of COMPETITIVE_TARGET_LIST) {
-    const targetCorrect = clean(target.correct);
-    const targetWrong = clean(target.wrong);
-
-    const match = liveCards.find(c => {
-      const cCorrect = clean(c.correct);
-      const cWrong = clean(c.wrong);
-      return (cCorrect === targetCorrect && cWrong === targetWrong) ||
-             (cCorrect.includes(targetCorrect) && targetCorrect.length > 3);
-    });
-
-    if (match) {
-      covered.push({ ...target, liveId: match.id });
-    } else {
-      missing.push(target);
-    }
-  }
-
+  const { values } = parseArgs({ options: { help: { type: 'boolean' }, 'draft-missing': { type: 'boolean' } } });
+  if (values.help) return console.log('npm run data:gap -- [--draft-missing]');
+  const { covered, missing } = comparePairs(COMPETITIVE_TARGET_LIST, readCards(liveDir));
+  const total = COMPETITIVE_TARGET_LIST.length;
   const report = {
-    analyzed_at: new Date().toISOString(),
-    total_target_queries: COMPETITIVE_TARGET_LIST.length,
-    live_covered: covered.length,
-    missing_count: missing.length,
-    coverage_percentage: Math.round((covered.length / COMPETITIVE_TARGET_LIST.length) * 100),
-    covered_items: covered,
-    missing_priority_items: missing,
+    analyzed_at: new Date().toISOString(), total_target_queries: total,
+    live_covered: covered.length, missing_count: missing.length,
+    coverage_percentage: Math.round(covered.length / total * 100),
+    covered_items: covered, missing_priority_items: missing,
   };
-
-  fs.writeFileSync(gapOutputFile, JSON.stringify(report, null, 2), 'utf8');
-
-  console.log(`\n=== Raport Gap Competitiv (dexonline / căutări frecvente) ===`);
-  console.log(`  Progres: ${report.live_covered} din ${report.total_target_queries} interogări țintă acoperite (${report.coverage_percentage}%)`);
-  console.log(`  Dileme de prioritate înaltă lipsă: ${report.missing_count}`);
-  console.log(`\nTop dileme lipsă recomandate pentru următoarea serie de drafturi:`);
-  missing.slice(0, 5).forEach((item, idx) => {
-    console.log(`  ${idx + 1}. [${item.category}] ${item.question_title} (Corect: «${item.correct}» vs Greșit: «${item.wrong}»)`);
-  });
-  console.log(`\nRaport complet salvat în: content/competitive-gap.json\n`);
-
-  // Support batch drafting flag: --draft-missing
-  if (process.argv.includes('--draft-missing')) {
-    if (!fs.existsSync(pendingDir)) fs.mkdirSync(pendingDir, { recursive: true });
-    let created = 0;
-    for (const item of missing) {
-      const slug = item.correct.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
-      const dest = path.join(pendingDir, `${slug}.md`);
-      if (!fs.existsSync(dest)) {
-        const frontmatter = {
-          category: item.category,
-          prompt: item.prompt,
-          question_title: item.question_title,
-          wrong: item.wrong,
-          correct: item.correct,
-          short_rule: item.correct,
-          choices: [item.correct, item.wrong],
-          correct_choice: item.correct,
-          examples: item.examples,
-          tags: item.tags,
-          status: "pending-review",
-          created_at: new Date().toISOString(),
-        };
-        fs.writeFileSync(dest, matter.stringify(item.rule, frontmatter), 'utf8');
-        created++;
-      }
-    }
-    console.log(`[GUARDRAIL]: ${created} drafturi au fost generate în content/pending-review/.`);
-    console.log(`Niciuna nu este live! Profesorii le pot inspecta și aproba cu: node scripts/approve-dilemma.mjs`);
-  }
+  const reportFile = path.join(reportsDir, 'competitive-gap.json');
+  writeAtomic(reportFile, `${JSON.stringify(report, null, 2)}\n`);
+  console.log(`Perechi acoperite: ${covered.length}/${total}. Raport: ${path.relative(process.cwd(), reportFile)}`);
+  if (values['draft-missing']) console.log(`Drafturi create: ${draftMissingTargets(missing)}.`);
 }
 
-if (process.argv[1] && process.argv[1].endsWith('analyze-competitive-gap.mjs')) {
-  analyzeGap();
-}
+runCli(import.meta.url, analyzeGap);

@@ -1,4 +1,5 @@
 ---
+seo_title: „Monopol exclusiv” este un pleonasm?
 category: Lexicosemantică
 prompt: Alege formularea fără pleonasm.
 question_title: >-

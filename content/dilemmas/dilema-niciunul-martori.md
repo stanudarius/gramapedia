@@ -1,4 +1,5 @@
 ---
+seo_title: "Niciunul dintre martori: acord la singular sau la plural?"
 category: Sintaxă
 prompt: Alege forma corectă după «niciunul dintre».
 question_title: >-

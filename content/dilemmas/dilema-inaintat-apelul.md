@@ -1,4 +1,5 @@
 ---
+seo_title: De ce este redundant „a înaintat înainte”?
 category: Lexicosemantică
 prompt: Alege formularea fără pleonasm.
 question_title: >-

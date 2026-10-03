@@ -1,4 +1,5 @@
 ---
+seo_title: Dumneavoastră sunteți sau dumneavoastră este?
 category: Morfologie
 prompt: Alege forma corectă a acordului cu «dumneavoastră».
 question_title: >-

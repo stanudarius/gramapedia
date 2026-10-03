@@ -1,4 +1,5 @@
 ---
+seo_title: Când folosim „ci” după o negație?
 category: Morfologie
 prompt: Alege conjuncția corectă după negație.
 question_title: >-

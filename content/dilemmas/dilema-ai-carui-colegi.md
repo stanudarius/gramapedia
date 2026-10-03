@@ -1,4 +1,5 @@
 ---
+seo_title: Polițistul ai cărui colegi au intervenit
 category: Morfologie
 prompt: Alege forma corectă pentru «ai cărui / ale cărui».
 question_title: >-

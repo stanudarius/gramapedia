@@ -1,4 +1,6 @@
 ---
+card_summary: "Pronumele «ni» se scrie separat. În «s-a», cratima leagă pronumele reflexiv de auxiliarul «a»."
+seo_title: Ni s-a promis sau nis-a promis?
 category: Ortografie
 prompt: Alege forma corectă a grupului pronominal.
 question_title: >-
@@ -19,4 +21,4 @@ related_ids:
   - dilema-mi-s-a
   - intr-adevar
 ---
-Pronumele «ni» și auxiliarul/pronumele «s-a» se scriu separat în această construcție.
+«Ni» este forma neaccentuată de dativ a pronumelui personal. «S-» este forma redusă a pronumelui reflexiv «se», legată prin cratimă de auxiliarul «a». Grupul se scrie «ni s-a», cu spațiu după «ni».

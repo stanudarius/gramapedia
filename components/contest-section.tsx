@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { ArrowDownRight, ArrowUpRight, CalendarDays, Check, FileText, MapPin } from "lucide-react";
-import type { ContestEdition } from "@/lib/site-data";
+import type { ContestEdition } from "@/lib/content-types";
 import { MagicCard } from "@/components/ui/magic-card";
 import { NumberTicker } from "@/components/ui/number-ticker";
 
@@ -8,10 +8,9 @@ const contestPosterDimensions = { width: 620, height: 930 };
 
 interface ContestSectionProps {
   contestEditions: ContestEdition[];
-  totalDilemmas: number;
 }
 
-export function ContestSection({ contestEditions, totalDilemmas }: ContestSectionProps) {
+export function ContestSection({ contestEditions }: ContestSectionProps) {
   const latestContestYear = contestEditions.at(-1)?.year ?? "2026";
 
   return (
@@ -95,9 +94,8 @@ export function ContestSection({ contestEditions, totalDilemmas }: ContestSectio
             <p className="contest__archive-note">Subiecte, bareme și afișe pentru antrenament.</p>
           </div>
 
-          <div className="contest__stats" aria-label="Statistici Gramapedia">
+          <div className="contest__stats" aria-label="Număr de ediții">
             <div><NumberTicker value={contestEditions.length} /><span>ediții</span></div>
-            <div><NumberTicker value={totalDilemmas} /><span>dileme disponibile</span></div>
           </div>
 
           <div className="contest-edition-grid">
@@ -137,7 +135,7 @@ export function ContestSection({ contestEditions, totalDilemmas }: ContestSectio
         </div>
 
         <p className="contest__closing">
-          Participarea este gratuită în limita locurilor disponibile. Concursul are loc în perioada mai–iunie și este urmat de o festivitate de decernare a premiilor.
+          Locurile sunt limitate. După concurs are loc festivitatea de decernare a premiilor.
         </p>
       </div>
     </section>

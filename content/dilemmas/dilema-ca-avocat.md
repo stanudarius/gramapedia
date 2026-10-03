@@ -1,4 +1,5 @@
 ---
+seo_title: Ca avocat sau ca și avocat?
 category: Lexicosemantică
 prompt: Alege forma recomandată cu sensul «în calitate de avocat».
 question_title: >-

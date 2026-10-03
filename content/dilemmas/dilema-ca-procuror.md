@@ -1,4 +1,5 @@
 ---
+seo_title: Ca procuror sau ca și procuror?
 category: Lexicosemantică
 prompt: Alege forma recomandată cu sensul «în calitate de procuror».
 question_title: >-

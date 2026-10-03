@@ -1,4 +1,5 @@
 ---
+seo_title: Li s-a comunicat sau lis-a comunicat?
 category: Ortografie
 prompt: Alege forma corectă a grupului pronominal.
 question_title: >-

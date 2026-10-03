@@ -1,5 +1,7 @@
 import fs from "node:fs";
+import { quizTopics } from "./quiz-topics";
 import path from "node:path";
+import { validateParentGraph } from "./content-validation.mjs";
 
 export type TheoryNode = {
   id: string;
@@ -29,6 +31,7 @@ export type KnowledgeQuestion = {
   body: string;
   options: QuestionOption[];
   answerKey: string;
+  explanation: string | null;
   relatedIds: string[];
   source: string | null;
 };
@@ -53,11 +56,10 @@ const parseTheoryNodes = (): TheoryNode[] => {
   const content = readContent(theoryPath);
   const headings = Array.from(content.matchAll(/^(#{2,4}) `([^`]+)` — (.+)$/gm));
 
-  return headings.map((heading, index) => {
+  const nodes = headings.map((heading, index) => {
     const level = heading[1].length;
     const start = heading.index! + heading[0].length;
-    const nextHeading = headings.slice(index + 1).find((candidate) => candidate[1].length <= level);
-    const end = nextHeading?.index ?? content.length;
+    const end = headings[index + 1]?.index ?? content.length;
     const body = content.slice(start, end).trim();
     const parentValue = metadataValue(body, "parent");
     const parentId = linkIds(parentValue)[0] ?? (parentValue.replaceAll("`", "") || null);
@@ -81,6 +83,8 @@ const parseTheoryNodes = (): TheoryNode[] => {
       status: metadataValue(body, "status").replaceAll("`", "") || null,
     };
   });
+  validateParentGraph(nodes, theoryPath);
+  return nodes;
 };
 
 const cleanQuestionBody = (value: string) => value
@@ -141,6 +145,7 @@ const parseQuestions = (): KnowledgeQuestion[] => {
       body,
       options: parseOptions(body),
       answerKey: metadataValue(block, "answer_key").replaceAll("`", "").toLowerCase().trim(),
+      explanation: metadataValue(block, "explanation") || null,
       relatedIds: linkIds(metadataValue(block, "related")),
       source: metadataValue(block, "source").replaceAll("`", "") || null,
     };
@@ -181,8 +186,11 @@ const collectSourceIds = (nodeId: string, nodes: TheoryNode[], visited = new Set
 };
 
 export function getTheoryNodes() {
-  theoryCache ??= parseTheoryNodes();
-  return theoryCache;
+  if (process.env.NODE_ENV === "production") {
+    theoryCache ??= parseTheoryNodes();
+    return theoryCache;
+  }
+  return parseTheoryNodes();
 }
 
 export function getTheoryNode(id: string) {
@@ -194,8 +202,11 @@ export function getTheoryUnits() {
 }
 
 export function getQuestions() {
-  questionCache ??= parseQuestions();
-  return questionCache;
+  if (process.env.NODE_ENV === "production") {
+    questionCache ??= parseQuestions();
+    return questionCache;
+  }
+  return parseQuestions();
 }
 
 export function getQuestion(id: string) {
@@ -203,8 +214,18 @@ export function getQuestion(id: string) {
 }
 
 export function getQuestionsForNode(nodeId: string) {
+  const topic = quizTopics[nodeId];
+  if (topic) {
+    const questions = new Map(getQuestions().map((question) => [question.id, question]));
+    return topic.questionIds.map((id) => {
+      const question = questions.get(id);
+      if (!question) throw new Error(`Unknown question ${id} in quiz topic ${nodeId}`);
+      return question;
+    });
+  }
+
   const nodes = getTheoryNodes();
-  const sourceIds = collectSourceIds(nodeId, nodes);
+  const sourceIds = [nodeId, ...collectSourceIds(nodeId, nodes)];
   const sourceCategoryIds = sourceIds.map(questionCategoryBySource).filter((categoryId) => categoryId !== null);
   const categoryIds = new Set([
     nodeId,
@@ -268,4 +289,41 @@ export function getTheoryExcerpt(node: TheoryNode) {
 
   if (content.length <= 220) return content;
   return `${content.slice(0, 217).trimEnd()}…`;
+}
+
+// Category tags are broad: share identical banks instead of presenting them as
+// separate lesson-specific selections. Explicitly reviewed topics stay independent.
+let collectionCache: Map<string, string> | null = null;
+export function getQuizCollectionMap(): Map<string, string> {
+  if (process.env.NODE_ENV === "production" && collectionCache) return collectionCache;
+  const groups = new Map<string, TheoryNode[]>();
+  for (const node of getTheoryNodes()) {
+    const questions = getQuestionsForNode(node.id);
+    if (!questions.length) continue;
+    const key = quizTopics[node.id] ? `topic:${node.id}` : questions.map(q => q.id).sort().join(",");
+    const group = groups.get(key) ?? [];
+    group.push(node);
+    groups.set(key, group);
+  }
+  const collections = new Map<string, string>();
+  for (const group of groups.values()) {
+    const target = group.find(n => /^(FON|ORT|SIL|LEX|MOR|SIN)-/.test(n.id))
+      ?? group.find(n => n.id === "GRA-ROOT")
+      ?? group.find(n => n.id.startsWith("CUR-"))
+      ?? group[0];
+    for (const node of group) collections.set(node.id, target.id);
+  }
+  if (process.env.NODE_ENV === "production") collectionCache = collections;
+  return collections;
+}
+
+export function getQuizCollectionId(nodeId: string): string | undefined {
+  return getQuizCollectionMap().get(nodeId);
+}
+
+export function getQuizCollectionTitle(node: TheoryNode): string {
+  if (quizTopics[node.id]) return node.title;
+  const categories = [...new Set(getQuestionsForNode(node.id).map(q => q.categoryLabel))];
+  if (node.id === "GRA-ROOT") return "Toate grilele de gramatică";
+  return categories.length === 1 ? categories[0] : `Recapitulare: ${categories.join(" · ")}`;
 }

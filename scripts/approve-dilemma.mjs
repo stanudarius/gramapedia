@@ -1,96 +1,46 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { parseArgs } from 'node:util';
 import matter from 'gray-matter';
+import { liveDir, pendingDir, readCard, requireSlug, validateDraft } from './dilemma-data.mjs';
 import { runMigration } from './migrate-dilemmas.mjs';
+import { runCli } from './cli-utils.mjs';
 
-const pendingDir = path.join(process.cwd(), 'content', 'pending-review');
-const liveDir = path.join(process.cwd(), 'content', 'dilemmas');
-
-function parseArgs(args) {
-  const result = {};
-  for (let i = 0; i < args.length; i++) {
-    const arg = args[i];
-    if (arg.startsWith('--')) {
-      const key = arg.slice(2);
-      const next = args[i + 1];
-      if (next && !next.startsWith('--')) {
-        result[key] = next;
-        i++;
-      } else {
-        result[key] = true;
-      }
-    }
-  }
-  return result;
-}
+const usage = 'npm run dilemma:approve -- --slug <slug> --reviewer <nume> [--notes <observații>]';
 
 export function approveDilemma() {
-  const args = parseArgs(process.argv.slice(2));
-
-  if (!args.slug || !args.reviewer) {
-    console.error(`
-Eroare: Aprobarea necesită specificarea slug-ului și a numelui recenzorului uman.
-
-Utilizare:
-  node scripts/approve-dilemma.mjs --slug <slug> --reviewer "Prof. Ionescu" [--notes "Verificat conform DOOM3"]
-
-Exemplu:
-  node scripts/approve-dilemma.mjs --slug "artificiu-vs-artificie" --reviewer "Prof. Elena Radu"
-    `);
-    process.exit(1);
-  }
-
-  const slug = args.slug.replace(/\.md$/, '').trim();
-  const reviewer = args.reviewer.trim();
-
-  if (reviewer.length < 3) {
-    console.error(`Eroare: Numele recenzorului («${reviewer}») este prea scurt. Specificați numele complet.`);
-    process.exit(1);
-  }
-
+  const { values } = parseArgs({ options: {
+    help: { type: 'boolean' }, slug: { type: 'string' }, reviewer: { type: 'string' }, notes: { type: 'string' },
+  } });
+  if (values.help) return console.log(usage);
+  if (!values.slug || !values.reviewer?.trim()) throw new Error(`Utilizare: ${usage}`);
+  const slug = requireSlug(values.slug);
   const draftPath = path.join(pendingDir, `${slug}.md`);
-  if (!fs.existsSync(draftPath)) {
-    console.error(`Eroare: Fișierul draft nu a fost găsit la adresa: content/pending-review/${slug}.md`);
-    process.exit(1);
-  }
-
-  const fileContent = fs.readFileSync(draftPath, 'utf8');
-  const { data, content } = matter(fileContent);
-
-  // Validate diacritics and content
-  if (/[şţŞŢ]/.test(fileContent)) {
-    console.error('Eroare: Fișierul conține sedile turcești (ş, ţ). Corectați cu virgule subscrise (ș, ț).');
-    process.exit(1);
-  }
+  if (!fs.existsSync(draftPath)) throw new Error(`Draftul ${slug} nu există.`);
+  const draft = readCard(draftPath);
+  validateDraft(draft, slug);
+  if (/[şţŞŢ\uFFFD]/u.test(draft.raw)) throw new Error('Corectează diacriticele sau codificarea draftului.');
 
   const targetPath = path.join(liveDir, `${slug}.md`);
-  if (fs.existsSync(targetPath)) {
-    console.warn(`Atenție: O regulă cu slug-ul "${slug}" există deja în live. Se va suprascrie.`);
-  }
-
-  // Update frontmatter with review metadata
-  const updatedFrontmatter = {
-    ...data,
-    status: "published",
-    reviewed_by: reviewer,
-    reviewed_at: new Date().toISOString(),
-    review_notes: args.notes || "Aprobat pentru publicare",
+  const metadata = {
+    ...draft.data, status: 'published', reviewed_by: values.reviewer.trim(), reviewed_at: new Date().toISOString(),
+    ...(values.notes?.trim() ? { review_notes: values.notes.trim() } : {}),
   };
-
-  const newContent = matter.stringify(content.trim(), updatedFrontmatter);
-  fs.writeFileSync(targetPath, newContent, 'utf8');
+  fs.mkdirSync(liveDir, { recursive: true });
+  try {
+    fs.writeFileSync(targetPath, matter.stringify(draft.content, metadata), { encoding: 'utf8', flag: 'wx' });
+  } catch (error) {
+    if (error.code === 'EEXIST') throw new Error(`Dilema ${slug} este deja publicată. Draftul rămâne în așteptare.`);
+    throw error;
+  }
+  try {
+    runMigration();
+  } catch (error) {
+    fs.unlinkSync(targetPath);
+    throw error;
+  }
   fs.unlinkSync(draftPath);
-
-  console.log(`\n✔ Regula a fost aprobată de [${reviewer}] și promovată în producție!`);
-  console.log(`  Fișier mutat în: content/dilemmas/${slug}.md`);
-
-  // Run migration to re-index all dilemmas and recompute relationships
-  console.log(`\nActualizare index și relații între dileme...`);
-  runMigration();
-
-  console.log(`\n✔ Gata de construire și publicare: rulați 'npm run build' pentru a genera paginile statice.`);
+  console.log(`Dilemă aprobată în ${path.relative(process.cwd(), targetPath)}. Va fi inclusă la următorul build.`);
 }
 
-if (process.argv[1] && process.argv[1].endsWith('approve-dilemma.mjs')) {
-  approveDilemma();
-}
+runCli(import.meta.url, approveDilemma);

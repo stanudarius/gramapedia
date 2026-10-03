@@ -5,6 +5,7 @@ import { useCallback, useMemo, useSyncExternalStore } from "react";
 type GrammarProgress = {
   attempts: number;
   bestScore: number;
+  bestTotal?: number;
   lastScore: number;
 };
 
@@ -42,11 +43,22 @@ const parseProgress = (storedValue: string): ProgressMap => {
   }
 };
 
-const subscribe = (onStoreChange: () => void) => {
-  if (typeof window === "undefined") return () => undefined;
+const listeners = new Set<() => void>();
+const notify = () => {
+  listeners.forEach((listener) => listener());
+};
 
-  window.addEventListener("storage", onStoreChange);
-  return () => window.removeEventListener("storage", onStoreChange);
+const subscribe = (onStoreChange: () => void) => {
+  listeners.add(onStoreChange);
+  if (typeof window !== "undefined") {
+    window.addEventListener("storage", onStoreChange);
+  }
+  return () => {
+    listeners.delete(onStoreChange);
+    if (typeof window !== "undefined") {
+      window.removeEventListener("storage", onStoreChange);
+    }
+  };
 };
 
 export function useGrammarProgressMap() {
@@ -60,22 +72,23 @@ export function useGrammarProgress(progressKey: string) {
   const { progressMap } = useGrammarProgressMap();
 
   const recordAttempt = useCallback((score: number, total: number) => {
+    if (total <= 0) return;
     const currentProgress = parseProgress(readStorage());
     const previous = currentProgress[progressKey] ?? { attempts: 0, bestScore: 0, lastScore: 0 };
+    const isBest = score > previous.bestScore || (score === previous.bestScore && total <= (previous.bestTotal ?? Infinity));
     const nextProgress = {
       attempts: previous.attempts + 1,
       bestScore: Math.max(previous.bestScore, score),
+      bestTotal: isBest ? total : previous.bestTotal,
       lastScore: score,
     };
-
-    if (total <= 0) return;
 
     try {
       window.localStorage.setItem(
         STORAGE_KEY,
         JSON.stringify({ ...currentProgress, [progressKey]: nextProgress }),
       );
-      window.dispatchEvent(new Event("storage"));
+      notify();
     } catch {
       return;
     }

@@ -1,4 +1,5 @@
 ---
+seo_title: Martora al cărei soț a fost citat
 category: Morfologie
 prompt: Alege forma corectă pentru «al cărui / a cărui».
 question_title: >-

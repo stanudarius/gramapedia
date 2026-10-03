@@ -1,4 +1,5 @@
 ---
+seo_title: S-a bazat pe mărturii sau în mărturii?
 category: Sintaxă
 prompt: Alege prepoziția cerută de «a se baza».
 question_title: >-
@@ -19,4 +20,4 @@ related_ids:
   - dilema-conform-legii
   - dilema-contrar-asteptarilor
 ---
-Locuțiunea verbală «a se baza» se construiește cu prepoziția «pe».
+Verbul pronominal «a se baza» se construiește cu prepoziția «pe».

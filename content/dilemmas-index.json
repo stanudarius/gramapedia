@@ -30,12 +30,14 @@
     "category": "Sintaxă",
     "wrong": "fata a cărui frate",
     "correct": "fata al cărei frate",
-    "question_title": "«Fata al cărei frate...» sau «fata a cărui frate...»? Care este forma corectă",
+    "question_title": "Al cărui sau a cărui? Regula de acord și exemple corecte",
     "prompt": "«Fata al cărei frate...» sau «fata a cărui frate...»?",
-    "rule": "Forma «al» se acordă cu substantivul posedat «frate», iar «cărei» cu persoana la care se referă.",
+    "rule": "Alegerea corectă dintre «al cărui», «a cărui», «al cărei», «a cărei» depinde de regula dublului acord: articolul posesiv-genitival («al / a / ai / ale») se acordă întotdeauna în gen și număr cu obiectul posedat (substantivul care urmează după el), iar pronumele («cărui / cărei / căror») se acordă în gen și număr cu posesorul (substantivul determinat dinainte). Prin urmare, spunem corect «fata al cărei frate» (frate = masc. sg. -> «al»; fata = fem. sg. -> «cărei»), și nu «fata a cărui frate».",
     "short_rule": "fata al cărei frate",
     "examples": [
-      "Fata al cărei frate studiază aici a venit la întâlnire.",
+      "Fata al cărei frate studiază aici a venit la întâlnire. (al = frate [masc. sg.], cărei = fata [fem. sg.])",
+      "Băiatul a cărui soră este olimpică a primit premiul. (a = sora [fem. sg.], cărui = băiatul [masc. sg.])",
+      "Copiii ai căror părinți au fost invitați au sosit devreme. (ai = părinți [masc. pl.], căror = copiii [masc. pl.])",
       "Am citit articolul al cărui autor este profesorul nostru."
     ],
     "choices": [
@@ -45,10 +47,36 @@
     ],
     "correct_choice": "fata al cărei frate",
     "related_ids": [
-      "cincizeci-si-una",
-      "dilema-conform-legii",
-      "dilema-contrar-asteptarilor",
-      "dilema-datorita-pregatirii"
+      "dilema-al-carui-avocat",
+      "dilema-al-carei-sot",
+      "dilema-a-carei-masina",
+      "dilema-ale-carui-declaratii"
+    ]
+  },
+  {
+    "id": "apropii-sau-apropi",
+    "category": "Morfologie",
+    "wrong": "eu mă apropi",
+    "correct": "eu mă apropii",
+    "question_title": "«Apropii» sau «apropi»? Care este forma corectă",
+    "prompt": "«Eu mă apropii» sau «eu mă apropi»?",
+    "rule": "La indicativ prezent, formele corecte sunt «eu mă apropii» și «tu te apropii», ambele cu doi «i». La persoana a III-a spunem «el/ea se apropie» și «ei/ele se apropie».\n\nAceste forme aparțin verbului «a apropia». Pentru scriere, compară și «eu sperii / tu sperii». Nu deduce o desinență universală de persoana I doar din numărul literelor «i».",
+    "short_rule": "eu mă apropii / tu te apropii",
+    "examples": [
+      "Eu mă apropii de finalul exercițiului.",
+      "Tu te apropii de colegul tău de bancă.",
+      "El se apropie cu pași repezi de scenă."
+    ],
+    "choices": [
+      "eu mă apropii",
+      "eu mă apropi",
+      "eu mă apropiu"
+    ],
+    "correct_choice": "eu mă apropii",
+    "related_ids": [
+      "sa-fii",
+      "creeaza",
+      "concentreaza"
     ]
   },
   {
@@ -82,13 +110,14 @@
     "category": "Sintaxă",
     "wrong": "cincizeci și unu de universități",
     "correct": "cincizeci și una de universități",
-    "question_title": "«Cincizeci și unu de universități» sau «cincizeci și una de universități»? Care este forma corectă",
+    "question_title": "Cincizeci și una sau cincizeci și unu de universități? Care este forma corectă",
     "prompt": "«Cincizeci și unu de universități» sau «cincizeci și una de universități»?",
-    "rule": "Numeralul se acordă cu substantivul feminin «universități»: «cincizeci și una».",
+    "rule": "Conform normelor academice actuale (DOOM3 și Gramatica Academiei Române), numeralele cardinale compuse care se termină cu componenta «unu» se acordă obligatoriu în gen cu substantivul feminin determinat, primind forma de feminin «una».\n\nPrin urmare, spunem și scriem corect:\n- «cincizeci și una de universități» (și nu *«cincizeci și unu de universități»*);\n- «douăzeci și una de fete»;\n- «treizeci și una de pagini»;\n- «o sută douăzeci și una de persoane».\n\nConfuzia apare frecvent din tendința de a prelua forma invariabilă de numărare generică («unu, doi, trei...»). Când numeralul însoțește însă un substantiv feminin, acordul este obligatoriu. Prin comparație, la substantive masculine sau neutre se folosește forma «unu»: «cincizeci și unu de studenți» (masculin) sau «cincizeci și unu de hoteluri» (neutru).",
     "short_rule": "cincizeci și una de universități",
     "examples": [
       "Cincizeci și una de universități au participat la proiect.",
-      "Treizeci și una de pagini sunt suficiente pentru introducere."
+      "Treizeci și una de pagini sunt suficiente pentru introducere.",
+      "Douăzeci și una de persoane au răspuns afirmativ la chestionar."
     ],
     "choices": [
       "cincizeci și unu de universități",
@@ -98,9 +127,9 @@
     "correct_choice": "cincizeci și una de universități",
     "related_ids": [
       "al-carui",
-      "dilema-conform-legii",
-      "dilema-contrar-asteptarilor",
-      "dilema-datorita-pregatirii"
+      "patru-sute",
+      "dilema-doi-suspecti",
+      "subiect-predicat"
     ]
   },
   {
@@ -212,7 +241,7 @@
     "correct": "Suspectul, a cărui mașină a fost confiscată, a fost audiat din nou",
     "question_title": "«Suspectul, a cărui mașină a fost confiscată, a fost audiat din nou» sau «Suspectul, al cărui mașină a fost confiscată, a fost audiat din nou»? Care este forma corectă",
     "prompt": "Alege forma corectă pentru «al cărui / a cărui».",
-    "rule": "«A» se acordă cu obiectul posedat «mașină», feminin singular, iar «căruia» se raportează la antecedentul masculin «suspectul».",
+    "rule": "«A» se acordă cu obiectul posedat «mașină», feminin singular, iar «cărui» se raportează la antecedentul masculin «suspectul».",
     "short_rule": "Suspectul, a cărui mașină a fost confiscată, a fost audiat din nou.",
     "examples": [
       "Suspectul, a cărui mașină a fost confiscată, a fost audiat din nou."
@@ -567,30 +596,6 @@
     ]
   },
   {
-    "id": "dilema-coborat-jos",
-    "category": "Lexicosemantică",
-    "wrong": "Suspectul a coborât jos scara în fugă",
-    "correct": "Suspectul a coborât scara în fugă",
-    "question_title": "«Suspectul a coborât scara în fugă» sau «Suspectul a coborât jos scara în fugă»? Care este forma corectă",
-    "prompt": "Alege formularea fără pleonasm.",
-    "rule": "«A coborî» exprimă deja deplasarea în jos; adverbul «jos» este redundant în această construcție.",
-    "short_rule": "Suspectul a coborât scara în fugă.",
-    "examples": [
-      "Suspectul a coborât scara în fugă."
-    ],
-    "choices": [
-      "Suspectul a coborât jos scara în fugă.",
-      "Suspectul a coborât scara în fugă."
-    ],
-    "correct_choice": "Suspectul a coborât scara în fugă.",
-    "related_ids": [
-      "abuza-de",
-      "artificiu",
-      "concentreaza",
-      "decat-doar"
-    ]
-  },
-  {
     "id": "dilema-colaborare-eficienta",
     "category": "Lexicosemantică",
     "wrong": "Cei doi parteneri au avut o colaborare reciprocă eficientă",
@@ -617,18 +622,18 @@
   {
     "id": "dilema-conform-legii",
     "category": "Sintaxă",
-    "wrong": "Conform cu legea, orice cetățean are drepturi egale",
+    "wrong": "Conform legea, orice cetățean are drepturi egale",
     "correct": "Conform legii, orice cetățean are drepturi egale",
-    "question_title": "«Conform legii, orice cetățean are drepturi egale» sau «Conform cu legea, orice cetățean are drepturi egale»? Care este forma corectă",
+    "question_title": "«Conform legii, orice cetățean are drepturi egale» sau «Conform legea, orice cetățean are drepturi egale»? Care este forma corectă",
     "prompt": "Alege construcția corectă cu «conform».",
-    "rule": "În această construcție, «conform» se folosește direct cu substantivul la genitiv, fără «cu».",
+    "rule": "«Conform legii» este corect: prepoziția «conform» cere dativul. Este corectă și construcția «conform cu legea», cu «cu» și acuzativ. Varianta incorectă din exercițiu este «conform legea», fără «cu» și fără forma de dativ.\n\nExemplu alternativ corect: «Conform cu legea, orice cetățean are drepturi egale.»",
     "short_rule": "Conform legii, orice cetățean are drepturi egale.",
     "examples": [
       "Conform legii, orice cetățean are drepturi egale."
     ],
     "choices": [
       "Conform legii, orice cetățean are drepturi egale.",
-      "Conform cu legea, orice cetățean are drepturi egale."
+      "Conform legea, orice cetățean are drepturi egale."
     ],
     "correct_choice": "Conform legii, orice cetățean are drepturi egale.",
     "related_ids": [
@@ -645,7 +650,7 @@
     "correct": "Contrar așteptărilor, verdictul a fost favorabil inculpatului",
     "question_title": "«Contrar așteptărilor, verdictul a fost favorabil inculpatului» sau «Contrar cu așteptările, verdictul a fost favorabil inculpatului»? Care este forma corectă",
     "prompt": "Alege construcția corectă cu «contrar».",
-    "rule": "«Contrar» se construiește direct cu substantivul la dativ/genitiv, fără «cu».",
+    "rule": "«Contrar» se construiește direct cu substantivul la dativ, fără «cu».",
     "short_rule": "Contrar așteptărilor, verdictul a fost favorabil inculpatului.",
     "examples": [
       "Contrar așteptărilor, verdictul a fost favorabil inculpatului."
@@ -665,18 +670,18 @@
   {
     "id": "dilema-datorita-pregatirii",
     "category": "Sintaxă",
-    "wrong": "Din cauza pregătirii temeinice, avocatul a câștigat procesul",
+    "wrong": "Datorită pregătirea temeinică, avocatul a câștigat procesul",
     "correct": "Datorită pregătirii temeinice, avocatul a câștigat procesul",
-    "question_title": "«Datorită pregătirii temeinice, avocatul a câștigat procesul» sau «Din cauza pregătirii temeinice, avocatul a câștigat procesul»? Care este forma corectă",
-    "prompt": "Alege construcția corectă pentru o cauză favorabilă.",
-    "rule": "Succesul este un efect favorabil, de aceea se folosește «datorită».",
+    "question_title": "«Datorită pregătirii temeinice, avocatul a câștigat procesul» sau «Datorită pregătirea temeinică, avocatul a câștigat procesul»? Care este forma corectă",
+    "prompt": "Alege forma de caz cerută de «datorită».",
+    "rule": "Prepoziția «datorită» cere dativul: «datorită pregătirii temeinice», nu «datorită pregătirea temeinică». Pentru un rezultat favorabil se preferă adesea «datorită», iar pentru unul nefavorabil, «din cauza». Această preferință de sens și de stil nu trebuie confundată cu regula de caz.",
     "short_rule": "Datorită pregătirii temeinice, avocatul a câștigat procesul.",
     "examples": [
       "Datorită pregătirii temeinice, avocatul a câștigat procesul."
     ],
     "choices": [
       "Datorită pregătirii temeinice, avocatul a câștigat procesul.",
-      "Din cauza pregătirii temeinice, avocatul a câștigat procesul."
+      "Datorită pregătirea temeinică, avocatul a câștigat procesul."
     ],
     "correct_choice": "Datorită pregătirii temeinice, avocatul a câștigat procesul.",
     "related_ids": [
@@ -737,17 +742,17 @@
   {
     "id": "dilema-din-cauza-accident",
     "category": "Sintaxă",
-    "wrong": "A întârziat la audiere datorită unui accident rutier",
+    "wrong": "A întârziat la audiere din cauza un accident rutier",
     "correct": "A întârziat la audiere din cauza unui accident rutier",
-    "question_title": "«A întârziat la audiere din cauza unui accident rutier» sau «A întârziat la audiere datorită unui accident rutier»? Care este forma corectă",
-    "prompt": "Alege construcția corectă pentru o cauză negativă.",
-    "rule": "Pentru o cauză cu efect negativ se recomandă «din cauza»; «datorită» introduce, de regulă, o cauză favorabilă.",
+    "question_title": "«A întârziat la audiere din cauza unui accident rutier» sau «A întârziat la audiere din cauza un accident rutier»? Care este forma corectă",
+    "prompt": "Alege forma de caz cerută de «din cauza».",
+    "rule": "Locuțiunea prepozițională «din cauza» cere genitivul: «din cauza unui accident», nu «din cauza un accident». Alegerea dintre «din cauza» și «datorită» ține și de sens și de perspectivă; exercițiul verifică forma de caz, nu declară automat greșită orice utilizare a lui «datorită» pentru un rezultat negativ.",
     "short_rule": "A întârziat la audiere din cauza unui accident rutier.",
     "examples": [
       "A întârziat la audiere din cauza unui accident rutier."
     ],
     "choices": [
-      "A întârziat la audiere datorită unui accident rutier.",
+      "A întârziat la audiere din cauza un accident rutier.",
       "A întârziat la audiere din cauza unui accident rutier."
     ],
     "correct_choice": "A întârziat la audiere din cauza unui accident rutier.",
@@ -1197,7 +1202,7 @@
     "correct": "Ni s-a promis o rezolvare rapidă",
     "question_title": "«Ni s-a promis o rezolvare rapidă» sau «Nis-a promis o rezolvare rapidă»? Care este forma corectă",
     "prompt": "Alege forma corectă a grupului pronominal.",
-    "rule": "Pronumele «ni» și auxiliarul/pronumele «s-a» se scriu separat în această construcție.",
+    "rule": "«Ni» este forma neaccentuată de dativ a pronumelui personal. «S-» este forma redusă a pronumelui reflexiv «se», legată prin cratimă de auxiliarul «a». Grupul se scrie «ni s-a», cu spațiu după «ni».",
     "short_rule": "Ni s-a promis o rezolvare rapidă.",
     "examples": [
       "Ni s-a promis o rezolvare rapidă."
@@ -1241,18 +1246,18 @@
   {
     "id": "dilema-potrivit-probelor",
     "category": "Sintaxă",
-    "wrong": "Decizia a fost luată potrivit cu probele prezentate",
+    "wrong": "Decizia a fost luată potrivit probele prezentate",
     "correct": "Decizia a fost luată potrivit probelor prezentate",
-    "question_title": "«Decizia a fost luată potrivit probelor prezentate» sau «Decizia a fost luată potrivit cu probele prezentate»? Care este forma corectă",
+    "question_title": "«Decizia a fost luată potrivit probelor prezentate» sau «Decizia a fost luată potrivit probele prezentate»? Care este forma corectă",
     "prompt": "Alege construcția corectă cu «potrivit».",
-    "rule": "În registrul juridic, «potrivit» se construiește direct cu substantivul: «potrivit probelor».",
+    "rule": "Sunt corecte atât «potrivit probelor» (dativ), cât și «potrivit cu probele» (cu + acuzativ). Varianta «potrivit probele», fără «cu», nu respectă regimul prepoziției.\n\nExemplu alternativ corect: «Decizia a fost luată potrivit cu probele prezentate.»",
     "short_rule": "Decizia a fost luată potrivit probelor prezentate.",
     "examples": [
       "Decizia a fost luată potrivit probelor prezentate."
     ],
     "choices": [
       "Decizia a fost luată potrivit probelor prezentate.",
-      "Decizia a fost luată potrivit cu probele prezentate."
+      "Decizia a fost luată potrivit probele prezentate."
     ],
     "correct_choice": "Decizia a fost luată potrivit probelor prezentate.",
     "related_ids": [
@@ -1341,7 +1346,7 @@
     "correct": "Instanța s-a bazat pe mărturiile depuse",
     "question_title": "«Instanța s-a bazat pe mărturiile depuse» sau «Instanța s-a bazat în mărturiile depuse»? Care este forma corectă",
     "prompt": "Alege prepoziția cerută de «a se baza».",
-    "rule": "Locuțiunea verbală «a se baza» se construiește cu prepoziția «pe».",
+    "rule": "Verbul pronominal «a se baza» se construiește cu prepoziția «pe».",
     "short_rule": "Instanța s-a bazat pe mărturiile depuse.",
     "examples": [
       "Instanța s-a bazat pe mărturiile depuse."
@@ -1489,22 +1494,22 @@
   {
     "id": "patru-sute",
     "category": "Sintaxă",
-    "wrong": "Patru sute de lei este o sumă importantă",
-    "correct": "Patru sute de lei sunt o sumă importantă",
-    "question_title": "«Patru sute de lei este...» sau «patru sute de lei sunt...»? Care este forma corectă",
-    "prompt": "«Patru sute de lei este...» sau «patru sute de lei sunt...»?",
-    "rule": "Când numeralul exprimă mai multe unități, predicatul se acordă la plural.",
-    "short_rule": "Patru sute de lei sunt o sumă importantă.",
+    "wrong": "Patru sute de lei a fost cheltuiți",
+    "correct": "Patru sute de lei au fost cheltuiți",
+    "question_title": "«Patru sute de lei au fost cheltuiți» sau «patru sute de lei a fost cheltuiți»? Care este forma corectă",
+    "prompt": "«Patru sute de lei au fost cheltuiți» sau «patru sute de lei a fost cheltuiți»?",
+    "rule": "În «Patru sute de lei au fost cheltuiți», auxiliarul și participiul se acordă la plural; participiul are forma masculină «cheltuiți», după «lei».\n\nNu generalizăm acest exemplu la toate enunțurile despre cantități. Când o sumă este privită ca un întreg, poate interveni acordul după înțeles. Pentru a evita ezitarea, putem spune «Suma de patru sute de lei este importantă».",
+    "short_rule": "Patru sute de lei au fost cheltuiți.",
     "examples": [
-      "Patru sute de lei sunt o sumă importantă pentru proiect.",
+      "Patru sute de lei au fost cheltuiți pentru proiect.",
       "Două sute de pagini au fost analizate."
     ],
     "choices": [
-      "Patru sute de lei este o sumă importantă.",
-      "Patru sute de lei sunt o sumă importantă.",
-      "Patru sute de lei fii o sumă importantă."
+      "Patru sute de lei a fost cheltuiți.",
+      "Patru sute de lei au fost cheltuiți.",
+      "Patru sute de lei au fost cheltuit."
     ],
-    "correct_choice": "Patru sute de lei sunt o sumă importantă.",
+    "correct_choice": "Patru sute de lei au fost cheltuiți.",
     "related_ids": [
       "al-carui",
       "cincizeci-si-una",
@@ -1549,7 +1554,8 @@
     "short_rule": "A coborât.",
     "examples": [
       "A coborât din tren la prima stație.",
-      "Soarele a coborât încet spre orizont."
+      "Soarele a coborât încet spre orizont.",
+      "Suspectul a coborât scara în fugă."
     ],
     "choices": [
       "A coborât.",
@@ -1646,24 +1652,25 @@
     "category": "Punctuație",
     "wrong": "Am citit dar nu am memorat",
     "correct": "Am citit, dar nu am memorat",
-    "question_title": "Se pune virgulă înainte de «dar»? Care este regula corectă",
+    "question_title": "Se pune virgulă înainte de „dar”? Care este regula corectă",
     "prompt": "«Am citit, dar nu am memorat» sau «am citit dar nu am memorat»?",
-    "rule": "Conjuncția adversativă «dar» se desparte, de regulă, prin virgulă de propoziția pe care o introduce.",
+    "rule": "Virgula se pune la granița dintre termenii coordonați adversativ: «Am citit, dar nu am memorat.» Aceasta este punctuația obișnuită pentru enunțul din exercițiu.\n\nNu orice apariție a unei conjuncții adversative cere virgulă imediat înaintea ei: «însă» aflat în interiorul propoziției nu se izolează automat («El însă nu a venit»). Punctul și virgula poate separa unități mai ample; nu este, în sine, o greșeală înainte de «dar».",
     "short_rule": "Am citit, dar nu am memorat.",
     "examples": [
+      "Am citit, dar nu am memorat.",
       "Am înțeles regula, dar mai am nevoie de exercițiu.",
       "A venit la timp, însă nu a găsit sala."
     ],
     "choices": [
       "Am citit, dar nu am memorat.",
       "Am citit dar nu am memorat.",
-      "Am citit; dar nu am memorat."
+      "Am, citit dar nu am memorat."
     ],
     "correct_choice": "Am citit, dar nu am memorat.",
     "related_ids": [
-      "subiect-predicat",
+      "dilema-ci-nu-dar",
       "vocativ",
-      "abuza-de"
+      "subiect-predicat"
     ]
   },
   {

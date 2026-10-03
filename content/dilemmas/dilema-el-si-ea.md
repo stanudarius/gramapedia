@@ -1,4 +1,5 @@
 ---
+seo_title: El și ea au fost sau ați fost?
 category: Sintaxă
 prompt: Alege forma corectă a predicatului pentru un subiect compus.
 question_title: >-

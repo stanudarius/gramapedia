@@ -1,4 +1,5 @@
 ---
+seo_title: Probele sunt ale apărării sau ai apărării?
 category: Morfologie
 prompt: Alege forma corectă a articolului posesiv genitival.
 question_title: >-
