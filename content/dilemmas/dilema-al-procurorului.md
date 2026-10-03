@@ -1,4 +1,5 @@
 ---
+seo_title: Dosarul este al procurorului sau a procurorului?
 category: Morfologie
 prompt: Alege forma corectă a articolului posesiv genitival.
 question_title: >-

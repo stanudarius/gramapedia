@@ -1,4 +1,5 @@
 ---
+seo_title: Tu și martorul veți fi sau vor fi audiați?
 category: Sintaxă
 prompt: Alege forma corectă a predicatului pentru un subiect compus.
 question_title: >-

@@ -1,4 +1,5 @@
 ---
+seo_title: Doi dintre suspecți au recunoscut sau a recunoscut?
 category: Sintaxă
 prompt: Alege forma corectă după «doi dintre».
 question_title: >-

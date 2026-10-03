@@ -1,31 +1,15 @@
-import fs from 'node:fs';
-import path from 'node:path';
-import matter from 'gray-matter';
+import { parseArgs } from 'node:util';
+import { pendingDir, readCards } from './dilemma-data.mjs';
+import { runCli } from './cli-utils.mjs';
 
-const pendingDir = path.join(process.cwd(), 'content', 'pending-review');
-
-if (!fs.existsSync(pendingDir)) {
-  console.log('Nu există nicio propunere în așteptare.');
-  process.exit(0);
-}
-
-const files = fs.readdirSync(pendingDir).filter(f => f.endsWith('.md'));
-
-if (files.length === 0) {
-  console.log('Nu există nicio propunere în așteptare (0 drafturi).');
-  process.exit(0);
-}
-
-console.log(`\n=== Dileme în așteptarea aprobării (${files.length}) ===\n`);
-
-for (const file of files) {
-  const content = fs.readFileSync(path.join(pendingDir, file), 'utf8');
-  const { data } = matter(content);
-  const slug = file.replace(/\.md$/, '');
-  console.log(`• Slug: ${slug}`);
-  console.log(`  Titlu: ${data.question_title || data.prompt}`);
-  console.log(`  Categorie: ${data.category}`);
-  console.log(`  Corect: ${data.correct} | Greșit: ${data.wrong}`);
-  console.log(`  Dată propunere: ${data.created_at || 'N/A'}`);
-  console.log(`  Comandă aprobare: node scripts/approve-dilemma.mjs --slug "${slug}" --reviewer "Nume Recenzor"\n`);
-}
+runCli(import.meta.url, () => {
+  const { values } = parseArgs({ options: { help: { type: 'boolean' } } });
+  if (values.help) return console.log('npm run dilemma:pending');
+  const drafts = readCards(pendingDir, { optional: true });
+  if (!drafts.length) return console.log('Nu există propuneri în așteptare.');
+  console.log(`Dileme care așteaptă aprobarea: ${drafts.length}`);
+  for (const { id, data } of drafts) {
+    console.log(`- ${id} [${data.category}]: ${data.question_title || data.prompt}`);
+  }
+  console.log('Aprobare locală: npm run dilemma:approve -- --slug <slug> --reviewer <nume>');
+});

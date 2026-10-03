@@ -1,4 +1,5 @@
 ---
+seo_title: Directorul, împreună cu angajații, a semnat?
 category: Sintaxă
 prompt: Alege forma corectă după construcția «împreună cu».
 question_title: >-

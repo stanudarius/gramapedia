@@ -1,4 +1,5 @@
 ---
+seo_title: Inculpații a căror vină a fost dovedită
 category: Morfologie
 prompt: Alege forma corectă pentru «ai căror / a căror».
 question_title: >-

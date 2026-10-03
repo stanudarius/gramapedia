@@ -1,4 +1,5 @@
 ---
+seo_title: Martorii sunt ai acuzării sau ale acuzării?
 category: Morfologie
 prompt: Alege forma corectă a articolului posesiv genitival.
 question_title: >-

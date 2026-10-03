@@ -1,4 +1,5 @@
 ---
+seo_title: Suspectul a cărui mașină a fost confiscată
 category: Morfologie
 prompt: Alege forma corectă pentru «al cărui / a cărui».
 question_title: >-
@@ -20,4 +21,4 @@ related_ids:
   - dilema-a-caror-vina
   - dilema-a-instantei
 ---
-«A» se acordă cu obiectul posedat «mașină», feminin singular, iar «căruia» se raportează la antecedentul masculin «suspectul».
+«A» se acordă cu obiectul posedat «mașină», feminin singular, iar «cărui» se raportează la antecedentul masculin «suspectul».

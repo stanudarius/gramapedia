@@ -1,4 +1,5 @@
 ---
+seo_title: "Am doar două minute sau am decât două minute?"
 category: Lexicosemantică
 prompt: «Am decât două minute» sau «Am doar două minute»?
 question_title: «Am decât două minute» sau «Am doar două minute»? Care este forma corectă

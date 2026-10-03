@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowLeft, ArrowRight, Check } from "lucide-react";
+import { DilemmaPreview } from "@/components/dilemma-preview";
+import { ArrowLeft } from "lucide-react";
 import { LearningHeader } from "@/components/learning-header";
 import {
   categoryToSlug,
@@ -33,7 +34,7 @@ export function generateMetadata(): Metadata {
       type: "website",
       images: [
         {
-          url: `${siteConfig.url}/og-image.svg`,
+          url: `${siteConfig.url}/og-image.png`,
           width: 1200,
           height: 630,
           alt: "Toate Dilemele Gramaticale — Gramapedia",
@@ -44,7 +45,7 @@ export function generateMetadata(): Metadata {
       card: "summary_large_image",
       title,
       description,
-      images: [`${siteConfig.url}/og-image.svg`],
+      images: [`${siteConfig.url}/og-image.png`],
     },
   };
 }
@@ -106,18 +107,8 @@ export default function DilemmasHubPage() {
           <span>Dileme</span>
         </nav>
 
-        <header className="knowledge-hero">
-          <div>
-            <p className="knowledge-eyebrow">Ghid de exprimare corectă</p>
-            <h1>Toate dilemele gramaticale</h1>
-            <p className="knowledge-lede">
-              {allDilemmas.length} de întrebări și dileme frecvente din limba română, explicate clar
-              conform normelor academice și DOOM3, cu exemple concrete și justificări lingvistice.
-            </p>
-          </div>
-          <div className="knowledge-hero__actions">
-            <span className="knowledge-kicker">{allDilemmas.length} dileme rezolvate</span>
-          </div>
+        <header className="knowledge-hero knowledge-hero--compact">
+          <h1>Dileme gramaticale</h1>
         </header>
 
         <nav className="category-filter-nav" aria-label="Filtrare categorii">
@@ -140,52 +131,20 @@ export default function DilemmasHubPage() {
         {categories.map((category) => {
           const categoryDilemmas = getDilemmasByCategory(category);
           if (categoryDilemmas.length === 0) return null;
-          const slug = categoryToSlug(category);
 
           return (
-            <section key={category} className="related-dilemmas-section" style={{ marginTop: "36px" }}>
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginBottom: "20px" }}>
-                <h2 className="related-dilemmas-title" style={{ margin: 0 }}>
-                  {category}
-                </h2>
-                <Link
-                  href={`/dileme/categorie/${slug}/`}
-                  className="knowledge-text-link"
-                >
-                  Vezi categoria ({categoryDilemmas.length}) <ArrowRight size={14} aria-hidden="true" />
-                </Link>
-              </div>
+            <section key={category} className="related-dilemmas-section">
+              <h2 className="related-dilemmas-title">{category}</h2>
 
               <div className="related-dilemmas-grid">
                 {categoryDilemmas.map((d) => (
-                  <Link
-                    key={d.id}
-                    href={`/dileme/${d.id}/`}
-                    className="related-dilemma-card"
-                  >
-                    <div>
-                      <span className="related-dilemma-card__category">{d.category}</span>
-                      <h3 className="related-dilemma-card__title">{d.questionTitle}</h3>
-                    </div>
-                    <div className="related-dilemma-card__answer">
-                      <Check size={16} aria-hidden="true" />
-                      <span>{d.correct || d.answer}</span>
-                    </div>
-                  </Link>
+                  <DilemmaPreview key={d.id} dilemma={d} heading="h3" />
                 ))}
               </div>
             </section>
           );
         })}
 
-        <div className="knowledge-detail-footer" style={{ marginTop: "54px" }}>
-          <Link className="knowledge-text-link" href="/">
-            <ArrowLeft size={15} aria-hidden="true" /> Înapoi pe prima pagină
-          </Link>
-          <Link className="knowledge-text-link" href="/grile/">
-            Exersează la Grile <ArrowRight size={15} aria-hidden="true" />
-          </Link>
-        </div>
       </div>
     </main>
   );
